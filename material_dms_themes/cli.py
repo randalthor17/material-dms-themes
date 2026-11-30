@@ -2,6 +2,7 @@
 import argparse
 import os
 import sys
+import shutil
 import subprocess
 import tempfile
 import time
@@ -65,6 +66,45 @@ def install_gtk(cfg: Path):
     return changed
 
 
+def add_gtk_import(cfg: Path):
+    """Only the import line in gtk.css (for setups where home-manager provides material-dms.css and the theme)."""
+    changed = []
+    for d in ("gtk-3.0", "gtk-4.0"):
+        css = cfg / d / "gtk.css"
+        new = gtk.with_import(css.read_text() if css.exists() else "")
+        if new is not None and write(css, new):
+            changed.append(css)
+    return changed
+
+
+def uninstall(args):
+    """Undo what `install` wrote: our import, material-dms.css, the GTK theme and the Kvantum theme. Symlinks are left."""
+    cfg = config_dir(args)
+    data = Path(args.data_dir or os.environ.get("XDG_DATA_HOME") or Path.home() / ".local" / "share")
+    gone = []
+    for d in ("gtk-3.0", "gtk-4.0"):
+        css = cfg / d / "gtk.css"
+        if css.exists() and not css.is_symlink():
+            new = gtk.without_import(css.read_text())
+            if new is not None:
+                write(css, new)
+                gone.append(css)
+        f = cfg / d / "material-dms.css"
+        if f.is_file() and not f.is_symlink():
+            f.unlink()
+            gone.append(f)
+    for p in (data / "themes" / gtk.THEME_NAME, cfg / "Kvantum" / KV_NAME, cfg / "material-dms-themes"):
+        if p.is_dir() and not p.is_symlink():
+            shutil.rmtree(p)
+            gone.append(p)
+    kv = cfg / "Kvantum" / "kvantum.kvconfig"
+    if kv.is_file() and not kv.is_symlink() and kv.read_text().strip().splitlines() == ["[General]", f"theme={KV_NAME}"]:
+        kv.unlink()
+        gone.append(kv)
+    print("\n".join(f"removed {p}" for p in gone) or "nothing to remove")
+    return 0
+
+
 def build_theme(dest: Path, config_dir: Path, adw_gtk3=None):
     """The named GTK theme (index.theme, gtk-3.0, gtk-4.0) in dest. Returns the files that changed."""
     changed = [dest / "index.theme"] if write(dest / "index.theme", gtk.INDEX) else []
@@ -106,6 +146,10 @@ def kvantum_installed():
 def install(args):
     cfg = config_dir(args)
     targets = set(args.only.split(",")) if args.only else {"gtk", "kvantum"}
+    if "gtk-import" in targets:  # home-manager provides the files; only gtk.css (owned by DMS) needs the import
+        n = len(add_gtk_import(cfg))
+        print(f"wrote {n} file(s)" if n else "already up to date")
+        return 0
     n = 0
     if "gtk" in targets:
         n += len(install_gtk(cfg))  # libadwaita ignores named themes, so it gets the look from gtk.css
@@ -182,6 +226,10 @@ def main(argv=None):
     bt.add_argument("--config-dir", type=Path, required=True, help="where DMS writes gtk-N.0/dank-colors.css")
     bt.add_argument("--adw-gtk3", type=Path)
     bt.set_defaults(fn=lambda a: print("\n".join(map(str, build_theme(a.dest, a.config_dir, a.adw_gtk3)))) or 0)
+    un = sub.add_parser("uninstall", help="remove what install wrote (files managed by home-manager are left)")
+    un.add_argument("--config-dir", help="default ~/.config")
+    un.add_argument("--data-dir", help="default ~/.local/share")
+    un.set_defaults(fn=uninstall)
     for name, fn, helptext in (("install", install, "write the GTK look and the Kvantum theme once"),
                                ("watch", watch, "rewrite the Kvantum theme when DMS's palette changes")):
         sp = sub.add_parser(name, help=helptext)
@@ -191,7 +239,7 @@ def main(argv=None):
         sp.add_argument("--data-dir", help="default ~/.local/share")
         sp.add_argument("--adw-gtk3", help="adw-gtk3 theme directory (default: found in the XDG data dirs)")
         if name == "install":
-            sp.add_argument("--only", help="comma list of: gtk, kvantum")
+            sp.add_argument("--only", help="comma list of: gtk, kvantum, gtk-import")
         sp.set_defaults(fn=fn)
     args = ap.parse_args(argv)
     try:

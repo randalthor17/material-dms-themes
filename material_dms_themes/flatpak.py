@@ -11,7 +11,7 @@ import subprocess
 
 FILESYSTEMS = [
     "xdg-config/gtk-3.0:ro", "xdg-config/gtk-4.0:ro", "xdg-data/themes:ro",
-    "xdg-config/kdeglobals:ro", "xdg-config/Kvantum:ro", "xdg-config/material-dms-themes:ro",
+    "xdg-config/kdeglobals:ro", "xdg-config/Kvantum:ro", "xdg-config/material-dms-themes:ro", "~/.local/state/material-dms-themes:ro",
 ]
 # set when absent: a value the user already chose is theirs. The first two stop the host's qtengine leaking in.
 ENV_DEFAULT = {"QT_QPA_PLATFORMTHEME": "kde", "QT_QPA_PLATFORMTHEME_QT6": "kde"}

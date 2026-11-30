@@ -21,7 +21,7 @@ switch, a 24 px slider track with a 4 px handle, 12 px rows and cards, 16 px pop
     material-dms-themes install     # GTK theme + libadwaita override + Kvantum theme, once
     material-dms-themes watch       # keep the Kvantum theme in step with DMS (the GTK look needs nothing)
 
-`install --only gtk` or `--only kvantum` limits it. Then select `MaterialDMS` as the GTK theme (settings.ini `gtk-theme-name`, or gsettings) and Kvantum for Qt. Files that are symlinks are skipped with a message.
+`install --only gtk` or `--only kvantum` limits it. `material-dms-themes uninstall` removes everything `install` wrote (our gtk.css import, `material-dms.css`, the GTK and Kvantum themes). Then select `MaterialDMS` as the GTK theme (settings.ini `gtk-theme-name`, or gsettings) and Kvantum for Qt. Files that are symlinks are skipped with a message.
 
 ## Requires
 
@@ -68,7 +68,7 @@ programs.material-dms-themes.enable = true;   # .gtk.enable / .kvantum.enable to
 ```
 
 This makes `gtk.css` a managed file (DMS only needs to write `dank-colors.css`), sets adw-gtk3, installs Kvantum and
-runs `watch` as a user service. For setups where DMS owns `gtk.css`, set `gtk.enable = false` and `gtk.activate = true`: no GTK file is managed, and `install --only gtk` runs at activation. Session-wide `QT_QUICK_CONTROLS_STYLE=Material` is opt-in (`quickControls.enable`), since it also reaches DMS's own QML. `programs.material-dms-themes.flatpak.enable = true` also writes the Flatpak override (off by default, since only one module can own that file; otherwise merge `programs.material-dms-themes.flatpak.override` into yours).
+runs `watch` as a user service that generates the Kvantum theme into `~/.local/state/material-dms-themes`, which the module links into `~/.config/Kvantum`. Every file is managed by home-manager, so disabling the module removes the themes (the one exception is the import line in a DMS-owned `gtk.css`, which is harmless without the file). For setups where DMS owns `gtk.css`, set `gtk.enable = false` and `gtk.activate = true`: `gtk.css` is left to DMS, `material-dms.css` and the theme are managed files, and `install --only gtk-import` adds the import at activation. Session-wide `QT_QUICK_CONTROLS_STYLE=Material` is opt-in (`quickControls.enable`), since it also reaches DMS's own QML. `programs.material-dms-themes.flatpak.enable = true` also writes the Flatpak override (off by default, since only one module can own that file; otherwise merge `programs.material-dms-themes.flatpak.override` into yours).
 
 ## Development
 

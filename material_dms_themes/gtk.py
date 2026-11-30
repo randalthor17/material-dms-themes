@@ -22,6 +22,14 @@ def with_import(existing):
     return "\n".join(lines) + "\n"
 
 
+def without_import(existing):
+    """gtk.css text minus our import (DMS's is kept); None if it was not there."""
+    lines = existing.splitlines()
+    if IMPORT not in lines:
+        return None
+    return "\n".join(l for l in lines if l != IMPORT) + "\n"
+
+
 THEME_NAME = "MaterialDMS"
 INDEX = """[Desktop Entry]
 Type=X-GNOME-Metatheme
