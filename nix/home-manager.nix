@@ -58,7 +58,7 @@ in {
     {
       home.packages = [ cfg.package ];
       programs.material-dms-themes.flatpak.override = {
-        Context.filesystems = [ "xdg-config/gtk-3.0:ro" "xdg-config/gtk-4.0:ro" "xdg-data/themes:ro" "xdg-config/kdeglobals:ro" "xdg-config/Kvantum:ro" "xdg-config/material-dms-themes:ro" "~/.local/state/material-dms-themes:ro" ];
+        Context.filesystems = [ "xdg-config/gtk-3.0:ro" "xdg-config/gtk-4.0:ro" "xdg-data/themes:ro" "xdg-config/kdeglobals:ro" "xdg-config/Kvantum:ro" "xdg-config/material-dms-themes:ro" "~/.local/state/material-dms-themes:ro" "/nix/store:ro" ];
         Environment = {
           QT_QPA_PLATFORMTHEME = "kde";
           QT_QPA_PLATFORMTHEME_QT6 = "kde";
@@ -81,6 +81,9 @@ in {
 
     (lib.mkIf cfg.gtk.activate {
       home.packages = [ pkgs.adw-gtk3 ];
+      # GTK 3 apps in Flatpak cannot see dconf (where DMS sets the theme) but read gtk-3.0/settings.ini, so name the theme there.
+      # On the host dconf wins, so DMS keeps switching adw-gtk3 and adw-gtk3-dark for host apps.
+      gtk.gtk3.extraConfig.gtk-theme-name = "MaterialDMS";
       # the files are managed (removed with the module); only gtk.css, which DMS owns, gets its import added
       xdg.dataFile."themes/MaterialDMS".source = theme;
       xdg.configFile = {

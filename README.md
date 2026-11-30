@@ -21,6 +21,8 @@ switch, a 24 px slider track with a 4 px handle, 12 px rows and cards, 16 px pop
     material-dms-themes install     # GTK theme + libadwaita override + Kvantum theme, once
     material-dms-themes watch       # keep the Kvantum theme in step with DMS (the GTK look needs nothing)
 
+Flatpak sandboxes cannot see `/nix/store`, so the override also exposes it read-only; otherwise home-manager's symlinks (settings.ini, the theme) are dangling there and GTK 3 apps fall back to light Adwaita.
+
 `install --only gtk` or `--only kvantum` limits it. `material-dms-themes uninstall` removes everything `install` wrote (our gtk.css import, `material-dms.css`, the GTK and Kvantum themes). Then select `MaterialDMS` as the GTK theme (settings.ini `gtk-theme-name`, or gsettings) and Kvantum for Qt. Files that are symlinks are skipped with a message.
 
 ## Requires

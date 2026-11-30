@@ -9,7 +9,7 @@ let
   cfg = config.programs.material-dms-themes;
   withNixFlatpak = options.services.flatpak ? packages;
   flatpak = "${pkgs.flatpak}/bin/flatpak";
-  filesystems = [ "xdg-config/gtk-3.0:ro" "xdg-config/gtk-4.0:ro" "xdg-data/themes:ro" "xdg-config/kdeglobals:ro" "xdg-config/Kvantum:ro" "xdg-config/material-dms-themes:ro" "~/.local/state/material-dms-themes:ro" ];
+  filesystems = [ "xdg-config/gtk-3.0:ro" "xdg-config/gtk-4.0:ro" "xdg-data/themes:ro" "xdg-config/kdeglobals:ro" "xdg-config/Kvantum:ro" "xdg-config/material-dms-themes:ro" "~/.local/state/material-dms-themes:ro" "/nix/store:ro" ];
   script = pkgs.writeShellScript "material-dms-flatpak" ''
     set -u
     have() { ${flatpak} info --system "$1" >/dev/null 2>&1; }
