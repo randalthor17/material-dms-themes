@@ -2,7 +2,7 @@
 
 Kvantum draws a widget from nine SVG objects per state (an interior and eight frame pieces, NAME-STATE[-top|-bottom|
 -left|-right|-topleft|...]), each scaled to its place, so every piece is its own object with exact bounds. Element
-names and config keys follow Kvantum's documentation. Shapes and numbers follow DMS: pill buttons, 4 px filled text
+names and config keys follow Kvantum's documentation. Shapes and numbers follow DMS: 12 px buttons, 4 px filled text
 fields with a 2 px primary ring on focus, 12 px items, 16 px popups, state layers of 8% (hover) and 10% (pressed).
 """
 from .palette import Palette, mix
@@ -143,8 +143,8 @@ def build(p: Palette):
     hov = lambda base, on: solid(mix(base, on, .08))  # noqa: E731   DMS's hover state layer, pre-mixed
     prs = lambda base, on: solid(mix(base, on, .10))  # noqa: E731
 
-    # buttons: tonal and pill-shaped (DMS's default); the default button is filled
-    B = 14
+    # buttons: tonal, 12 px corners (DMS: buttons up to 40 px tall use the m radius); the default button is filled
+    B = 12
     element(svg, "button", B, B, {"normal": (solid(SEC), None), "focused": (hov(SEC, ON_SEC), None),
                                   "pressed": (prs(SEC, ON_SEC), None), "toggled": (solid(PRI), None),
                                   "disabled": (tint(FG, .10), None)})
@@ -317,7 +317,7 @@ def config(p: Palette):
             "force_size_grip": "false", "centered_forms": "false", "kinetic_scrolling": "false",
             "noninteger_translucency": "false", "style_vertical_toolbars": "false", "single_top_toolbar": "true",
         },
-        "PanelButtonCommand": {**frame(14, "button", "button"), "frame": "true", "interior": "true", "text.default.color": ON_PRI,
+        "PanelButtonCommand": {**frame(12, "button", "button"), "frame": "true", "interior": "true", "text.default.color": ON_PRI,
                                "indicator.element": "arrow", "indicator.size": "16", **text(ON_SEC, **{"text.toggle.color": ON_PRI}),
                                "text.shadow": "0", "text.margin": "1", "text.iconspacing": "8",
                                "text.margin.top": "3", "text.margin.bottom": "3", "text.margin.left": "6",

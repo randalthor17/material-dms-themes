@@ -7,7 +7,7 @@
 
 /* --- buttons: filled (suggested), tonal (default), text (flat), outlined ---------------------------------- */
 button {
-  min-height: 24px; padding: 6px 16px; border-radius: 999px;
+  min-height: 24px; padding: 6px 16px; border-radius: 12px;
   background-color: @md_secondary_container; background-image: none; color: @md_on_secondary_container;
   border: none; box-shadow: none; font-weight: 500;
   transition: background-color 200ms cubic-bezier(.34, .8, .34, 1), border-radius 200ms cubic-bezier(.34, .8, .34, 1);
@@ -35,9 +35,9 @@ button.circular, button.image-button { padding: 6px; min-width: 24px; }
 button.pill { padding: 10px 32px; }
 button.osd { background-color: alpha(@md_inverse_surface, .9); color: @md_inverse_on_surface; }
 .linked > button { border-radius: 4px; margin: 0 1px; }
-.linked > button:first-child { border-radius: 999px 4px 4px 999px; }
-.linked > button:last-child { border-radius: 4px 999px 999px 4px; }
-.linked > button:only-child { border-radius: 999px; }
+.linked > button:first-child { border-radius: 12px 4px 4px 12px; }
+.linked > button:last-child { border-radius: 4px 12px 12px 4px; }
+.linked > button:only-child { border-radius: 12px; }
 .linked.vertical > button:first-child { border-radius: 12px 12px 4px 4px; }
 .linked.vertical > button:last-child { border-radius: 4px 4px 12px 12px; }
 
