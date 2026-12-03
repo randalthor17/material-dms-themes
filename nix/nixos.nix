@@ -1,15 +1,14 @@
 # NixOS module: the system parts. With Flatpak enabled it also installs what sandboxed apps need and exposes the themes:
 #  - the adw-gtk3 GTK theme extensions (org.gtk.Gtk3theme.adw-gtk3, -dark) and, for each installed KDE runtime, the
 #    Kvantum extension (org.kde.KStyle.Kvantum//<runtime branch>), by a oneshot service after the flatpaks are installed
-#  - a system-wide Flatpak override (flatpak override --system): the GTK, Kvantum and theme directories read-only and
-#    the style variables, the same as `material-dms-themes flatpak` writes per user
+# The override that exposes the themes is not written here: an imperative `flatpak override --system` would outlive the
+# module. The home-manager module writes it (flatpak.enable), as a managed file that goes when the module is disabled.
 # On the host: adw-gtk3 and the Kvantum Qt 5 and Qt 6 plugins. The user-side look is the home-manager module.
 self: { config, lib, options, pkgs, ... }:
 let
   cfg = config.programs.material-dms-themes;
   withNixFlatpak = options.services.flatpak ? packages;
   flatpak = "${pkgs.flatpak}/bin/flatpak";
-  filesystems = [ "xdg-config/gtk-3.0:ro" "xdg-config/gtk-4.0:ro" "xdg-data/themes:ro" "xdg-config/kdeglobals:ro" "xdg-config/Kvantum:ro" "xdg-config/material-dms-themes:ro" "~/.local/state/material-dms-themes:ro" "/nix/store:ro" ];
   script = pkgs.writeShellScript "material-dms-flatpak" ''
     set -u
     have() { ${flatpak} info --system "$1" >/dev/null 2>&1; }
@@ -22,8 +21,6 @@ let
       install "org.kde.KStyle.Kvantum//$branch"
     done
 
-    ${flatpak} override --system ${lib.concatMapStringsSep " " (f: "--filesystem=${f}") filesystems} \
-      --env=QT_STYLE_OVERRIDE=kvantum
   '';
 in {
   options.programs.material-dms-themes = {
@@ -32,7 +29,7 @@ in {
       type = lib.types.bool;
       default = config.services.flatpak.enable;
       defaultText = lib.literalExpression "config.services.flatpak.enable";
-      description = "Install the Flatpak theme extensions and set the system-wide override. On whenever Flatpak is.";
+      description = "Install the Flatpak theme extensions (adw-gtk3, Kvantum). On whenever Flatpak is.";
     };
   };
 
@@ -42,7 +39,7 @@ in {
     }
     (lib.mkIf cfg.flatpak.enable {
       systemd.services.material-dms-flatpak = {
-        description = "Flatpak theme extensions and override for material-dms-themes";
+        description = "Flatpak theme extensions for material-dms-themes";
         wants = [ "network-online.target" ];
         after = [ "network-online.target" ] ++ lib.optional withNixFlatpak "flatpak-managed-install.service";
         # nix-flatpak's install unit runs after multi-user.target, so waiting for it from there is a cycle: hang off it instead

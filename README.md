@@ -40,8 +40,8 @@ Without qtengine, select Kvantum with `QT_STYLE_OVERRIDE=kvantum`. With qtengine
 On NixOS the system module does all of this by itself, with no CLI step: `nixosModules.default` with `programs.material-dms-themes.enable = true`
 installs adw-gtk3 and the Kvantum Qt 5/6 plugins on the host and, whenever `services.flatpak.enable` is on, runs a oneshot service
 that installs the `org.gtk.Gtk3theme.adw-gtk3` (and `-dark`) extensions and `org.kde.KStyle.Kvantum` for each installed
-KDE runtime branch (system installation, after nix-flatpak's install), and sets a system-wide override with the paths and
-`QT_STYLE_OVERRIDE=kvantum` below. Elsewhere, the CLI does the same per user:
+KDE runtime branch (system installation, after nix-flatpak's install). It does not write the override, since an imperative `flatpak override --system` would outlive the module; the home-manager module (`flatpak.enable`) writes it as a managed file that goes when the module is disabled. Elsewhere, the CLI does the same per user. The override has the paths and
+`QT_STYLE_OVERRIDE=kvantum` below:
 
     material-dms-themes flatpak                       # merge the override into ~/.local/share/flatpak/overrides/global
     material-dms-themes flatpak --install-extensions  # also install the Kvantum extension for each KDE runtime
