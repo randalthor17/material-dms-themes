@@ -4,6 +4,7 @@
 #include <QAbstractButton>
 #include <QApplication>
 #include <QComboBox>
+#include <QDialogButtonBox>
 #include <QLineEdit>
 #include <QMenu>
 #include <QPainter>
@@ -184,7 +185,8 @@ QRect M3EStyle::subElementRect(SubElement e, const QStyleOption *o, const QWidge
 void M3EStyle::drawButtonBevel(const QStyleOptionButton *o, QPainter *p, const QWidget *w) const {
     const M3EColors &c = C(o);
     const bool enabled = on(o, State_Enabled), hover = on(o, State_MouseOver), down = on(o, State_Sunken), checked = on(o, State_On);
-    const bool flat = o->features & QStyleOptionButton::Flat, def = o->features & QStyleOptionButton::DefaultButton;
+    const bool inDialog = w && qobject_cast<QDialogButtonBox *>(w->parentWidget());    // dialog actions are text buttons
+    const bool flat = (o->features & QStyleOptionButton::Flat) || inDialog, def = (o->features & QStyleOptionButton::DefaultButton) && !inDialog;
     QColor bg, fg;
     if (flat && !checked) { bg = Qt::transparent; fg = c.primary; }
     else if (checked) { bg = c.secondary; fg = c.onSecondary; }
@@ -321,7 +323,8 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
     case CE_PushButtonLabel:
         if (const auto *b = qstyleoption_cast<const QStyleOptionButton *>(o)) {
             QStyleOptionButton copy(*b);
-            const bool flat = b->features & QStyleOptionButton::Flat, def = b->features & QStyleOptionButton::DefaultButton, checked = on(b, State_On);
+            const bool inDialog = w && qobject_cast<QDialogButtonBox *>(w->parentWidget());
+            const bool flat = (b->features & QStyleOptionButton::Flat) || inDialog, def = (b->features & QStyleOptionButton::DefaultButton) && !inDialog, checked = on(b, State_On);
             QColor fg = flat && !checked ? c.primary : checked ? c.onSecondary : def ? c.onPrimary : c.onSecondaryContainer;
             if (!on(b, State_Enabled)) fg = withAlpha(c.onSurface, state_disabled_content);
             for (auto g : {QPalette::Active, QPalette::Inactive, QPalette::Disabled}) { copy.palette.setColor(g, QPalette::ButtonText, fg); copy.palette.setColor(g, QPalette::WindowText, fg); }

@@ -116,7 +116,11 @@ popover modelbutton:checked, popover modelbutton:selected { background-color: va
 /* ---- headerbar / windows / dialogs / tooltips ---- */
 headerbar { min-height: {{ m3e.button.md.height }}px; background-color: var(--m3-surface-container); box-shadow: none; border-bottom: none; color: var(--m3-on-surface); }
 window.dialog, dialog-host > dialog.floating, dialog.floating { border-radius: {{ m3e.shape.xl }}px; }
-window.dialog.message .response-area > button, dialog .response-area > button { min-height: {{ m3e.button.sm.height }}px; }
+window.dialog.message .response-area > button, dialog .response-area > button, .dialog-action-area > button, .dialog-action-box button {
+  background-color: transparent; background-image: none; color: var(--m3-primary); box-shadow: none; min-height: {{ m3e.button.sm.height }}px; }
+window.dialog.message .response-area > button:hover, dialog .response-area > button:hover { background-image: linear-gradient(alpha(currentColor, {{ m3e.state.hover }}), alpha(currentColor, {{ m3e.state.hover }})); box-shadow: none; }
+dialog .response-area > button.destructive-action, window.dialog.message .response-area > button.destructive-action { color: var(--m3-error); background-color: transparent; }
+dialog .response-area > button.suggested-action, window.dialog.message .response-area > button.suggested-action { color: var(--m3-primary); background-color: transparent; }
 tooltip, tooltip.background { border-radius: {{ m3e.shape.xs }}px; background-color: var(--m3-inverse-surface); color: var(--m3-inverse-on-surface); box-shadow: none; padding: {{ m3e.tooltip.pad_v }}px {{ m3e.tooltip.pad_h }}px; }
 
 /* ---- tabs ---- */

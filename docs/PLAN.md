@@ -69,6 +69,11 @@ docs/
 - **GTK4/libadwaita**: override CSS custom properties (full list in research notes) + a small stylesheet for radii/state layers; `--window-radius` etc left alone.
 - **GTK3**: `@define-color` set + widget CSS for buttons/entries/switch/scale/progress using token radii; settings.ini names theme.
 
+## Status snapshot (end of phase 4)
+Done: palette/DMS integration (baked matugen templates), KDE color schemes (light+dark), qtengine config, GTK 4/libadwaita, GTK 3,
+Qt Widgets style plugin, fidelity audit (docs/FIDELITY.md). Not done: Plasma desktop theme, KWin decoration, Qt Quick (QML) styling
+beyond colors, installer / home-manager / NixOS module, Flatpak extension for the style, hot reload of colors in the Qt style.
+
 ## Phases
 0. Done: research + branch.
 1a. Done: flake (pinned mcu main), palette step, tokens/m3e.toml, scripts/generate.sh + test.sh, smoke template.

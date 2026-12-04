@@ -139,3 +139,9 @@ window, .background, dialog { background-color: @m3_surface; color: @m3_on_surfa
 .view, iconview, textview text, treeview.view, list, .sidebar { background-color: @m3_view; color: @m3_on_surface; }
 list row { background-color: transparent; }
 .sidebar, placessidebar { background-color: @m3_surface_container_low; }
+
+/* dialog actions: text buttons (spec) */
+messagedialog .dialog-action-area button, dialog .dialog-action-area button { background-color: transparent; background-image: none; color: @m3_primary; box-shadow: none; }
+messagedialog .dialog-action-area button.destructive-action { color: @m3_error; background-color: transparent; }
+messagedialog .dialog-action-area button.suggested-action { color: @m3_primary; background-color: transparent; }
+messagedialog .dialog-action-area button:hover, dialog .dialog-action-area button:hover { background-image: linear-gradient(alpha(currentColor, {{ m3e.state.hover }}), alpha(currentColor, {{ m3e.state.hover }})); }

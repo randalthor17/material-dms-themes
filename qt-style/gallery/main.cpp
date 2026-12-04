@@ -80,6 +80,7 @@ int main(int argc, char **argv) {
     auto *tabs = new QTabWidget; tabs->addTab(new QLabel("  Page one"), "General"); tabs->addTab(new QLabel("  Two"), "Advanced"); tabs->addTab(new QLabel("  Three"), "About");
     auto *list = new QListWidget; list->addItems({"Wi-Fi", "Bluetooth", "Dark style", "Notifications"}); list->setCurrentRow(1);
     auto *h = new QHBoxLayout; h->addWidget(tabs, 1); h->addWidget(list, 1); root->addLayout(h, 1);
+    auto *bb = new QDialogButtonBox(QDialogButtonBox::Cancel | QDialogButtonBox::Ok); root->addWidget(bb);
     win.show();
     QMenu *m = nullptr;
     if (menu) { m = new QMenu(&win); m->addAction("New window"); m->addAction("Preferences"); m->addSeparator(); m->addAction("Settings");  m->addSeparator(); auto *a = m->addAction("Checked item"); a->setCheckable(true); a->setChecked(true); m->addAction("Quit"); }
