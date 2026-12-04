@@ -22,6 +22,13 @@ Pure matugen templates + static theme assets; no Python generator, no patched Ki
   This relaxes "stock only": the compiled QStyle ships as a Flatpak extension (org.kde.Platform matching) from NixOS.
 - Reference projects: see docs/research/reference-projects.md (m3e-gnome for GTK, DoodlebookOS for KDE).
 
+- Palette source (user): DankMaterialShell controls the colors. If `~/.cache/dms/dms-colors.json` exists (full 50 roles,
+  both modes, written by DMS on every theme build; DMS settings carry type/contrast/`matugenSpec`), we read it
+  (`m3e-palette --dms`). Only if it is missing do we run our own pipeline (matugen + material-color-utilities).
+  We still add `success`/`warning` roles (harmonized to DMS's source_color). DMS writes dank-colors.css, DankMatugen*.colors
+  and the qtengine config.json itself: ours are separate files, except gtk.css and qtengine config.json (installer must settle).
+  Trigger: a user systemd path unit on dms-colors.json (installer phase).
+
 ## Principles
 1. Single source of truth: `tokens/m3e.toml` (shape, spacing, type, state opacities, motion) mirrors docs/research/m3e-spec.md. Colors come only from matugen.
 2. Static structure + dynamic color: static files (SVGs, CSS structure) are templates with `{{ colors.* }}`; matugen renders them.

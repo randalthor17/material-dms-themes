@@ -17,5 +17,8 @@ for seed in '#6750A4' '#0B6E4F' '#C2410C'; do
     done
   done
 done
+"$root/scripts/generate.sh" --source dms --dms "$root/tests/fixtures/dms-colors.json" --out "$d/dms" >/dev/null
+jq -e '.scheme == "dms" and (.colors | has("surface_container_high") and has("success"))' "$d/dms/palette.json" >/dev/null
+for m in light dark; do python3 -I "$root/tools/check_kde.py" "$d/dms/kde/color-schemes/M3E-$m.colors"; done
 spec=$(jq -r .spec <(m3e-palette --color '#6750A4' --type scheme-cmf)); [ "$spec" = 2026 ] || { echo "cmf spec=$spec"; exit 1; }
 echo "ok"

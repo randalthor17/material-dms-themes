@@ -1,0 +1,3137 @@
+{
+  "colors": {
+    "primary_palette_key_color": {
+      "light": {
+        "hex": "#7d6fa2",
+        "hex_stripped": "7d6fa2",
+        "hex_alpha": "#7d6fa2ff",
+        "hex_alpha_stripped": "7d6fa2ff",
+        "csv": "125,111,162",
+        "rgb": "rgb(125, 111, 162)",
+        "rgba": "rgba(125, 111, 162, 1)",
+        "red": "125",
+        "green": "111",
+        "blue": "162",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#7c7199",
+        "hex_stripped": "7c7199",
+        "hex_alpha": "#7c7199ff",
+        "hex_alpha_stripped": "7c7199ff",
+        "csv": "124,113,153",
+        "rgb": "rgb(124, 113, 153)",
+        "rgba": "rgba(124, 113, 153, 1)",
+        "red": "124",
+        "green": "113",
+        "blue": "153",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#7c7199",
+        "hex_stripped": "7c7199",
+        "hex_alpha": "#7c7199ff",
+        "hex_alpha_stripped": "7c7199ff",
+        "csv": "124,113,153",
+        "rgb": "rgb(124, 113, 153)",
+        "rgba": "rgba(124, 113, 153, 1)",
+        "red": "124",
+        "green": "113",
+        "blue": "153",
+        "alpha": "1"
+      }
+    },
+    "secondary_palette_key_color": {
+      "light": {
+        "hex": "#7b748a",
+        "hex_stripped": "7b748a",
+        "hex_alpha": "#7b748aff",
+        "hex_alpha_stripped": "7b748aff",
+        "csv": "123,116,138",
+        "rgb": "rgb(123, 116, 138)",
+        "rgba": "rgba(123, 116, 138, 1)",
+        "red": "123",
+        "green": "116",
+        "blue": "138",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#7b748a",
+        "hex_stripped": "7b748a",
+        "hex_alpha": "#7b748aff",
+        "hex_alpha_stripped": "7b748aff",
+        "csv": "123,116,138",
+        "rgb": "rgb(123, 116, 138)",
+        "rgba": "rgba(123, 116, 138, 1)",
+        "red": "123",
+        "green": "116",
+        "blue": "138",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#7b748a",
+        "hex_stripped": "7b748a",
+        "hex_alpha": "#7b748aff",
+        "hex_alpha_stripped": "7b748aff",
+        "csv": "123,116,138",
+        "rgb": "rgb(123, 116, 138)",
+        "rgba": "rgba(123, 116, 138, 1)",
+        "red": "123",
+        "green": "116",
+        "blue": "138",
+        "alpha": "1"
+      }
+    },
+    "tertiary_palette_key_color": {
+      "light": {
+        "hex": "#956989",
+        "hex_stripped": "956989",
+        "hex_alpha": "#956989ff",
+        "hex_alpha_stripped": "956989ff",
+        "csv": "149,105,137",
+        "rgb": "rgb(149, 105, 137)",
+        "rgba": "rgba(149, 105, 137, 1)",
+        "red": "149",
+        "green": "105",
+        "blue": "137",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#956989",
+        "hex_stripped": "956989",
+        "hex_alpha": "#956989ff",
+        "hex_alpha_stripped": "956989ff",
+        "csv": "149,105,137",
+        "rgb": "rgb(149, 105, 137)",
+        "rgba": "rgba(149, 105, 137, 1)",
+        "red": "149",
+        "green": "105",
+        "blue": "137",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#956989",
+        "hex_stripped": "956989",
+        "hex_alpha": "#956989ff",
+        "hex_alpha_stripped": "956989ff",
+        "csv": "149,105,137",
+        "rgb": "rgb(149, 105, 137)",
+        "rgba": "rgba(149, 105, 137, 1)",
+        "red": "149",
+        "green": "105",
+        "blue": "137",
+        "alpha": "1"
+      }
+    },
+    "neutral_palette_key_color": {
+      "light": {
+        "hex": "#79767c",
+        "hex_stripped": "79767c",
+        "hex_alpha": "#79767cff",
+        "hex_alpha_stripped": "79767cff",
+        "csv": "121,118,124",
+        "rgb": "rgb(121, 118, 124)",
+        "rgba": "rgba(121, 118, 124, 1)",
+        "red": "121",
+        "green": "118",
+        "blue": "124",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#79767c",
+        "hex_stripped": "79767c",
+        "hex_alpha": "#79767cff",
+        "hex_alpha_stripped": "79767cff",
+        "csv": "121,118,124",
+        "rgb": "rgb(121, 118, 124)",
+        "rgba": "rgba(121, 118, 124, 1)",
+        "red": "121",
+        "green": "118",
+        "blue": "124",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#79767c",
+        "hex_stripped": "79767c",
+        "hex_alpha": "#79767cff",
+        "hex_alpha_stripped": "79767cff",
+        "csv": "121,118,124",
+        "rgb": "rgb(121, 118, 124)",
+        "rgba": "rgba(121, 118, 124, 1)",
+        "red": "121",
+        "green": "118",
+        "blue": "124",
+        "alpha": "1"
+      }
+    },
+    "neutral_variant_palette_key_color": {
+      "light": {
+        "hex": "#7a7580",
+        "hex_stripped": "7a7580",
+        "hex_alpha": "#7a7580ff",
+        "hex_alpha_stripped": "7a7580ff",
+        "csv": "122,117,128",
+        "rgb": "rgb(122, 117, 128)",
+        "rgba": "rgba(122, 117, 128, 1)",
+        "red": "122",
+        "green": "117",
+        "blue": "128",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#7a7580",
+        "hex_stripped": "7a7580",
+        "hex_alpha": "#7a7580ff",
+        "hex_alpha_stripped": "7a7580ff",
+        "csv": "122,117,128",
+        "rgb": "rgb(122, 117, 128)",
+        "rgba": "rgba(122, 117, 128, 1)",
+        "red": "122",
+        "green": "117",
+        "blue": "128",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#7a7580",
+        "hex_stripped": "7a7580",
+        "hex_alpha": "#7a7580ff",
+        "hex_alpha_stripped": "7a7580ff",
+        "csv": "122,117,128",
+        "rgb": "rgb(122, 117, 128)",
+        "rgba": "rgba(122, 117, 128, 1)",
+        "red": "122",
+        "green": "117",
+        "blue": "128",
+        "alpha": "1"
+      }
+    },
+    "error_palette_key_color": {
+      "light": {
+        "hex": "#c74d61",
+        "hex_stripped": "c74d61",
+        "hex_alpha": "#c74d61ff",
+        "hex_alpha_stripped": "c74d61ff",
+        "csv": "199,77,97",
+        "rgb": "rgb(199, 77, 97)",
+        "rgba": "rgba(199, 77, 97, 1)",
+        "red": "199",
+        "green": "77",
+        "blue": "97",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#c74d61",
+        "hex_stripped": "c74d61",
+        "hex_alpha": "#c74d61ff",
+        "hex_alpha_stripped": "c74d61ff",
+        "csv": "199,77,97",
+        "rgb": "rgb(199, 77, 97)",
+        "rgba": "rgba(199, 77, 97, 1)",
+        "red": "199",
+        "green": "77",
+        "blue": "97",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#c74d61",
+        "hex_stripped": "c74d61",
+        "hex_alpha": "#c74d61ff",
+        "hex_alpha_stripped": "c74d61ff",
+        "csv": "199,77,97",
+        "rgb": "rgb(199, 77, 97)",
+        "rgba": "rgba(199, 77, 97, 1)",
+        "red": "199",
+        "green": "77",
+        "blue": "97",
+        "alpha": "1"
+      }
+    },
+    "background": {
+      "light": {
+        "hex": "#fdf7fe",
+        "hex_stripped": "fdf7fe",
+        "hex_alpha": "#fdf7feff",
+        "hex_alpha_stripped": "fdf7feff",
+        "csv": "253,247,254",
+        "rgb": "rgb(253, 247, 254)",
+        "rgba": "rgba(253, 247, 254, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "254",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      }
+    },
+    "on_background": {
+      "light": {
+        "hex": "#34313a",
+        "hex_stripped": "34313a",
+        "hex_alpha": "#34313aff",
+        "hex_alpha_stripped": "34313aff",
+        "csv": "52,49,58",
+        "rgb": "rgb(52, 49, 58)",
+        "rgba": "rgba(52, 49, 58, 1)",
+        "red": "52",
+        "green": "49",
+        "blue": "58",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#eae3ef",
+        "hex_stripped": "eae3ef",
+        "hex_alpha": "#eae3efff",
+        "hex_alpha_stripped": "eae3efff",
+        "csv": "234,227,239",
+        "rgb": "rgb(234, 227, 239)",
+        "rgba": "rgba(234, 227, 239, 1)",
+        "red": "234",
+        "green": "227",
+        "blue": "239",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#eae3ef",
+        "hex_stripped": "eae3ef",
+        "hex_alpha": "#eae3efff",
+        "hex_alpha_stripped": "eae3efff",
+        "csv": "234,227,239",
+        "rgb": "rgb(234, 227, 239)",
+        "rgba": "rgba(234, 227, 239, 1)",
+        "red": "234",
+        "green": "227",
+        "blue": "239",
+        "alpha": "1"
+      }
+    },
+    "surface": {
+      "light": {
+        "hex": "#fdf7fe",
+        "hex_stripped": "fdf7fe",
+        "hex_alpha": "#fdf7feff",
+        "hex_alpha_stripped": "fdf7feff",
+        "csv": "253,247,254",
+        "rgb": "rgb(253, 247, 254)",
+        "rgba": "rgba(253, 247, 254, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "254",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      }
+    },
+    "surface_dim": {
+      "light": {
+        "hex": "#ded8e4",
+        "hex_stripped": "ded8e4",
+        "hex_alpha": "#ded8e4ff",
+        "hex_alpha_stripped": "ded8e4ff",
+        "csv": "222,216,228",
+        "rgb": "rgb(222, 216, 228)",
+        "rgba": "rgba(222, 216, 228, 1)",
+        "red": "222",
+        "green": "216",
+        "blue": "228",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      }
+    },
+    "surface_bright": {
+      "light": {
+        "hex": "#fdf7fe",
+        "hex_stripped": "fdf7fe",
+        "hex_alpha": "#fdf7feff",
+        "hex_alpha_stripped": "fdf7feff",
+        "csv": "253,247,254",
+        "rgb": "rgb(253, 247, 254)",
+        "rgba": "rgba(253, 247, 254, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "254",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#2e2b34",
+        "hex_stripped": "2e2b34",
+        "hex_alpha": "#2e2b34ff",
+        "hex_alpha_stripped": "2e2b34ff",
+        "csv": "46,43,52",
+        "rgb": "rgb(46, 43, 52)",
+        "rgba": "rgba(46, 43, 52, 1)",
+        "red": "46",
+        "green": "43",
+        "blue": "52",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#2e2b34",
+        "hex_stripped": "2e2b34",
+        "hex_alpha": "#2e2b34ff",
+        "hex_alpha_stripped": "2e2b34ff",
+        "csv": "46,43,52",
+        "rgb": "rgb(46, 43, 52)",
+        "rgba": "rgba(46, 43, 52, 1)",
+        "red": "46",
+        "green": "43",
+        "blue": "52",
+        "alpha": "1"
+      }
+    },
+    "surface_container_lowest": {
+      "light": {
+        "hex": "#ffffff",
+        "hex_stripped": "ffffff",
+        "hex_alpha": "#ffffffff",
+        "hex_alpha_stripped": "ffffffff",
+        "csv": "255,255,255",
+        "rgb": "rgb(255, 255, 255)",
+        "rgba": "rgba(255, 255, 255, 1)",
+        "red": "255",
+        "green": "255",
+        "blue": "255",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      }
+    },
+    "surface_container_low": {
+      "light": {
+        "hex": "#f8f1fa",
+        "hex_stripped": "f8f1fa",
+        "hex_alpha": "#f8f1faff",
+        "hex_alpha_stripped": "f8f1faff",
+        "csv": "248,241,250",
+        "rgb": "rgb(248, 241, 250)",
+        "rgba": "rgba(248, 241, 250, 1)",
+        "red": "248",
+        "green": "241",
+        "blue": "250",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#141218",
+        "hex_stripped": "141218",
+        "hex_alpha": "#141218ff",
+        "hex_alpha_stripped": "141218ff",
+        "csv": "20,18,24",
+        "rgb": "rgb(20, 18, 24)",
+        "rgba": "rgba(20, 18, 24, 1)",
+        "red": "20",
+        "green": "18",
+        "blue": "24",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#141218",
+        "hex_stripped": "141218",
+        "hex_alpha": "#141218ff",
+        "hex_alpha_stripped": "141218ff",
+        "csv": "20,18,24",
+        "rgb": "rgb(20, 18, 24)",
+        "rgba": "rgba(20, 18, 24, 1)",
+        "red": "20",
+        "green": "18",
+        "blue": "24",
+        "alpha": "1"
+      }
+    },
+    "surface_container": {
+      "light": {
+        "hex": "#f2ecf5",
+        "hex_stripped": "f2ecf5",
+        "hex_alpha": "#f2ecf5ff",
+        "hex_alpha_stripped": "f2ecf5ff",
+        "csv": "242,236,245",
+        "rgb": "rgb(242, 236, 245)",
+        "rgba": "rgba(242, 236, 245, 1)",
+        "red": "242",
+        "green": "236",
+        "blue": "245",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#1b181f",
+        "hex_stripped": "1b181f",
+        "hex_alpha": "#1b181fff",
+        "hex_alpha_stripped": "1b181fff",
+        "csv": "27,24,31",
+        "rgb": "rgb(27, 24, 31)",
+        "rgba": "rgba(27, 24, 31, 1)",
+        "red": "27",
+        "green": "24",
+        "blue": "31",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#1b181f",
+        "hex_stripped": "1b181f",
+        "hex_alpha": "#1b181fff",
+        "hex_alpha_stripped": "1b181fff",
+        "csv": "27,24,31",
+        "rgb": "rgb(27, 24, 31)",
+        "rgba": "rgba(27, 24, 31, 1)",
+        "red": "27",
+        "green": "24",
+        "blue": "31",
+        "alpha": "1"
+      }
+    },
+    "surface_container_high": {
+      "light": {
+        "hex": "#ece6f0",
+        "hex_stripped": "ece6f0",
+        "hex_alpha": "#ece6f0ff",
+        "hex_alpha_stripped": "ece6f0ff",
+        "csv": "236,230,240",
+        "rgb": "rgb(236, 230, 240)",
+        "rgba": "rgba(236, 230, 240, 1)",
+        "red": "236",
+        "green": "230",
+        "blue": "240",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#211e26",
+        "hex_stripped": "211e26",
+        "hex_alpha": "#211e26ff",
+        "hex_alpha_stripped": "211e26ff",
+        "csv": "33,30,38",
+        "rgb": "rgb(33, 30, 38)",
+        "rgba": "rgba(33, 30, 38, 1)",
+        "red": "33",
+        "green": "30",
+        "blue": "38",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#211e26",
+        "hex_stripped": "211e26",
+        "hex_alpha": "#211e26ff",
+        "hex_alpha_stripped": "211e26ff",
+        "csv": "33,30,38",
+        "rgb": "rgb(33, 30, 38)",
+        "rgba": "rgba(33, 30, 38, 1)",
+        "red": "33",
+        "green": "30",
+        "blue": "38",
+        "alpha": "1"
+      }
+    },
+    "surface_container_highest": {
+      "light": {
+        "hex": "#e7e0ec",
+        "hex_stripped": "e7e0ec",
+        "hex_alpha": "#e7e0ecff",
+        "hex_alpha_stripped": "e7e0ecff",
+        "csv": "231,224,236",
+        "rgb": "rgb(231, 224, 236)",
+        "rgba": "rgba(231, 224, 236, 1)",
+        "red": "231",
+        "green": "224",
+        "blue": "236",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#27242d",
+        "hex_stripped": "27242d",
+        "hex_alpha": "#27242dff",
+        "hex_alpha_stripped": "27242dff",
+        "csv": "39,36,45",
+        "rgb": "rgb(39, 36, 45)",
+        "rgba": "rgba(39, 36, 45, 1)",
+        "red": "39",
+        "green": "36",
+        "blue": "45",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#27242d",
+        "hex_stripped": "27242d",
+        "hex_alpha": "#27242dff",
+        "hex_alpha_stripped": "27242dff",
+        "csv": "39,36,45",
+        "rgb": "rgb(39, 36, 45)",
+        "rgba": "rgba(39, 36, 45, 1)",
+        "red": "39",
+        "green": "36",
+        "blue": "45",
+        "alpha": "1"
+      }
+    },
+    "on_surface": {
+      "light": {
+        "hex": "#34313a",
+        "hex_stripped": "34313a",
+        "hex_alpha": "#34313aff",
+        "hex_alpha_stripped": "34313aff",
+        "csv": "52,49,58",
+        "rgb": "rgb(52, 49, 58)",
+        "rgba": "rgba(52, 49, 58, 1)",
+        "red": "52",
+        "green": "49",
+        "blue": "58",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#eae3ef",
+        "hex_stripped": "eae3ef",
+        "hex_alpha": "#eae3efff",
+        "hex_alpha_stripped": "eae3efff",
+        "csv": "234,227,239",
+        "rgb": "rgb(234, 227, 239)",
+        "rgba": "rgba(234, 227, 239, 1)",
+        "red": "234",
+        "green": "227",
+        "blue": "239",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#eae3ef",
+        "hex_stripped": "eae3ef",
+        "hex_alpha": "#eae3efff",
+        "hex_alpha_stripped": "eae3efff",
+        "csv": "234,227,239",
+        "rgb": "rgb(234, 227, 239)",
+        "rgba": "rgba(234, 227, 239, 1)",
+        "red": "234",
+        "green": "227",
+        "blue": "239",
+        "alpha": "1"
+      }
+    },
+    "surface_variant": {
+      "light": {
+        "hex": "#e7e0ec",
+        "hex_stripped": "e7e0ec",
+        "hex_alpha": "#e7e0ecff",
+        "hex_alpha_stripped": "e7e0ecff",
+        "csv": "231,224,236",
+        "rgb": "rgb(231, 224, 236)",
+        "rgba": "rgba(231, 224, 236, 1)",
+        "red": "231",
+        "green": "224",
+        "blue": "236",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#27242d",
+        "hex_stripped": "27242d",
+        "hex_alpha": "#27242dff",
+        "hex_alpha_stripped": "27242dff",
+        "csv": "39,36,45",
+        "rgb": "rgb(39, 36, 45)",
+        "rgba": "rgba(39, 36, 45, 1)",
+        "red": "39",
+        "green": "36",
+        "blue": "45",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#27242d",
+        "hex_stripped": "27242d",
+        "hex_alpha": "#27242dff",
+        "hex_alpha_stripped": "27242dff",
+        "csv": "39,36,45",
+        "rgb": "rgb(39, 36, 45)",
+        "rgba": "rgba(39, 36, 45, 1)",
+        "red": "39",
+        "green": "36",
+        "blue": "45",
+        "alpha": "1"
+      }
+    },
+    "on_surface_variant": {
+      "light": {
+        "hex": "#615d68",
+        "hex_stripped": "615d68",
+        "hex_alpha": "#615d68ff",
+        "hex_alpha_stripped": "615d68ff",
+        "csv": "97,93,104",
+        "rgb": "rgb(97, 93, 104)",
+        "rgba": "rgba(97, 93, 104, 1)",
+        "red": "97",
+        "green": "93",
+        "blue": "104",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#aea9b4",
+        "hex_stripped": "aea9b4",
+        "hex_alpha": "#aea9b4ff",
+        "hex_alpha_stripped": "aea9b4ff",
+        "csv": "174,169,180",
+        "rgb": "rgb(174, 169, 180)",
+        "rgba": "rgba(174, 169, 180, 1)",
+        "red": "174",
+        "green": "169",
+        "blue": "180",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#aea9b4",
+        "hex_stripped": "aea9b4",
+        "hex_alpha": "#aea9b4ff",
+        "hex_alpha_stripped": "aea9b4ff",
+        "csv": "174,169,180",
+        "rgb": "rgb(174, 169, 180)",
+        "rgba": "rgba(174, 169, 180, 1)",
+        "red": "174",
+        "green": "169",
+        "blue": "180",
+        "alpha": "1"
+      }
+    },
+    "outline": {
+      "light": {
+        "hex": "#7d7983",
+        "hex_stripped": "7d7983",
+        "hex_alpha": "#7d7983ff",
+        "hex_alpha_stripped": "7d7983ff",
+        "csv": "125,121,131",
+        "rgb": "rgb(125, 121, 131)",
+        "rgba": "rgba(125, 121, 131, 1)",
+        "red": "125",
+        "green": "121",
+        "blue": "131",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#78737e",
+        "hex_stripped": "78737e",
+        "hex_alpha": "#78737eff",
+        "hex_alpha_stripped": "78737eff",
+        "csv": "120,115,126",
+        "rgb": "rgb(120, 115, 126)",
+        "rgba": "rgba(120, 115, 126, 1)",
+        "red": "120",
+        "green": "115",
+        "blue": "126",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#78737e",
+        "hex_stripped": "78737e",
+        "hex_alpha": "#78737eff",
+        "hex_alpha_stripped": "78737eff",
+        "csv": "120,115,126",
+        "rgb": "rgb(120, 115, 126)",
+        "rgba": "rgba(120, 115, 126, 1)",
+        "red": "120",
+        "green": "115",
+        "blue": "126",
+        "alpha": "1"
+      }
+    },
+    "outline_variant": {
+      "light": {
+        "hex": "#b5b0bb",
+        "hex_stripped": "b5b0bb",
+        "hex_alpha": "#b5b0bbff",
+        "hex_alpha_stripped": "b5b0bbff",
+        "csv": "181,176,187",
+        "rgb": "rgb(181, 176, 187)",
+        "rgba": "rgba(181, 176, 187, 1)",
+        "red": "181",
+        "green": "176",
+        "blue": "187",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#4a4650",
+        "hex_stripped": "4a4650",
+        "hex_alpha": "#4a4650ff",
+        "hex_alpha_stripped": "4a4650ff",
+        "csv": "74,70,80",
+        "rgb": "rgb(74, 70, 80)",
+        "rgba": "rgba(74, 70, 80, 1)",
+        "red": "74",
+        "green": "70",
+        "blue": "80",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#4a4650",
+        "hex_stripped": "4a4650",
+        "hex_alpha": "#4a4650ff",
+        "hex_alpha_stripped": "4a4650ff",
+        "csv": "74,70,80",
+        "rgb": "rgb(74, 70, 80)",
+        "rgba": "rgba(74, 70, 80, 1)",
+        "red": "74",
+        "green": "70",
+        "blue": "80",
+        "alpha": "1"
+      }
+    },
+    "inverse_surface": {
+      "light": {
+        "hex": "#0f0d12",
+        "hex_stripped": "0f0d12",
+        "hex_alpha": "#0f0d12ff",
+        "hex_alpha_stripped": "0f0d12ff",
+        "csv": "15,13,18",
+        "rgb": "rgb(15, 13, 18)",
+        "rgba": "rgba(15, 13, 18, 1)",
+        "red": "15",
+        "green": "13",
+        "blue": "18",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#fdf7fe",
+        "hex_stripped": "fdf7fe",
+        "hex_alpha": "#fdf7feff",
+        "hex_alpha_stripped": "fdf7feff",
+        "csv": "253,247,254",
+        "rgb": "rgb(253, 247, 254)",
+        "rgba": "rgba(253, 247, 254, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "254",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#fdf7fe",
+        "hex_stripped": "fdf7fe",
+        "hex_alpha": "#fdf7feff",
+        "hex_alpha_stripped": "fdf7feff",
+        "csv": "253,247,254",
+        "rgb": "rgb(253, 247, 254)",
+        "rgba": "rgba(253, 247, 254, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "254",
+        "alpha": "1"
+      }
+    },
+    "inverse_on_surface": {
+      "light": {
+        "hex": "#a09ba1",
+        "hex_stripped": "a09ba1",
+        "hex_alpha": "#a09ba1ff",
+        "hex_alpha_stripped": "a09ba1ff",
+        "csv": "160,155,161",
+        "rgb": "rgb(160, 155, 161)",
+        "rgba": "rgba(160, 155, 161, 1)",
+        "red": "160",
+        "green": "155",
+        "blue": "161",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#575459",
+        "hex_stripped": "575459",
+        "hex_alpha": "#575459ff",
+        "hex_alpha_stripped": "575459ff",
+        "csv": "87,84,89",
+        "rgb": "rgb(87, 84, 89)",
+        "rgba": "rgba(87, 84, 89, 1)",
+        "red": "87",
+        "green": "84",
+        "blue": "89",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#575459",
+        "hex_stripped": "575459",
+        "hex_alpha": "#575459ff",
+        "hex_alpha_stripped": "575459ff",
+        "csv": "87,84,89",
+        "rgb": "rgb(87, 84, 89)",
+        "rgba": "rgba(87, 84, 89, 1)",
+        "red": "87",
+        "green": "84",
+        "blue": "89",
+        "alpha": "1"
+      }
+    },
+    "shadow": {
+      "light": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      }
+    },
+    "scrim": {
+      "light": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#000000",
+        "hex_stripped": "000000",
+        "hex_alpha": "#000000ff",
+        "hex_alpha_stripped": "000000ff",
+        "csv": "0,0,0",
+        "rgb": "rgb(0, 0, 0)",
+        "rgba": "rgba(0, 0, 0, 1)",
+        "red": "0",
+        "green": "0",
+        "blue": "0",
+        "alpha": "1"
+      }
+    },
+    "surface_tint": {
+      "light": {
+        "hex": "#655789",
+        "hex_stripped": "655789",
+        "hex_alpha": "#655789ff",
+        "hex_alpha_stripped": "655789ff",
+        "csv": "101,87,137",
+        "rgb": "rgb(101, 87, 137)",
+        "rgba": "rgba(101, 87, 137, 1)",
+        "red": "101",
+        "green": "87",
+        "blue": "137",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#cdc0ec",
+        "hex_stripped": "cdc0ec",
+        "hex_alpha": "#cdc0ecff",
+        "hex_alpha_stripped": "cdc0ecff",
+        "csv": "205,192,236",
+        "rgb": "rgb(205, 192, 236)",
+        "rgba": "rgba(205, 192, 236, 1)",
+        "red": "205",
+        "green": "192",
+        "blue": "236",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#cdc0ec",
+        "hex_stripped": "cdc0ec",
+        "hex_alpha": "#cdc0ecff",
+        "hex_alpha_stripped": "cdc0ecff",
+        "csv": "205,192,236",
+        "rgb": "rgb(205, 192, 236)",
+        "rgba": "rgba(205, 192, 236, 1)",
+        "red": "205",
+        "green": "192",
+        "blue": "236",
+        "alpha": "1"
+      }
+    },
+    "primary": {
+      "light": {
+        "hex": "#655789",
+        "hex_stripped": "655789",
+        "hex_alpha": "#655789ff",
+        "hex_alpha_stripped": "655789ff",
+        "csv": "101,87,137",
+        "rgb": "rgb(101, 87, 137)",
+        "rgba": "rgba(101, 87, 137, 1)",
+        "red": "101",
+        "green": "87",
+        "blue": "137",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#cdc0ec",
+        "hex_stripped": "cdc0ec",
+        "hex_alpha": "#cdc0ecff",
+        "hex_alpha_stripped": "cdc0ecff",
+        "csv": "205,192,236",
+        "rgb": "rgb(205, 192, 236)",
+        "rgba": "rgba(205, 192, 236, 1)",
+        "red": "205",
+        "green": "192",
+        "blue": "236",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#cdc0ec",
+        "hex_stripped": "cdc0ec",
+        "hex_alpha": "#cdc0ecff",
+        "hex_alpha_stripped": "cdc0ecff",
+        "csv": "205,192,236",
+        "rgb": "rgb(205, 192, 236)",
+        "rgba": "rgba(205, 192, 236, 1)",
+        "red": "205",
+        "green": "192",
+        "blue": "236",
+        "alpha": "1"
+      }
+    },
+    "primary_dim": {
+      "light": {
+        "hex": "#594b7c",
+        "hex_stripped": "594b7c",
+        "hex_alpha": "#594b7cff",
+        "hex_alpha_stripped": "594b7cff",
+        "csv": "89,75,124",
+        "rgb": "rgb(89, 75, 124)",
+        "rgba": "rgba(89, 75, 124, 1)",
+        "red": "89",
+        "green": "75",
+        "blue": "124",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#bfb2de",
+        "hex_stripped": "bfb2de",
+        "hex_alpha": "#bfb2deff",
+        "hex_alpha_stripped": "bfb2deff",
+        "csv": "191,178,222",
+        "rgb": "rgb(191, 178, 222)",
+        "rgba": "rgba(191, 178, 222, 1)",
+        "red": "191",
+        "green": "178",
+        "blue": "222",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#bfb2de",
+        "hex_stripped": "bfb2de",
+        "hex_alpha": "#bfb2deff",
+        "hex_alpha_stripped": "bfb2deff",
+        "csv": "191,178,222",
+        "rgb": "rgb(191, 178, 222)",
+        "rgba": "rgba(191, 178, 222, 1)",
+        "red": "191",
+        "green": "178",
+        "blue": "222",
+        "alpha": "1"
+      }
+    },
+    "on_primary": {
+      "light": {
+        "hex": "#fdf7ff",
+        "hex_stripped": "fdf7ff",
+        "hex_alpha": "#fdf7ffff",
+        "hex_alpha_stripped": "fdf7ffff",
+        "csv": "253,247,255",
+        "rgb": "rgb(253, 247, 255)",
+        "rgba": "rgba(253, 247, 255, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "255",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#443a5f",
+        "hex_stripped": "443a5f",
+        "hex_alpha": "#443a5fff",
+        "hex_alpha_stripped": "443a5fff",
+        "csv": "68,58,95",
+        "rgb": "rgb(68, 58, 95)",
+        "rgba": "rgba(68, 58, 95, 1)",
+        "red": "68",
+        "green": "58",
+        "blue": "95",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#443a5f",
+        "hex_stripped": "443a5f",
+        "hex_alpha": "#443a5fff",
+        "hex_alpha_stripped": "443a5fff",
+        "csv": "68,58,95",
+        "rgb": "rgb(68, 58, 95)",
+        "rgba": "rgba(68, 58, 95, 1)",
+        "red": "68",
+        "green": "58",
+        "blue": "95",
+        "alpha": "1"
+      }
+    },
+    "primary_container": {
+      "light": {
+        "hex": "#d4c3fd",
+        "hex_stripped": "d4c3fd",
+        "hex_alpha": "#d4c3fdff",
+        "hex_alpha_stripped": "d4c3fdff",
+        "csv": "212,195,253",
+        "rgb": "rgb(212, 195, 253)",
+        "rgba": "rgba(212, 195, 253, 1)",
+        "red": "212",
+        "green": "195",
+        "blue": "253",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#574d72",
+        "hex_stripped": "574d72",
+        "hex_alpha": "#574d72ff",
+        "hex_alpha_stripped": "574d72ff",
+        "csv": "87,77,114",
+        "rgb": "rgb(87, 77, 114)",
+        "rgba": "rgba(87, 77, 114, 1)",
+        "red": "87",
+        "green": "77",
+        "blue": "114",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#574d72",
+        "hex_stripped": "574d72",
+        "hex_alpha": "#574d72ff",
+        "hex_alpha_stripped": "574d72ff",
+        "csv": "87,77,114",
+        "rgb": "rgb(87, 77, 114)",
+        "rgba": "rgba(87, 77, 114, 1)",
+        "red": "87",
+        "green": "77",
+        "blue": "114",
+        "alpha": "1"
+      }
+    },
+    "on_primary_container": {
+      "light": {
+        "hex": "#493c6c",
+        "hex_stripped": "493c6c",
+        "hex_alpha": "#493c6cff",
+        "hex_alpha_stripped": "493c6cff",
+        "csv": "73,60,108",
+        "rgb": "rgb(73, 60, 108)",
+        "rgba": "rgba(73, 60, 108, 1)",
+        "red": "73",
+        "green": "60",
+        "blue": "108",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#e9deff",
+        "hex_stripped": "e9deff",
+        "hex_alpha": "#e9deffff",
+        "hex_alpha_stripped": "e9deffff",
+        "csv": "233,222,255",
+        "rgb": "rgb(233, 222, 255)",
+        "rgba": "rgba(233, 222, 255, 1)",
+        "red": "233",
+        "green": "222",
+        "blue": "255",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#e9deff",
+        "hex_stripped": "e9deff",
+        "hex_alpha": "#e9deffff",
+        "hex_alpha_stripped": "e9deffff",
+        "csv": "233,222,255",
+        "rgb": "rgb(233, 222, 255)",
+        "rgba": "rgba(233, 222, 255, 1)",
+        "red": "233",
+        "green": "222",
+        "blue": "255",
+        "alpha": "1"
+      }
+    },
+    "inverse_primary": {
+      "light": {
+        "hex": "#d4c3fd",
+        "hex_stripped": "d4c3fd",
+        "hex_alpha": "#d4c3fdff",
+        "hex_alpha_stripped": "d4c3fdff",
+        "csv": "212,195,253",
+        "rgb": "rgb(212, 195, 253)",
+        "rgba": "rgba(212, 195, 253, 1)",
+        "red": "212",
+        "green": "195",
+        "blue": "253",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#645980",
+        "hex_stripped": "645980",
+        "hex_alpha": "#645980ff",
+        "hex_alpha_stripped": "645980ff",
+        "csv": "100,89,128",
+        "rgb": "rgb(100, 89, 128)",
+        "rgba": "rgba(100, 89, 128, 1)",
+        "red": "100",
+        "green": "89",
+        "blue": "128",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#645980",
+        "hex_stripped": "645980",
+        "hex_alpha": "#645980ff",
+        "hex_alpha_stripped": "645980ff",
+        "csv": "100,89,128",
+        "rgb": "rgb(100, 89, 128)",
+        "rgba": "rgba(100, 89, 128, 1)",
+        "red": "100",
+        "green": "89",
+        "blue": "128",
+        "alpha": "1"
+      }
+    },
+    "primary_fixed": {
+      "light": {
+        "hex": "#d4c3fd",
+        "hex_stripped": "d4c3fd",
+        "hex_alpha": "#d4c3fdff",
+        "hex_alpha_stripped": "d4c3fdff",
+        "csv": "212,195,253",
+        "rgb": "rgb(212, 195, 253)",
+        "rgba": "rgba(212, 195, 253, 1)",
+        "red": "212",
+        "green": "195",
+        "blue": "253",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#ded0fe",
+        "hex_stripped": "ded0fe",
+        "hex_alpha": "#ded0feff",
+        "hex_alpha_stripped": "ded0feff",
+        "csv": "222,208,254",
+        "rgb": "rgb(222, 208, 254)",
+        "rgba": "rgba(222, 208, 254, 1)",
+        "red": "222",
+        "green": "208",
+        "blue": "254",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#ded0fe",
+        "hex_stripped": "ded0fe",
+        "hex_alpha": "#ded0feff",
+        "hex_alpha_stripped": "ded0feff",
+        "csv": "222,208,254",
+        "rgb": "rgb(222, 208, 254)",
+        "rgba": "rgba(222, 208, 254, 1)",
+        "red": "222",
+        "green": "208",
+        "blue": "254",
+        "alpha": "1"
+      }
+    },
+    "primary_fixed_dim": {
+      "light": {
+        "hex": "#c6b6ee",
+        "hex_stripped": "c6b6ee",
+        "hex_alpha": "#c6b6eeff",
+        "hex_alpha_stripped": "c6b6eeff",
+        "csv": "198,182,238",
+        "rgb": "rgb(198, 182, 238)",
+        "rgba": "rgba(198, 182, 238, 1)",
+        "red": "198",
+        "green": "182",
+        "blue": "238",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#d0c3ef",
+        "hex_stripped": "d0c3ef",
+        "hex_alpha": "#d0c3efff",
+        "hex_alpha_stripped": "d0c3efff",
+        "csv": "208,195,239",
+        "rgb": "rgb(208, 195, 239)",
+        "rgba": "rgba(208, 195, 239, 1)",
+        "red": "208",
+        "green": "195",
+        "blue": "239",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#d0c3ef",
+        "hex_stripped": "d0c3ef",
+        "hex_alpha": "#d0c3efff",
+        "hex_alpha_stripped": "d0c3efff",
+        "csv": "208,195,239",
+        "rgb": "rgb(208, 195, 239)",
+        "rgba": "rgba(208, 195, 239, 1)",
+        "red": "208",
+        "green": "195",
+        "blue": "239",
+        "alpha": "1"
+      }
+    },
+    "on_primary_fixed": {
+      "light": {
+        "hex": "#352857",
+        "hex_stripped": "352857",
+        "hex_alpha": "#352857ff",
+        "hex_alpha_stripped": "352857ff",
+        "csv": "53,40,87",
+        "rgb": "rgb(53, 40, 87)",
+        "rgba": "rgba(53, 40, 87, 1)",
+        "red": "53",
+        "green": "40",
+        "blue": "87",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#3c3256",
+        "hex_stripped": "3c3256",
+        "hex_alpha": "#3c3256ff",
+        "hex_alpha_stripped": "3c3256ff",
+        "csv": "60,50,86",
+        "rgb": "rgb(60, 50, 86)",
+        "rgba": "rgba(60, 50, 86, 1)",
+        "red": "60",
+        "green": "50",
+        "blue": "86",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#3c3256",
+        "hex_stripped": "3c3256",
+        "hex_alpha": "#3c3256ff",
+        "hex_alpha_stripped": "3c3256ff",
+        "csv": "60,50,86",
+        "rgb": "rgb(60, 50, 86)",
+        "rgba": "rgba(60, 50, 86, 1)",
+        "red": "60",
+        "green": "50",
+        "blue": "86",
+        "alpha": "1"
+      }
+    },
+    "on_primary_fixed_variant": {
+      "light": {
+        "hex": "#524576",
+        "hex_stripped": "524576",
+        "hex_alpha": "#524576ff",
+        "hex_alpha_stripped": "524576ff",
+        "csv": "82,69,118",
+        "rgb": "rgb(82, 69, 118)",
+        "rgba": "rgba(82, 69, 118, 1)",
+        "red": "82",
+        "green": "69",
+        "blue": "118",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#594e74",
+        "hex_stripped": "594e74",
+        "hex_alpha": "#594e74ff",
+        "hex_alpha_stripped": "594e74ff",
+        "csv": "89,78,116",
+        "rgb": "rgb(89, 78, 116)",
+        "rgba": "rgba(89, 78, 116, 1)",
+        "red": "89",
+        "green": "78",
+        "blue": "116",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#594e74",
+        "hex_stripped": "594e74",
+        "hex_alpha": "#594e74ff",
+        "hex_alpha_stripped": "594e74ff",
+        "csv": "89,78,116",
+        "rgb": "rgb(89, 78, 116)",
+        "rgba": "rgba(89, 78, 116, 1)",
+        "red": "89",
+        "green": "78",
+        "blue": "116",
+        "alpha": "1"
+      }
+    },
+    "secondary": {
+      "light": {
+        "hex": "#625c71",
+        "hex_stripped": "625c71",
+        "hex_alpha": "#625c71ff",
+        "hex_alpha_stripped": "625c71ff",
+        "csv": "98,92,113",
+        "rgb": "rgb(98, 92, 113)",
+        "rgba": "rgba(98, 92, 113, 1)",
+        "red": "98",
+        "green": "92",
+        "blue": "113",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#cbc2db",
+        "hex_stripped": "cbc2db",
+        "hex_alpha": "#cbc2dbff",
+        "hex_alpha_stripped": "cbc2dbff",
+        "csv": "203,194,219",
+        "rgb": "rgb(203, 194, 219)",
+        "rgba": "rgba(203, 194, 219, 1)",
+        "red": "203",
+        "green": "194",
+        "blue": "219",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#cbc2db",
+        "hex_stripped": "cbc2db",
+        "hex_alpha": "#cbc2dbff",
+        "hex_alpha_stripped": "cbc2dbff",
+        "csv": "203,194,219",
+        "rgb": "rgb(203, 194, 219)",
+        "rgba": "rgba(203, 194, 219, 1)",
+        "red": "203",
+        "green": "194",
+        "blue": "219",
+        "alpha": "1"
+      }
+    },
+    "secondary_dim": {
+      "light": {
+        "hex": "#565065",
+        "hex_stripped": "565065",
+        "hex_alpha": "#565065ff",
+        "hex_alpha_stripped": "565065ff",
+        "csv": "86,80,101",
+        "rgb": "rgb(86, 80, 101)",
+        "rgba": "rgba(86, 80, 101, 1)",
+        "red": "86",
+        "green": "80",
+        "blue": "101",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#beb5cd",
+        "hex_stripped": "beb5cd",
+        "hex_alpha": "#beb5cdff",
+        "hex_alpha_stripped": "beb5cdff",
+        "csv": "190,181,205",
+        "rgb": "rgb(190, 181, 205)",
+        "rgba": "rgba(190, 181, 205, 1)",
+        "red": "190",
+        "green": "181",
+        "blue": "205",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#beb5cd",
+        "hex_stripped": "beb5cd",
+        "hex_alpha": "#beb5cdff",
+        "hex_alpha_stripped": "beb5cdff",
+        "csv": "190,181,205",
+        "rgb": "rgb(190, 181, 205)",
+        "rgba": "rgba(190, 181, 205, 1)",
+        "red": "190",
+        "green": "181",
+        "blue": "205",
+        "alpha": "1"
+      }
+    },
+    "on_secondary": {
+      "light": {
+        "hex": "#fdf7ff",
+        "hex_stripped": "fdf7ff",
+        "hex_alpha": "#fdf7ffff",
+        "hex_alpha_stripped": "fdf7ffff",
+        "csv": "253,247,255",
+        "rgb": "rgb(253, 247, 255)",
+        "rgba": "rgba(253, 247, 255, 1)",
+        "red": "253",
+        "green": "247",
+        "blue": "255",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#433d51",
+        "hex_stripped": "433d51",
+        "hex_alpha": "#433d51ff",
+        "hex_alpha_stripped": "433d51ff",
+        "csv": "67,61,81",
+        "rgb": "rgb(67, 61, 81)",
+        "rgba": "rgba(67, 61, 81, 1)",
+        "red": "67",
+        "green": "61",
+        "blue": "81",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#433d51",
+        "hex_stripped": "433d51",
+        "hex_alpha": "#433d51ff",
+        "hex_alpha_stripped": "433d51ff",
+        "csv": "67,61,81",
+        "rgb": "rgb(67, 61, 81)",
+        "rgba": "rgba(67, 61, 81, 1)",
+        "red": "67",
+        "green": "61",
+        "blue": "81",
+        "alpha": "1"
+      }
+    },
+    "secondary_container": {
+      "light": {
+        "hex": "#e8def8",
+        "hex_stripped": "e8def8",
+        "hex_alpha": "#e8def8ff",
+        "hex_alpha_stripped": "e8def8ff",
+        "csv": "232,222,248",
+        "rgb": "rgb(232, 222, 248)",
+        "rgba": "rgba(232, 222, 248, 1)",
+        "red": "232",
+        "green": "222",
+        "blue": "248",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#3e384c",
+        "hex_stripped": "3e384c",
+        "hex_alpha": "#3e384cff",
+        "hex_alpha_stripped": "3e384cff",
+        "csv": "62,56,76",
+        "rgb": "rgb(62, 56, 76)",
+        "rgba": "rgba(62, 56, 76, 1)",
+        "red": "62",
+        "green": "56",
+        "blue": "76",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#3e384c",
+        "hex_stripped": "3e384c",
+        "hex_alpha": "#3e384cff",
+        "hex_alpha_stripped": "3e384cff",
+        "csv": "62,56,76",
+        "rgb": "rgb(62, 56, 76)",
+        "rgba": "rgba(62, 56, 76, 1)",
+        "red": "62",
+        "green": "56",
+        "blue": "76",
+        "alpha": "1"
+      }
+    },
+    "on_secondary_container": {
+      "light": {
+        "hex": "#554f63",
+        "hex_stripped": "554f63",
+        "hex_alpha": "#554f63ff",
+        "hex_alpha_stripped": "554f63ff",
+        "csv": "85,79,99",
+        "rgb": "rgb(85, 79, 99)",
+        "rgba": "rgba(85, 79, 99, 1)",
+        "red": "85",
+        "green": "79",
+        "blue": "99",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#c4bbd4",
+        "hex_stripped": "c4bbd4",
+        "hex_alpha": "#c4bbd4ff",
+        "hex_alpha_stripped": "c4bbd4ff",
+        "csv": "196,187,212",
+        "rgb": "rgb(196, 187, 212)",
+        "rgba": "rgba(196, 187, 212, 1)",
+        "red": "196",
+        "green": "187",
+        "blue": "212",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#c4bbd4",
+        "hex_stripped": "c4bbd4",
+        "hex_alpha": "#c4bbd4ff",
+        "hex_alpha_stripped": "c4bbd4ff",
+        "csv": "196,187,212",
+        "rgb": "rgb(196, 187, 212)",
+        "rgba": "rgba(196, 187, 212, 1)",
+        "red": "196",
+        "green": "187",
+        "blue": "212",
+        "alpha": "1"
+      }
+    },
+    "secondary_fixed": {
+      "light": {
+        "hex": "#e8def8",
+        "hex_stripped": "e8def8",
+        "hex_alpha": "#e8def8ff",
+        "hex_alpha_stripped": "e8def8ff",
+        "csv": "232,222,248",
+        "rgb": "rgb(232, 222, 248)",
+        "rgba": "rgba(232, 222, 248, 1)",
+        "red": "232",
+        "green": "222",
+        "blue": "248",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#e8def8",
+        "hex_stripped": "e8def8",
+        "hex_alpha": "#e8def8ff",
+        "hex_alpha_stripped": "e8def8ff",
+        "csv": "232,222,248",
+        "rgb": "rgb(232, 222, 248)",
+        "rgba": "rgba(232, 222, 248, 1)",
+        "red": "232",
+        "green": "222",
+        "blue": "248",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#e8def8",
+        "hex_stripped": "e8def8",
+        "hex_alpha": "#e8def8ff",
+        "hex_alpha_stripped": "e8def8ff",
+        "csv": "232,222,248",
+        "rgb": "rgb(232, 222, 248)",
+        "rgba": "rgba(232, 222, 248, 1)",
+        "red": "232",
+        "green": "222",
+        "blue": "248",
+        "alpha": "1"
+      }
+    },
+    "secondary_fixed_dim": {
+      "light": {
+        "hex": "#dad0ea",
+        "hex_stripped": "dad0ea",
+        "hex_alpha": "#dad0eaff",
+        "hex_alpha_stripped": "dad0eaff",
+        "csv": "218,208,234",
+        "rgb": "rgb(218, 208, 234)",
+        "rgba": "rgba(218, 208, 234, 1)",
+        "red": "218",
+        "green": "208",
+        "blue": "234",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#dad0ea",
+        "hex_stripped": "dad0ea",
+        "hex_alpha": "#dad0eaff",
+        "hex_alpha_stripped": "dad0eaff",
+        "csv": "218,208,234",
+        "rgb": "rgb(218, 208, 234)",
+        "rgba": "rgba(218, 208, 234, 1)",
+        "red": "218",
+        "green": "208",
+        "blue": "234",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#dad0ea",
+        "hex_stripped": "dad0ea",
+        "hex_alpha": "#dad0eaff",
+        "hex_alpha_stripped": "dad0eaff",
+        "csv": "218,208,234",
+        "rgb": "rgb(218, 208, 234)",
+        "rgba": "rgba(218, 208, 234, 1)",
+        "red": "218",
+        "green": "208",
+        "blue": "234",
+        "alpha": "1"
+      }
+    },
+    "on_secondary_fixed": {
+      "light": {
+        "hex": "#423c50",
+        "hex_stripped": "423c50",
+        "hex_alpha": "#423c50ff",
+        "hex_alpha_stripped": "423c50ff",
+        "csv": "66,60,80",
+        "rgb": "rgb(66, 60, 80)",
+        "rgba": "rgba(66, 60, 80, 1)",
+        "red": "66",
+        "green": "60",
+        "blue": "80",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#423c50",
+        "hex_stripped": "423c50",
+        "hex_alpha": "#423c50ff",
+        "hex_alpha_stripped": "423c50ff",
+        "csv": "66,60,80",
+        "rgb": "rgb(66, 60, 80)",
+        "rgba": "rgba(66, 60, 80, 1)",
+        "red": "66",
+        "green": "60",
+        "blue": "80",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#423c50",
+        "hex_stripped": "423c50",
+        "hex_alpha": "#423c50ff",
+        "hex_alpha_stripped": "423c50ff",
+        "csv": "66,60,80",
+        "rgb": "rgb(66, 60, 80)",
+        "rgba": "rgba(66, 60, 80, 1)",
+        "red": "66",
+        "green": "60",
+        "blue": "80",
+        "alpha": "1"
+      }
+    },
+    "on_secondary_fixed_variant": {
+      "light": {
+        "hex": "#5f586e",
+        "hex_stripped": "5f586e",
+        "hex_alpha": "#5f586eff",
+        "hex_alpha_stripped": "5f586eff",
+        "csv": "95,88,110",
+        "rgb": "rgb(95, 88, 110)",
+        "rgba": "rgba(95, 88, 110, 1)",
+        "red": "95",
+        "green": "88",
+        "blue": "110",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#5f586e",
+        "hex_stripped": "5f586e",
+        "hex_alpha": "#5f586eff",
+        "hex_alpha_stripped": "5f586eff",
+        "csv": "95,88,110",
+        "rgb": "rgb(95, 88, 110)",
+        "rgba": "rgba(95, 88, 110, 1)",
+        "red": "95",
+        "green": "88",
+        "blue": "110",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#5f586e",
+        "hex_stripped": "5f586e",
+        "hex_alpha": "#5f586eff",
+        "hex_alpha_stripped": "5f586eff",
+        "csv": "95,88,110",
+        "rgb": "rgb(95, 88, 110)",
+        "rgba": "rgba(95, 88, 110, 1)",
+        "red": "95",
+        "green": "88",
+        "blue": "110",
+        "alpha": "1"
+      }
+    },
+    "tertiary": {
+      "light": {
+        "hex": "#7b5270",
+        "hex_stripped": "7b5270",
+        "hex_alpha": "#7b5270ff",
+        "hex_alpha_stripped": "7b5270ff",
+        "csv": "123,82,112",
+        "rgb": "rgb(123, 82, 112)",
+        "rgba": "rgba(123, 82, 112, 1)",
+        "red": "123",
+        "green": "82",
+        "blue": "112",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#ffcfef",
+        "hex_stripped": "ffcfef",
+        "hex_alpha": "#ffcfefff",
+        "hex_alpha_stripped": "ffcfefff",
+        "csv": "255,207,239",
+        "rgb": "rgb(255, 207, 239)",
+        "rgba": "rgba(255, 207, 239, 1)",
+        "red": "255",
+        "green": "207",
+        "blue": "239",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#ffcfef",
+        "hex_stripped": "ffcfef",
+        "hex_alpha": "#ffcfefff",
+        "hex_alpha_stripped": "ffcfefff",
+        "csv": "255,207,239",
+        "rgb": "rgb(255, 207, 239)",
+        "rgba": "rgba(255, 207, 239, 1)",
+        "red": "255",
+        "green": "207",
+        "blue": "239",
+        "alpha": "1"
+      }
+    },
+    "tertiary_dim": {
+      "light": {
+        "hex": "#6e4664",
+        "hex_stripped": "6e4664",
+        "hex_alpha": "#6e4664ff",
+        "hex_alpha_stripped": "6e4664ff",
+        "csv": "110,70,100",
+        "rgb": "rgb(110, 70, 100)",
+        "rgba": "rgba(110, 70, 100, 1)",
+        "red": "110",
+        "green": "70",
+        "blue": "100",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      }
+    },
+    "on_tertiary": {
+      "light": {
+        "hex": "#fff7f9",
+        "hex_stripped": "fff7f9",
+        "hex_alpha": "#fff7f9ff",
+        "hex_alpha_stripped": "fff7f9ff",
+        "csv": "255,247,249",
+        "rgb": "rgb(255, 247, 249)",
+        "rgba": "rgba(255, 247, 249, 1)",
+        "red": "255",
+        "green": "247",
+        "blue": "249",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#69415f",
+        "hex_stripped": "69415f",
+        "hex_alpha": "#69415fff",
+        "hex_alpha_stripped": "69415fff",
+        "csv": "105,65,95",
+        "rgb": "rgb(105, 65, 95)",
+        "rgba": "rgba(105, 65, 95, 1)",
+        "red": "105",
+        "green": "65",
+        "blue": "95",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#69415f",
+        "hex_stripped": "69415f",
+        "hex_alpha": "#69415fff",
+        "hex_alpha_stripped": "69415fff",
+        "csv": "105,65,95",
+        "rgb": "rgb(105, 65, 95)",
+        "rgba": "rgba(105, 65, 95, 1)",
+        "red": "105",
+        "green": "65",
+        "blue": "95",
+        "alpha": "1"
+      }
+    },
+    "tertiary_container": {
+      "light": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      }
+    },
+    "on_tertiary_container": {
+      "light": {
+        "hex": "#5f3956",
+        "hex_stripped": "5f3956",
+        "hex_alpha": "#5f3956ff",
+        "hex_alpha_stripped": "5f3956ff",
+        "csv": "95,57,86",
+        "rgb": "rgb(95, 57, 86)",
+        "rgba": "rgba(95, 57, 86, 1)",
+        "red": "95",
+        "green": "57",
+        "blue": "86",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#5f3956",
+        "hex_stripped": "5f3956",
+        "hex_alpha": "#5f3956ff",
+        "hex_alpha_stripped": "5f3956ff",
+        "csv": "95,57,86",
+        "rgb": "rgb(95, 57, 86)",
+        "rgba": "rgba(95, 57, 86, 1)",
+        "red": "95",
+        "green": "57",
+        "blue": "86",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#5f3956",
+        "hex_stripped": "5f3956",
+        "hex_alpha": "#5f3956ff",
+        "hex_alpha_stripped": "5f3956ff",
+        "csv": "95,57,86",
+        "rgb": "rgb(95, 57, 86)",
+        "rgba": "rgba(95, 57, 86, 1)",
+        "red": "95",
+        "green": "57",
+        "blue": "86",
+        "alpha": "1"
+      }
+    },
+    "tertiary_fixed": {
+      "light": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#f4bfe3",
+        "hex_stripped": "f4bfe3",
+        "hex_alpha": "#f4bfe3ff",
+        "hex_alpha_stripped": "f4bfe3ff",
+        "csv": "244,191,227",
+        "rgb": "rgb(244, 191, 227)",
+        "rgba": "rgba(244, 191, 227, 1)",
+        "red": "244",
+        "green": "191",
+        "blue": "227",
+        "alpha": "1"
+      }
+    },
+    "tertiary_fixed_dim": {
+      "light": {
+        "hex": "#e5b2d5",
+        "hex_stripped": "e5b2d5",
+        "hex_alpha": "#e5b2d5ff",
+        "hex_alpha_stripped": "e5b2d5ff",
+        "csv": "229,178,213",
+        "rgb": "rgb(229, 178, 213)",
+        "rgba": "rgba(229, 178, 213, 1)",
+        "red": "229",
+        "green": "178",
+        "blue": "213",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#e5b2d5",
+        "hex_stripped": "e5b2d5",
+        "hex_alpha": "#e5b2d5ff",
+        "hex_alpha_stripped": "e5b2d5ff",
+        "csv": "229,178,213",
+        "rgb": "rgb(229, 178, 213)",
+        "rgba": "rgba(229, 178, 213, 1)",
+        "red": "229",
+        "green": "178",
+        "blue": "213",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#e5b2d5",
+        "hex_stripped": "e5b2d5",
+        "hex_alpha": "#e5b2d5ff",
+        "hex_alpha_stripped": "e5b2d5ff",
+        "csv": "229,178,213",
+        "rgb": "rgb(229, 178, 213)",
+        "rgba": "rgba(229, 178, 213, 1)",
+        "red": "229",
+        "green": "178",
+        "blue": "213",
+        "alpha": "1"
+      }
+    },
+    "on_tertiary_fixed": {
+      "light": {
+        "hex": "#4a2642",
+        "hex_stripped": "4a2642",
+        "hex_alpha": "#4a2642ff",
+        "hex_alpha_stripped": "4a2642ff",
+        "csv": "74,38,66",
+        "rgb": "rgb(74, 38, 66)",
+        "rgba": "rgba(74, 38, 66, 1)",
+        "red": "74",
+        "green": "38",
+        "blue": "66",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#4a2642",
+        "hex_stripped": "4a2642",
+        "hex_alpha": "#4a2642ff",
+        "hex_alpha_stripped": "4a2642ff",
+        "csv": "74,38,66",
+        "rgb": "rgb(74, 38, 66)",
+        "rgba": "rgba(74, 38, 66, 1)",
+        "red": "74",
+        "green": "38",
+        "blue": "66",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#4a2642",
+        "hex_stripped": "4a2642",
+        "hex_alpha": "#4a2642ff",
+        "hex_alpha_stripped": "4a2642ff",
+        "csv": "74,38,66",
+        "rgb": "rgb(74, 38, 66)",
+        "rgba": "rgba(74, 38, 66, 1)",
+        "red": "74",
+        "green": "38",
+        "blue": "66",
+        "alpha": "1"
+      }
+    },
+    "on_tertiary_fixed_variant": {
+      "light": {
+        "hex": "#694260",
+        "hex_stripped": "694260",
+        "hex_alpha": "#694260ff",
+        "hex_alpha_stripped": "694260ff",
+        "csv": "105,66,96",
+        "rgb": "rgb(105, 66, 96)",
+        "rgba": "rgba(105, 66, 96, 1)",
+        "red": "105",
+        "green": "66",
+        "blue": "96",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#694260",
+        "hex_stripped": "694260",
+        "hex_alpha": "#694260ff",
+        "hex_alpha_stripped": "694260ff",
+        "csv": "105,66,96",
+        "rgb": "rgb(105, 66, 96)",
+        "rgba": "rgba(105, 66, 96, 1)",
+        "red": "105",
+        "green": "66",
+        "blue": "96",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#694260",
+        "hex_stripped": "694260",
+        "hex_alpha": "#694260ff",
+        "hex_alpha_stripped": "694260ff",
+        "csv": "105,66,96",
+        "rgb": "rgb(105, 66, 96)",
+        "rgba": "rgba(105, 66, 96, 1)",
+        "red": "105",
+        "green": "66",
+        "blue": "96",
+        "alpha": "1"
+      }
+    },
+    "error": {
+      "light": {
+        "hex": "#a8364b",
+        "hex_stripped": "a8364b",
+        "hex_alpha": "#a8364bff",
+        "hex_alpha_stripped": "a8364bff",
+        "csv": "168,54,75",
+        "rgb": "rgb(168, 54, 75)",
+        "rgba": "rgba(168, 54, 75, 1)",
+        "red": "168",
+        "green": "54",
+        "blue": "75",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#f97386",
+        "hex_stripped": "f97386",
+        "hex_alpha": "#f97386ff",
+        "hex_alpha_stripped": "f97386ff",
+        "csv": "249,115,134",
+        "rgb": "rgb(249, 115, 134)",
+        "rgba": "rgba(249, 115, 134, 1)",
+        "red": "249",
+        "green": "115",
+        "blue": "134",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#f97386",
+        "hex_stripped": "f97386",
+        "hex_alpha": "#f97386ff",
+        "hex_alpha_stripped": "f97386ff",
+        "csv": "249,115,134",
+        "rgb": "rgb(249, 115, 134)",
+        "rgba": "rgba(249, 115, 134, 1)",
+        "red": "249",
+        "green": "115",
+        "blue": "134",
+        "alpha": "1"
+      }
+    },
+    "error_dim": {
+      "light": {
+        "hex": "#6b0221",
+        "hex_stripped": "6b0221",
+        "hex_alpha": "#6b0221ff",
+        "hex_alpha_stripped": "6b0221ff",
+        "csv": "107,2,33",
+        "rgb": "rgb(107, 2, 33)",
+        "rgba": "rgba(107, 2, 33, 1)",
+        "red": "107",
+        "green": "2",
+        "blue": "33",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#c44b5f",
+        "hex_stripped": "c44b5f",
+        "hex_alpha": "#c44b5fff",
+        "hex_alpha_stripped": "c44b5fff",
+        "csv": "196,75,95",
+        "rgb": "rgb(196, 75, 95)",
+        "rgba": "rgba(196, 75, 95, 1)",
+        "red": "196",
+        "green": "75",
+        "blue": "95",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#c44b5f",
+        "hex_stripped": "c44b5f",
+        "hex_alpha": "#c44b5fff",
+        "hex_alpha_stripped": "c44b5fff",
+        "csv": "196,75,95",
+        "rgb": "rgb(196, 75, 95)",
+        "rgba": "rgba(196, 75, 95, 1)",
+        "red": "196",
+        "green": "75",
+        "blue": "95",
+        "alpha": "1"
+      }
+    },
+    "on_error": {
+      "light": {
+        "hex": "#fff7f7",
+        "hex_stripped": "fff7f7",
+        "hex_alpha": "#fff7f7ff",
+        "hex_alpha_stripped": "fff7f7ff",
+        "csv": "255,247,247",
+        "rgb": "rgb(255, 247, 247)",
+        "rgba": "rgba(255, 247, 247, 1)",
+        "red": "255",
+        "green": "247",
+        "blue": "247",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#490013",
+        "hex_stripped": "490013",
+        "hex_alpha": "#490013ff",
+        "hex_alpha_stripped": "490013ff",
+        "csv": "73,0,19",
+        "rgb": "rgb(73, 0, 19)",
+        "rgba": "rgba(73, 0, 19, 1)",
+        "red": "73",
+        "green": "0",
+        "blue": "19",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#490013",
+        "hex_stripped": "490013",
+        "hex_alpha": "#490013ff",
+        "hex_alpha_stripped": "490013ff",
+        "csv": "73,0,19",
+        "rgb": "rgb(73, 0, 19)",
+        "rgba": "rgba(73, 0, 19, 1)",
+        "red": "73",
+        "green": "0",
+        "blue": "19",
+        "alpha": "1"
+      }
+    },
+    "error_container": {
+      "light": {
+        "hex": "#f97386",
+        "hex_stripped": "f97386",
+        "hex_alpha": "#f97386ff",
+        "hex_alpha_stripped": "f97386ff",
+        "csv": "249,115,134",
+        "rgb": "rgb(249, 115, 134)",
+        "rgba": "rgba(249, 115, 134, 1)",
+        "red": "249",
+        "green": "115",
+        "blue": "134",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#871c34",
+        "hex_stripped": "871c34",
+        "hex_alpha": "#871c34ff",
+        "hex_alpha_stripped": "871c34ff",
+        "csv": "135,28,52",
+        "rgb": "rgb(135, 28, 52)",
+        "rgba": "rgba(135, 28, 52, 1)",
+        "red": "135",
+        "green": "28",
+        "blue": "52",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#871c34",
+        "hex_stripped": "871c34",
+        "hex_alpha": "#871c34ff",
+        "hex_alpha_stripped": "871c34ff",
+        "csv": "135,28,52",
+        "rgb": "rgb(135, 28, 52)",
+        "rgba": "rgba(135, 28, 52, 1)",
+        "red": "135",
+        "green": "28",
+        "blue": "52",
+        "alpha": "1"
+      }
+    },
+    "on_error_container": {
+      "light": {
+        "hex": "#6e0523",
+        "hex_stripped": "6e0523",
+        "hex_alpha": "#6e0523ff",
+        "hex_alpha_stripped": "6e0523ff",
+        "csv": "110,5,35",
+        "rgb": "rgb(110, 5, 35)",
+        "rgba": "rgba(110, 5, 35, 1)",
+        "red": "110",
+        "green": "5",
+        "blue": "35",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#ff97a3",
+        "hex_stripped": "ff97a3",
+        "hex_alpha": "#ff97a3ff",
+        "hex_alpha_stripped": "ff97a3ff",
+        "csv": "255,151,163",
+        "rgb": "rgb(255, 151, 163)",
+        "rgba": "rgba(255, 151, 163, 1)",
+        "red": "255",
+        "green": "151",
+        "blue": "163",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#ff97a3",
+        "hex_stripped": "ff97a3",
+        "hex_alpha": "#ff97a3ff",
+        "hex_alpha_stripped": "ff97a3ff",
+        "csv": "255,151,163",
+        "rgb": "rgb(255, 151, 163)",
+        "rgba": "rgba(255, 151, 163, 1)",
+        "red": "255",
+        "green": "151",
+        "blue": "163",
+        "alpha": "1"
+      }
+    },
+    "source_color": {
+      "light": {
+        "hex": "#6750a4",
+        "hex_stripped": "6750a4",
+        "hex_alpha": "#6750a4ff",
+        "hex_alpha_stripped": "6750a4ff",
+        "csv": "103,80,164",
+        "rgb": "rgb(103, 80, 164)",
+        "rgba": "rgba(103, 80, 164, 1)",
+        "red": "103",
+        "green": "80",
+        "blue": "164",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#6750a4",
+        "hex_stripped": "6750a4",
+        "hex_alpha": "#6750a4ff",
+        "hex_alpha_stripped": "6750a4ff",
+        "csv": "103,80,164",
+        "rgb": "rgb(103, 80, 164)",
+        "rgba": "rgba(103, 80, 164, 1)",
+        "red": "103",
+        "green": "80",
+        "blue": "164",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#6750a4",
+        "hex_stripped": "6750a4",
+        "hex_alpha": "#6750a4ff",
+        "hex_alpha_stripped": "6750a4ff",
+        "csv": "103,80,164",
+        "rgb": "rgb(103, 80, 164)",
+        "rgba": "rgba(103, 80, 164, 1)",
+        "red": "103",
+        "green": "80",
+        "blue": "164",
+        "alpha": "1"
+      }
+    },
+    "success": {
+      "light": {
+        "hex": "#2e6a50",
+        "hex_stripped": "2e6a50",
+        "hex_alpha": "#2e6a50ff",
+        "hex_alpha_stripped": "2e6a50ff",
+        "csv": "46,106,80",
+        "rgb": "rgb(46, 106, 80)",
+        "rgba": "rgba(46, 106, 80, 1)",
+        "red": "46",
+        "green": "106",
+        "blue": "80",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#a2d1b8",
+        "hex_stripped": "a2d1b8",
+        "hex_alpha": "#a2d1b8ff",
+        "hex_alpha_stripped": "a2d1b8ff",
+        "csv": "162,209,184",
+        "rgb": "rgb(162, 209, 184)",
+        "rgba": "rgba(162, 209, 184, 1)",
+        "red": "162",
+        "green": "209",
+        "blue": "184",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#a2d1b8",
+        "hex_stripped": "a2d1b8",
+        "hex_alpha": "#a2d1b8ff",
+        "hex_alpha_stripped": "a2d1b8ff",
+        "csv": "162,209,184",
+        "rgb": "rgb(162, 209, 184)",
+        "rgba": "rgba(162, 209, 184, 1)",
+        "red": "162",
+        "green": "209",
+        "blue": "184",
+        "alpha": "1"
+      }
+    },
+    "on_success": {
+      "light": {
+        "hex": "#e6ffef",
+        "hex_stripped": "e6ffef",
+        "hex_alpha": "#e6ffefff",
+        "hex_alpha_stripped": "e6ffefff",
+        "csv": "230,255,239",
+        "rgb": "rgb(230, 255, 239)",
+        "rgba": "rgba(230, 255, 239, 1)",
+        "red": "230",
+        "green": "255",
+        "blue": "239",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#1c4835",
+        "hex_stripped": "1c4835",
+        "hex_alpha": "#1c4835ff",
+        "hex_alpha_stripped": "1c4835ff",
+        "csv": "28,72,53",
+        "rgb": "rgb(28, 72, 53)",
+        "rgba": "rgba(28, 72, 53, 1)",
+        "red": "28",
+        "green": "72",
+        "blue": "53",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#1c4835",
+        "hex_stripped": "1c4835",
+        "hex_alpha": "#1c4835ff",
+        "hex_alpha_stripped": "1c4835ff",
+        "csv": "28,72,53",
+        "rgb": "rgb(28, 72, 53)",
+        "rgba": "rgba(28, 72, 53, 1)",
+        "red": "28",
+        "green": "72",
+        "blue": "53",
+        "alpha": "1"
+      }
+    },
+    "success_container": {
+      "light": {
+        "hex": "#b2f0cf",
+        "hex_stripped": "b2f0cf",
+        "hex_alpha": "#b2f0cfff",
+        "hex_alpha_stripped": "b2f0cfff",
+        "csv": "178,240,207",
+        "rgb": "rgb(178, 240, 207)",
+        "rgba": "rgba(178, 240, 207, 1)",
+        "red": "178",
+        "green": "240",
+        "blue": "207",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#2f5b47",
+        "hex_stripped": "2f5b47",
+        "hex_alpha": "#2f5b47ff",
+        "hex_alpha_stripped": "2f5b47ff",
+        "csv": "47,91,71",
+        "rgb": "rgb(47, 91, 71)",
+        "rgba": "rgba(47, 91, 71, 1)",
+        "red": "47",
+        "green": "91",
+        "blue": "71",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#2f5b47",
+        "hex_stripped": "2f5b47",
+        "hex_alpha": "#2f5b47ff",
+        "hex_alpha_stripped": "2f5b47ff",
+        "csv": "47,91,71",
+        "rgb": "rgb(47, 91, 71)",
+        "rgba": "rgba(47, 91, 71, 1)",
+        "red": "47",
+        "green": "91",
+        "blue": "71",
+        "alpha": "1"
+      }
+    },
+    "on_success_container": {
+      "light": {
+        "hex": "#1f5c43",
+        "hex_stripped": "1f5c43",
+        "hex_alpha": "#1f5c43ff",
+        "hex_alpha_stripped": "1f5c43ff",
+        "csv": "31,92,67",
+        "rgb": "rgb(31, 92, 67)",
+        "rgba": "rgba(31, 92, 67, 1)",
+        "red": "31",
+        "green": "92",
+        "blue": "67",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#beeed4",
+        "hex_stripped": "beeed4",
+        "hex_alpha": "#beeed4ff",
+        "hex_alpha_stripped": "beeed4ff",
+        "csv": "190,238,212",
+        "rgb": "rgb(190, 238, 212)",
+        "rgba": "rgba(190, 238, 212, 1)",
+        "red": "190",
+        "green": "238",
+        "blue": "212",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#beeed4",
+        "hex_stripped": "beeed4",
+        "hex_alpha": "#beeed4ff",
+        "hex_alpha_stripped": "beeed4ff",
+        "csv": "190,238,212",
+        "rgb": "rgb(190, 238, 212)",
+        "rgba": "rgba(190, 238, 212, 1)",
+        "red": "190",
+        "green": "238",
+        "blue": "212",
+        "alpha": "1"
+      }
+    },
+    "warning": {
+      "light": {
+        "hex": "#845424",
+        "hex_stripped": "845424",
+        "hex_alpha": "#845424ff",
+        "hex_alpha_stripped": "845424ff",
+        "csv": "132,84,36",
+        "rgb": "rgb(132, 84, 36)",
+        "rgba": "rgba(132, 84, 36, 1)",
+        "red": "132",
+        "green": "84",
+        "blue": "36",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#f0bc8e",
+        "hex_stripped": "f0bc8e",
+        "hex_alpha": "#f0bc8eff",
+        "hex_alpha_stripped": "f0bc8eff",
+        "csv": "240,188,142",
+        "rgb": "rgb(240, 188, 142)",
+        "rgba": "rgba(240, 188, 142, 1)",
+        "red": "240",
+        "green": "188",
+        "blue": "142",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#f0bc8e",
+        "hex_stripped": "f0bc8e",
+        "hex_alpha": "#f0bc8eff",
+        "hex_alpha_stripped": "f0bc8eff",
+        "csv": "240,188,142",
+        "rgb": "rgb(240, 188, 142)",
+        "rgba": "rgba(240, 188, 142, 1)",
+        "red": "240",
+        "green": "188",
+        "blue": "142",
+        "alpha": "1"
+      }
+    },
+    "on_warning": {
+      "light": {
+        "hex": "#fff7f4",
+        "hex_stripped": "fff7f4",
+        "hex_alpha": "#fff7f4ff",
+        "hex_alpha_stripped": "fff7f4ff",
+        "csv": "255,247,244",
+        "rgb": "rgb(255, 247, 244)",
+        "rgba": "rgba(255, 247, 244, 1)",
+        "red": "255",
+        "green": "247",
+        "blue": "244",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#5b3815",
+        "hex_stripped": "5b3815",
+        "hex_alpha": "#5b3815ff",
+        "hex_alpha_stripped": "5b3815ff",
+        "csv": "91,56,21",
+        "rgb": "rgb(91, 56, 21)",
+        "rgba": "rgba(91, 56, 21, 1)",
+        "red": "91",
+        "green": "56",
+        "blue": "21",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#5b3815",
+        "hex_stripped": "5b3815",
+        "hex_alpha": "#5b3815ff",
+        "hex_alpha_stripped": "5b3815ff",
+        "csv": "91,56,21",
+        "rgb": "rgb(91, 56, 21)",
+        "rgba": "rgba(91, 56, 21, 1)",
+        "red": "91",
+        "green": "56",
+        "blue": "21",
+        "alpha": "1"
+      }
+    },
+    "warning_container": {
+      "light": {
+        "hex": "#ffbf85",
+        "hex_stripped": "ffbf85",
+        "hex_alpha": "#ffbf85ff",
+        "hex_alpha_stripped": "ffbf85ff",
+        "csv": "255,191,133",
+        "rgb": "rgb(255, 191, 133)",
+        "rgba": "rgba(255, 191, 133, 1)",
+        "red": "255",
+        "green": "191",
+        "blue": "133",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#704a25",
+        "hex_stripped": "704a25",
+        "hex_alpha": "#704a25ff",
+        "hex_alpha_stripped": "704a25ff",
+        "csv": "112,74,37",
+        "rgb": "rgb(112, 74, 37)",
+        "rgba": "rgba(112, 74, 37, 1)",
+        "red": "112",
+        "green": "74",
+        "blue": "37",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#704a25",
+        "hex_stripped": "704a25",
+        "hex_alpha": "#704a25ff",
+        "hex_alpha_stripped": "704a25ff",
+        "csv": "112,74,37",
+        "rgb": "rgb(112, 74, 37)",
+        "rgba": "rgba(112, 74, 37, 1)",
+        "red": "112",
+        "green": "74",
+        "blue": "37",
+        "alpha": "1"
+      }
+    },
+    "on_warning_container": {
+      "light": {
+        "hex": "#643a0a",
+        "hex_stripped": "643a0a",
+        "hex_alpha": "#643a0aff",
+        "hex_alpha_stripped": "643a0aff",
+        "csv": "100,58,10",
+        "rgb": "rgb(100, 58, 10)",
+        "rgba": "rgba(100, 58, 10, 1)",
+        "red": "100",
+        "green": "58",
+        "blue": "10",
+        "alpha": "1"
+      },
+      "dark": {
+        "hex": "#ffddc1",
+        "hex_stripped": "ffddc1",
+        "hex_alpha": "#ffddc1ff",
+        "hex_alpha_stripped": "ffddc1ff",
+        "csv": "255,221,193",
+        "rgb": "rgb(255, 221, 193)",
+        "rgba": "rgba(255, 221, 193, 1)",
+        "red": "255",
+        "green": "221",
+        "blue": "193",
+        "alpha": "1"
+      },
+      "default": {
+        "hex": "#ffddc1",
+        "hex_stripped": "ffddc1",
+        "hex_alpha": "#ffddc1ff",
+        "hex_alpha_stripped": "ffddc1ff",
+        "csv": "255,221,193",
+        "rgb": "rgb(255, 221, 193)",
+        "rgba": "rgba(255, 221, 193, 1)",
+        "red": "255",
+        "green": "221",
+        "blue": "193",
+        "alpha": "1"
+      }
+    }
+  },
+  "is_dark_mode": true,
+  "mode": "dark",
+  "scheme": "scheme-tonal-spot",
+  "spec": "2025",
+  "m3e": {
+    "shape": {
+      "none": 0,
+      "xs": 4,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "lg_inc": 20,
+      "xl": 28,
+      "xl_inc": 32,
+      "xxl": 48,
+      "full": 9999
+    },
+    "space": {
+      "s25": 2,
+      "s50": 4,
+      "s75": 6,
+      "s100": 8,
+      "s125": 10,
+      "s150": 12,
+      "s175": 14,
+      "s200": 16,
+      "s250": 20,
+      "s300": 24,
+      "s400": 32,
+      "s450": 36,
+      "s500": 40,
+      "s600": 48,
+      "s700": 56,
+      "s800": 64,
+      "s900": 72
+    },
+    "state": {
+      "hover": 0.08,
+      "focus": 0.1,
+      "pressed": 0.1,
+      "dragged": 0.16,
+      "disabled_container": 0.1,
+      "disabled_content": 0.38,
+      "focus_ring_width": 3,
+      "focus_ring_offset": 2
+    },
+    "elevation": {
+      "l0": 0,
+      "l1": 1,
+      "l2": 3,
+      "l3": 6,
+      "l4": 8,
+      "l5": 12
+    },
+    "motion": {
+      "fast_spatial_damping": 0.6,
+      "fast_spatial_stiffness": 800,
+      "default_spatial_damping": 0.8,
+      "default_spatial_stiffness": 380,
+      "slow_spatial_damping": 0.8,
+      "slow_spatial_stiffness": 200,
+      "fast_effects_stiffness": 3800,
+      "default_effects_stiffness": 1600,
+      "slow_effects_stiffness": 800,
+      "short": 150,
+      "medium": 300,
+      "long": 500
+    },
+    "type": {
+      "display_lg": {
+        "size": 57,
+        "line": 64,
+        "tracking": -0.25,
+        "weight": 400
+      },
+      "display_md": {
+        "size": 45,
+        "line": 52,
+        "tracking": 0,
+        "weight": 400
+      },
+      "display_sm": {
+        "size": 36,
+        "line": 44,
+        "tracking": 0,
+        "weight": 400
+      },
+      "headline_lg": {
+        "size": 32,
+        "line": 40,
+        "tracking": 0,
+        "weight": 400
+      },
+      "headline_md": {
+        "size": 28,
+        "line": 36,
+        "tracking": 0,
+        "weight": 400
+      },
+      "headline_sm": {
+        "size": 24,
+        "line": 32,
+        "tracking": 0,
+        "weight": 400
+      },
+      "title_lg": {
+        "size": 22,
+        "line": 28,
+        "tracking": 0,
+        "weight": 400
+      },
+      "title_md": {
+        "size": 16,
+        "line": 24,
+        "tracking": 0.15,
+        "weight": 500
+      },
+      "title_sm": {
+        "size": 14,
+        "line": 20,
+        "tracking": 0.1,
+        "weight": 500
+      },
+      "body_lg": {
+        "size": 16,
+        "line": 24,
+        "tracking": 0.5,
+        "weight": 400
+      },
+      "body_md": {
+        "size": 14,
+        "line": 20,
+        "tracking": 0.25,
+        "weight": 400
+      },
+      "body_sm": {
+        "size": 12,
+        "line": 16,
+        "tracking": 0.4,
+        "weight": 400
+      },
+      "label_lg": {
+        "size": 14,
+        "line": 20,
+        "tracking": 0.1,
+        "weight": 500
+      },
+      "label_md": {
+        "size": 12,
+        "line": 16,
+        "tracking": 0.5,
+        "weight": 500
+      },
+      "label_sm": {
+        "size": 11,
+        "line": 16,
+        "tracking": 0.5,
+        "weight": 500
+      }
+    },
+    "button": {
+      "xs": {
+        "height": 32,
+        "icon": 20,
+        "pad": 12,
+        "icon_gap": 4,
+        "outline": 1,
+        "square": "md",
+        "pressed": "sm",
+        "selected_round": "md",
+        "selected_square": "full",
+        "label": "label_lg",
+        "half": 16
+      },
+      "sm": {
+        "height": 40,
+        "icon": 20,
+        "pad": 16,
+        "icon_gap": 8,
+        "outline": 1,
+        "square": "md",
+        "pressed": "sm",
+        "selected_round": "md",
+        "selected_square": "md",
+        "label": "label_lg",
+        "half": 20
+      },
+      "md": {
+        "height": 56,
+        "icon": 24,
+        "pad": 24,
+        "icon_gap": 8,
+        "outline": 1,
+        "square": "lg",
+        "pressed": "md",
+        "selected_round": "lg",
+        "selected_square": "full",
+        "label": "title_md",
+        "half": 28
+      },
+      "lg": {
+        "height": 96,
+        "icon": 32,
+        "pad": 48,
+        "icon_gap": 12,
+        "outline": 2,
+        "square": "xl",
+        "pressed": "lg",
+        "selected_round": "xl",
+        "selected_square": "full",
+        "label": "headline_sm",
+        "half": 48
+      },
+      "xl": {
+        "height": 136,
+        "icon": 40,
+        "pad": 64,
+        "icon_gap": 16,
+        "outline": 3,
+        "square": "xl",
+        "pressed": "lg",
+        "selected_round": "xl",
+        "selected_square": "full",
+        "label": "headline_lg",
+        "half": 68
+      }
+    },
+    "icon_button": {
+      "sm": {
+        "height": 40,
+        "icon": 24,
+        "half": 20
+      }
+    },
+    "button_group": {
+      "gap": 12,
+      "connected_gap": 2,
+      "connected_inner": "sm"
+    },
+    "switch": {
+      "track_w": 52,
+      "track_h": 32,
+      "outline": 2,
+      "handle_off": 16,
+      "handle_on": 24,
+      "handle_pressed": 28,
+      "icon": 16,
+      "state_layer": 40
+    },
+    "slider": {
+      "track": 16,
+      "handle_w": 4,
+      "handle_h": 44,
+      "handle_w_pressed": 2,
+      "gap": 6,
+      "stop": 4,
+      "stop_gap": 4
+    },
+    "progress": {
+      "thickness": 4,
+      "wave_amplitude": 3,
+      "wave_length": 40,
+      "wave_length_indeterminate": 20,
+      "large_height": 10,
+      "stop": 4,
+      "gap": 4
+    },
+    "loading": {
+      "container": 48,
+      "active": 38
+    },
+    "checkbox": {
+      "box": 18,
+      "state_layer": 40,
+      "outline": 2
+    },
+    "radio": {
+      "icon": 20,
+      "state_layer": 40
+    },
+    "text_field": {
+      "outlined_radius": "xs",
+      "filled_radius_top": "xs",
+      "indicator": 1,
+      "indicator_focus": 2,
+      "outline": 1,
+      "outline_focus": 3,
+      "icon": 24
+    },
+    "chip": {
+      "height": 32,
+      "radius": "sm",
+      "icon": 18,
+      "outline": 1,
+      "half": 16
+    },
+    "list": {
+      "container": "lg",
+      "item": "xs",
+      "item_hover": "md",
+      "item_selected": "lg"
+    },
+    "menu": {
+      "radius": "lg",
+      "group_radius": "sm",
+      "group_pad": 4,
+      "item_h": 44,
+      "item_gap": 2,
+      "item_pad": 16,
+      "item_radius": "xs",
+      "item_selected_radius": "md"
+    },
+    "dialog": {
+      "radius": "xl"
+    },
+    "tooltip": {
+      "radius": "xs",
+      "min_h": 24,
+      "min_w": 40,
+      "max_w": 320,
+      "pad_h": 8,
+      "pad_v": 4
+    },
+    "tab": {
+      "height": 48,
+      "indicator": 3,
+      "icon": 24,
+      "half": 24
+    },
+    "toolbar": {
+      "radius": "lg",
+      "height": 56,
+      "medium_height": 80,
+      "half": 28
+    },
+    "navigation_bar": {
+      "indicator_h": 32,
+      "indicator_w": 56
+    },
+    "font": {
+      "family": "Roboto Flex",
+      "fixed": "monospace",
+      "size": 10
+    }
+  }
+}
