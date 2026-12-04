@@ -104,7 +104,7 @@ list.boxed-list > row:first-child { border-top-left-radius: {{ m3e.shape.lg }}px
 list.boxed-list > row:last-child { border-bottom-left-radius: {{ m3e.shape.lg }}px; border-bottom-right-radius: {{ m3e.shape.lg }}px; }
 row:hover { background-image: linear-gradient(alpha(currentColor, {{ m3e.state.hover }}), alpha(currentColor, {{ m3e.state.hover }})); }
 row:selected, row.activatable:selected { background-color: var(--m3-secondary-container); color: var(--m3-on-secondary-container); border-radius: {{ m3e.shape.lg }}px; }
-.navigation-sidebar row { min-height: {{ m3e.menu.item_h }}px; border-radius: {{ m3e.button.sm.half }}px; margin: {{ m3e.menu.item_gap }}px {{ m3e.space.s100 }}px; padding: 0 {{ m3e.space.s200 }}px; }
+.navigation-sidebar row { min-height: {{ m3e.density.list_row }}px; border-radius: {{ m3e.button.sm.half }}px; margin: {{ m3e.menu.item_gap }}px {{ m3e.space.s100 }}px; padding: 0 {{ m3e.space.s200 }}px; }
 .navigation-sidebar row:selected { background-color: var(--m3-secondary-container); color: var(--m3-on-secondary-container); }
 
 /* ---- popover menus (expressive): container lg, items xs, selected md ---- */

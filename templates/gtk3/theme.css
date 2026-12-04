@@ -1,0 +1,4 @@
+/* M3E for GTK 3: Adwaita base in the running mode (chosen by matugen when Dux renders this), then the M3E colors.
+   GTK 3 ignores the portal color-scheme and only re-reads themes on restart, so the mode is baked in per theme change. */
+<* if {{ is_dark_mode }} *>@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");<* else *>@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained.css");<* endif *>
+@import url("m3e-colors.css");

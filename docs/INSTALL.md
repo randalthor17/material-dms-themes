@@ -24,8 +24,7 @@ change the wallpaper once to rewrite `gtk.css`.
 ## Limits
 - Flatpak apps get the colors (kdeglobals / gtk dirs are exposed) but not the Qt style: the style would have to ship as a Flatpak
   extension per KDE runtime (not done yet).
-- GTK 3 dark variant: `gtk-dark.css` is used when the app asks for a dark theme (`gtk-application-prefer-dark-theme`); GTK 3 does
-  not follow the portal color-scheme by itself.
+- GTK 3 follows the running mode through the generated theme (Adwaita base chosen at render time), but only re-reads it when an app starts.
 - Colors in running Qt apps are read at startup; restart apps after a theme change.
 
 ## Apps to try (host, via qtengine style m3e + generated colors)

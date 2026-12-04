@@ -263,3 +263,6 @@ container_light = "#FFDDB0"
 container_dark = "#693F00"
 on_container_light = "#2B1700"
 on_container_dark = "#FFDDB0"
+
+[density]          # desktop adaptation: spec list rows are 56 dp, too tall for sidebars/file lists; both toolkits use the same
+list_row = 36

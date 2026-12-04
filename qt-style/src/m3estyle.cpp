@@ -162,7 +162,7 @@ QSize M3EStyle::sizeFromContents(ContentsType t, const QStyleOption *o, const QS
         if (t == CT_SpinBox) r.setWidth(s.width() + 24 + space_s150 + 8);
         return r;
     }
-    case CT_ItemViewItem: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(std::max(r.height() + 6, 32)); return r; }   // dense desktop lists (spec rows are 56 dp: too tall for sidebars)
+    case CT_ItemViewItem: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(std::max(r.height() + 6, density_list_row)); return r; }   // dense desktop lists, same value as the GTK sidebar rows
     case CT_TabBarTab: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(tab_height); r.setWidth(r.width() + space_s200); return r; }
     case CT_MenuItem: {
         QSize r = QProxyStyle::sizeFromContents(t, o, s, w);
@@ -328,6 +328,7 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
             QColor fg = flat && !checked ? c.primary : checked ? c.onSecondary : def ? c.onPrimary : c.onSecondaryContainer;
             if (!on(b, State_Enabled)) fg = withAlpha(c.onSurface, state_disabled_content);
             for (auto g : {QPalette::Active, QPalette::Inactive, QPalette::Disabled}) { copy.palette.setColor(g, QPalette::ButtonText, fg); copy.palette.setColor(g, QPalette::WindowText, fg); }
+            QFont f = p->font(); f.setWeight(QFont::Medium); p->setFont(f);               // label-large is weight 500 (GTK buttons too)
             QProxyStyle::drawControl(e, &copy, p, w); return;
         }
         break;

@@ -61,7 +61,7 @@ def render(src, mode):
     if mode == "auto":   # keep `default` roles (DMS picks the mode); only the view surface and status colors vary by mode
         text = re.sub(r"\{\{ colors\.@VIEW@\.default\.(hex|csv) \}\}",
                       lambda m: "<* if {{ is_dark_mode }} *>{{ colors.%s.default.%s }}<* else *>{{ colors.%s.default.%s }}<* endif *>" % (VIEW["dark"], m.group(1), VIEW["light"], m.group(1)), text)
-        text = text.replace("M3E-@MODE@", "M3E").replace("M3E @Mode@", "M3E")
+        text = text.replace("M3E-@MODE@", "M3E").replace("M3E @Mode@", "M3E").replace("@MODE@", "auto").replace("@Mode@", "Auto")
         return expand(text, mode)
     if "@DARKVARS@" in text: text = text.replace("@DARKVARS@", dark_vars())
     if mode:
