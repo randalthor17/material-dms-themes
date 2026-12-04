@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Phase-1 checks: generation works for fixture seeds x schemes x modes and every role/token resolves.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd); d=$(mktemp -d); trap 'rm -rf "$d"' EXIT
+for seed in '#6750A4' '#0B6E4F' '#C2410C'; do
+  for type in scheme-tonal-spot scheme-expressive scheme-cmf; do
+    for mode in light dark; do
+      "$root/scripts/generate.sh" --color "$seed" --type "$type" --mode "$mode" --out "$d/o" >/dev/null
+      grep -q "^primary=#" "$d/o/smoke.txt" && grep -q "button_sm_height=40dp" "$d/o/smoke.txt" || { echo "FAIL $seed $type $mode"; exit 1; }
+      jq -e '.colors | length >= 50' "$d/o/palette.json" >/dev/null
+    done
+  done
+done
+spec=$(jq -r .spec <(m3e-palette --color '#6750A4' --type scheme-cmf)); [ "$spec" = 2026 ] || { echo "cmf spec=$spec"; exit 1; }
+echo "ok"

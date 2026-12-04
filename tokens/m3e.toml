@@ -1,0 +1,232 @@
+# Material 3 Expressive design tokens, in dp (1dp = 1px at 96 dpi; backends scale).
+# Source: androidx compose material3 tokens (docs/research/m3e-component-tokens.md) and m3.material.io (docs/research/m3-site).
+# Exposed to matugen templates as {{ m3e.<table>.<key> }} (see tools/tokens.py). Shapes named after the token (CornerMedium -> md).
+
+[shape]            # corner radius scale
+none = 0
+xs = 4
+sm = 8
+md = 12
+lg = 16
+lg_inc = 20
+xl = 28
+xl_inc = 32
+xxl = 48
+full = 9999        # pill; backends clamp to height/2 (GTK cannot interpolate huge radii)
+
+[space]            # MeasurementTokens
+s25 = 2
+s50 = 4
+s75 = 6
+s100 = 8
+s125 = 10
+s150 = 12
+s175 = 14
+s200 = 16
+s250 = 20
+s300 = 24
+s400 = 32
+s450 = 36
+s500 = 40
+s600 = 48
+s700 = 56
+s800 = 64
+s900 = 72
+
+[state]            # state-layer and disabled opacities
+hover = 0.08
+focus = 0.10
+pressed = 0.10
+dragged = 0.16
+disabled_container = 0.10
+disabled_content = 0.38
+focus_ring_width = 3
+focus_ring_offset = 2
+
+[elevation]        # dp
+l0 = 0
+l1 = 1
+l2 = 3
+l3 = 6
+l4 = 8
+l5 = 12
+
+[motion]           # springs (damping, stiffness) and durations (ms); toolkits approximate springs
+fast_spatial_damping = 0.6
+fast_spatial_stiffness = 800
+default_spatial_damping = 0.8
+default_spatial_stiffness = 380
+slow_spatial_damping = 0.8
+slow_spatial_stiffness = 200
+fast_effects_stiffness = 3800
+default_effects_stiffness = 1600
+slow_effects_stiffness = 800
+short = 150
+medium = 300
+long = 500
+
+[type]             # size/line height in sp, tracking in sp, weight
+display_lg   = { size = 57, line = 64, tracking = -0.25, weight = 400 }
+display_md   = { size = 45, line = 52, tracking = 0, weight = 400 }
+display_sm   = { size = 36, line = 44, tracking = 0, weight = 400 }
+headline_lg  = { size = 32, line = 40, tracking = 0, weight = 400 }
+headline_md  = { size = 28, line = 36, tracking = 0, weight = 400 }
+headline_sm  = { size = 24, line = 32, tracking = 0, weight = 400 }
+title_lg     = { size = 22, line = 28, tracking = 0, weight = 400 }
+title_md     = { size = 16, line = 24, tracking = 0.15, weight = 500 }
+title_sm     = { size = 14, line = 20, tracking = 0.1, weight = 500 }
+body_lg      = { size = 16, line = 24, tracking = 0.5, weight = 400 }
+body_md      = { size = 14, line = 20, tracking = 0.25, weight = 400 }
+body_sm      = { size = 12, line = 16, tracking = 0.4, weight = 400 }
+label_lg     = { size = 14, line = 20, tracking = 0.1, weight = 500 }
+label_md     = { size = 12, line = 16, tracking = 0.5, weight = 500 }
+label_sm     = { size = 11, line = 16, tracking = 0.5, weight = 500 }
+
+# --- components -------------------------------------------------------------
+[button.xs]        # shape_round = full; square/pressed/selected radii as shape names
+height = 32
+icon = 20
+pad = 12
+icon_gap = 4
+outline = 1
+square = "md"
+pressed = "sm"
+selected_round = "md"
+selected_square = "full"
+label = "label_lg"
+[button.sm]
+height = 40
+icon = 20
+pad = 16
+icon_gap = 8
+outline = 1
+square = "md"
+pressed = "sm"
+selected_round = "md"
+selected_square = "md"
+label = "label_lg"
+[button.md]
+height = 56
+icon = 24
+pad = 24
+icon_gap = 8
+outline = 1
+square = "lg"
+pressed = "md"
+selected_round = "lg"
+selected_square = "full"
+label = "title_md"
+[button.lg]
+height = 96
+icon = 32
+pad = 48
+icon_gap = 12
+outline = 2
+square = "xl"
+pressed = "lg"
+selected_round = "xl"
+selected_square = "full"
+label = "headline_sm"
+[button.xl]
+height = 136
+icon = 40
+pad = 64
+icon_gap = 16
+outline = 3
+square = "xl"
+pressed = "lg"
+selected_round = "xl"
+selected_square = "full"
+label = "headline_lg"
+
+[icon_button.sm]
+height = 40
+icon = 24
+[button_group]
+gap = 12
+connected_gap = 2
+connected_inner = "sm"
+
+[switch]
+track_w = 52
+track_h = 32
+outline = 2
+handle_off = 16
+handle_on = 24
+handle_pressed = 28
+icon = 16
+state_layer = 40
+
+[slider]
+track = 16
+handle_w = 4
+handle_h = 44
+handle_w_pressed = 2
+gap = 6
+stop = 4
+stop_gap = 4
+
+[progress]
+thickness = 4
+wave_amplitude = 3
+wave_length = 40
+wave_length_indeterminate = 20
+large_height = 10
+stop = 4
+gap = 4
+
+[loading]
+container = 48
+active = 38
+
+[checkbox]
+box = 18
+state_layer = 40
+outline = 2
+[radio]
+icon = 20
+state_layer = 40
+
+[text_field]
+outlined_radius = "xs"
+filled_radius_top = "xs"
+indicator = 1
+indicator_focus = 2
+outline = 1
+outline_focus = 3
+icon = 24
+
+[chip]
+height = 32
+radius = "sm"
+icon = 18
+outline = 1
+
+[list]
+container = "lg"
+item = "xs"
+item_hover = "md"
+item_selected = "lg"
+
+[menu]
+radius = "xs"
+[dialog]
+radius = "xl"
+[tooltip]
+radius = "xs"
+min_h = 24
+min_w = 40
+max_w = 320
+pad_h = 8
+pad_v = 4
+[tab]
+height = 48
+indicator = 3
+icon = 24
+[toolbar]
+radius = "lg"
+height = 56
+medium_height = 80
+[navigation_bar]
+indicator_h = 32
+indicator_w = 56

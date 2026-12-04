@@ -1,0 +1,164 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Segmented buttons
+Segmented buttons help people select options, switch views, or sort elements
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Segmented buttons
+Availability & resources
+M3 Expressive update
+Differences from M2
+link
+Copy link
+star
+Note:Segmented buttons are no longer recommended in the Material 3 expressive update. For those who have updated, use the connected button group instead, which has mostly the same functionality but with an updated visual design.
+link
+Copy link
+
+Segmented buttons can contain icons, label text, or both
+
+Two variants: single-select and multi-select
+
+Use for simple choices between two to five items (for more items or complex choices, use chips)
+
+link
+Copy link
+Single-select segmented button
+Multi-select segmented button
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+The segmented button is no longer recommended. Use the connected button group instead. More on M3 Expressive
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+Color: New color mappings and compatibility with dynamic color
+
+Icons: Optional check icon to indicate selected state
+
+Layout: Taller container height of 40dp
+
+Name and variants: Segmented buttons were previously known as toggle buttons. They now have two official variants: single-select and multi-select.
+
+Shape: Fully rounded corners
+
+Typography: Labels use sentence case instead of all caps
+
+Segmented buttons now have a container height of 40dp
+
+link
+Copy link
+
+M2: Segmented buttons had a small corner radius and label text in all caps
+
+M3: Segmented buttons have fully rounded corners, sentence-case text, different height, and new color mappings
+
+arrow_left_alt
+Previous
+Icon buttons: Overview
+Up next
+arrow_right_alt
+Segmented buttons: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

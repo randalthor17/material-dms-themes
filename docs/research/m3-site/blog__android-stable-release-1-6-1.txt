@@ -1,0 +1,117 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Jul 07, 2022
+Material Design Components for Android 1.6.1
+With color harmony and Material Design 3 refinements
+On this page
+Material Design Components for Android 1.6.1
+Color Harmony
+What’s next for MDC ?
+
+Share on
+
+Posted by
+
+James Williams, Material Developer Advocate
+
+After cooling down from Google I/O, we have a pair of Material Design Components(MDC) releases to share with you: 1.6.0 and 1.6.1. As was the case with MDC 1.5.0, color is again a major theme with new APIs targeting dynamic color and color harmony.
+
+Other notable highlights include Material3 style updates of various components and various bug fixes, like resolving issues on Android Oreo(8) and Pie(9), underscoring our commitment to more than just the most recent release.
+
+Alongside the documentation we host on Github, the Material Design 3 site is an additional source for the styling guidance and availability of components. For components available on MDC Views, the implementation page will contain code snippets showing you how to implement that component and common use cases. Below is some of the code you can find on the implementation page for Chips.
+
+link
+Copy link
+Color Harmony
+
+In the blog post announcing MDC 1.5.0, we discussed using tooling to select colors beyond the core colors that exist in every Material3 theme. Custom or extended color inside of a dynamic theme presents an interesting question: “How do we guarantee that a reserved color will look well alongside a dynamic theme AND still be legible?”
+
+The algorithm we use to create Material3 themes can handle this situation using a concept called color harmony. This harmonization works by shifting a target color towards a source color. Colors that are closer to each other appear more harmonious whereas colors that are further apart appear more discordant.
+
+To read more about color science and the whys and hows of color harmony, check out The Science of Color & Design and Designing Harmony into Dynamic Color.
+
+Applying Color Harmony On Demand
+
+Using the functions harmonizeWithPrimary and harmonize, you can harmonize a given color with the primary color for the theme or an arbitrary color.
+
+@ColorInt
+public static int harmonizeWithPrimary(@NonNull Context context, @ColorInt int colorToHarmonize) {  }
+​
+​
+@ColorInt
+public static int harmonize(@ColorInt int colorToHarmonize, @ColorInt int colorToHarmonizeWith) {  }
+Applying Color Harmony Systematically
+
+In most cases, instead of calculating harmonized colors on demand, you’ll want to leverage helper classes in MDC 1.6.0 that can take in a set of attributes or colors and return harmonized versions to your theme seamlessly. HarmonizedColorAttributes and HarmonizedColorOptions are two builder classes you can use to enable harmonization when you retrieve a dynamic color Context.
+
+The snippet below shows how to build a dynamic context that automatically harmonizes to two specified colors.
+
+val dynamicColorsContext = DynamicColors.wrapContextIfAvailable(requireContext())
+​
+val harmonizedOptions = HarmonizedColorsOptions.Builder()
+ .setColorResourceIds(intArrayOf(R.color.custom1, R.color.custom2))
+ .build();
+​
+harmonizedContext =
+ HarmonizedColors.wrapContextIfAvailable(dynamicColorsContext, harmonizedOptions)
+
+For a more detailed discussion of how to apply color harmonization in code, check out the Color Harmonization section of our developer documentation on color or the codelab that demonstrates both methods.
+
+link
+Copy link
+What’s next for MDC ?
+
+We’re fast at work on the next major version of MDC. You can follow the progress, file bug reports and feature requests on GitHub. Also feel free to reach out to us on Twitter @materialdesign.
+
+Up next
+Designing Harmony into Dynamic Color
+Migrating to Material Design 3
+Start building with Material You
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,185 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+May 19, 2026
+What’s new at Google I/O 2026
+Material’s latest updates make it easier to create expressive, adaptive products
+On this page
+What’s new at Google I/O 2026
+Expressive layout: Design for all devices
+Expressive lists & menus
+Material Android is Compose-first
+More recent updates
+Learn about Google Design
+
+Share on
+
+link
+Copy link
+
+Posted by
+
+Material Design
+
+link
+Copy link
+
+At Google I/O 2026, Material announced the Expressive layout system, lists and menus on Android, and the future of Material Android being Compose-first.
+
+link
+Copy link
+Expressive layout: Design for all devices
+
+The new layout scaffold helps designers adapt interfaces for mobile, desktop, spatial devices, and more. This update also includes a new spacing system incorporated into Material components, and new design guidance for watches and XR devices.
+
+link
+Copy link
+Layout principles & guidelines
+
+Check out the updated layout principles and guidelines:
+
+Layout overview
+
+Scaffold
+
+Grids & spacing
+
+Breakpoints
+
+Bidirectionality & right-to-left (RTL)
+
+Canonical examples
+
+Use the expressive layout scaffold to adapt screens across breakpoints
+
+link
+Copy link
+New spacing system
+
+The spacing system is the foundation for adaptive design, built on an 8dp scale. It can be used to adapt components and layouts to contexts like device type or density settings.
+
+More on the spacing system
+
+Apply spacing tokens to the margins, padding, and gaps of a component or layout so it can programmatically adapt to contexts like device type or density settings
+
+link
+Copy link
+Design across devices
+
+Follow these form factor principles to create apps that are optimized for watches and immersive XR.
+
+link
+Copy link
+
+Design for watches using a physics-based motion system, arc text styles, and edge-hugging containers
+
+Design for immersive XR to create immersive environments using spatial panels and depth-based elevation
+
+link
+Copy link
+Expressive lists & menus
+link
+Copy link
+
+Expressive lists and menus got a lot of buzz at Google I/O. Check out the vibrant styles, flexible configurations, and see examples of them in action:
+
+Expressive lists
+
+Expressive menus
+
+link
+Copy link
+Material Android is Compose-first
+
+Read the blog post about the upcoming stable Compose release, including 14 expressive components, Styles API integration, our plans for Android Views, and more.
+
+Read the Compose-first article
+
+link
+Copy link
+More recent updates
+link
+Copy link
+Expressive search & search app bar
+
+Expressive search has a new visual style, motion, more flexibility for trailing icons, and is available for Jetpack Compose.  
+
+Expressive search
+
+Expressive search app bar
+
+pause
+
+The contained search style features a persistent, filled search container
+
+link
+Copy link
+Learn about Google Design
+
+Discover the people and stories behind Google Design.
+
+link
+Copy link
+Designing for Transparent Screens
+
+Behind the scenes of Jetpack Compose Glimmer, the new design system for display AI glasses.
+
+Read the story on Google Design
+
+pause
+link
+Copy link
+Illustrating the Gemini App
+
+How dynamic cues help people discover, learn, and master an AI assistant’s evolving features
+
+Read the story on Google Design
+
+pause
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

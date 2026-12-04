@@ -1,0 +1,8 @@
+# matugen config for m3e. Paths use the `--prefix`-free ~/.config layout the installer creates; for development
+# scripts/generate.sh writes a config with outputs under ./out/ (see that script).
+[config]
+version_check = false
+
+[templates.smoke]
+input_path = "@ROOT@/templates/smoke/smoke.txt"
+output_path = "@OUT@/smoke.txt"

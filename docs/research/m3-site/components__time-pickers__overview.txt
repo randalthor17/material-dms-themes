@@ -1,0 +1,195 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Time pickers
+Time pickers help people select and set a specific time
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Time pickers
+Availability & resources
+M3 Expressive update
+Differences from M2 to M3 baseline
+link
+Copy link
+
+Time pickers can be placed on a page, embedded directly within lists and sheets, or presented as modals
+
+Use scroll pickers inline, dial pickers in a modal, and have an option to swap these to input pickers for text input
+
+Can adapt to 12-hour and 24-hour time, horizontal or vertical orientations
+
+Only use for selecting hours and minutes
+
+Make sure time can easily be selected on a mobile device
+
+link
+Copy link
+
+Time selection can be paired with day of the week and accessed through multiple inputs
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Unavailable
+
+
+language
+Web
+	
+Unavailable
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+The expressive update added the scroll time picker variant, updated shapes, and updated color styling to all variants. More on M3 Expressive
+
+link
+Copy link
+star
+Note:In Jetpack Compose, the Expressive styling is called "vibrant"
+link
+Copy link
+
+Oct 2026
+
+Variants and naming
+
+Added scroll time picker
+
+Updated input time picker and dial time picker with expressive styles
+
+Expressive styles
+
+Higher contrast on hour and minute fields, and dial selector
+
+Expressive button shape, color, and behavior for AM and PM buttons
+
+Removed select time label
+
+The expressive update added scroll time pickers, and updated input and dial time pickers
+
+link
+Copy link
+Differences from M2 to M3 baseline
+link
+Copy link
+
+Color: New color mappings and compatibility with dynamic color
+
+
+link
+Copy link
+
+M2: Time pickers had different color mappings
+
+M3: Time pickers have new color mappings compatible with dynamic color
+
+arrow_left_alt
+Previous
+Date pickers: Overview
+Up next
+arrow_right_alt
+Time pickers: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

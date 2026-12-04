@@ -1,0 +1,7 @@
+# m3e smoke test: scheme={{ scheme }} spec={{ spec }} dark={{ is_dark_mode }}
+primary={{ colors.primary.default.hex }}
+on_primary={{ colors.on_primary.default.hex }}
+surface_container={{ colors.surface_container.default.hex }}
+hover_layer={{ colors.on_surface.default.rgba | set_alpha: 0.08 }}
+button_sm_height={{ m3e.button.sm.height }}dp radius_md={{ m3e.shape.md }}dp
+hover={{ m3e.state.hover }}

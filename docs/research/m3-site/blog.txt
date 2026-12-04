@@ -1,0 +1,836 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Material Design Blog
+Read the latest and greatest about Material Design
+On this page
+Material Design Blog
+Featured
+Read more on Google Design
+All Material blog posts
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+link
+Copy link
+Featured
+link
+Copy link
+Nov 18, 2026
+Compose Material 3 1.5.0 is stable
+
+Build production-ready UIs with expressive components, theming, and improved accessibility
+
+Nov 16, 2026
+Enhance your component designs with parametric prototyping
+
+Use AI tools to visualize your design explorations in real time
+
+link
+Copy link
+May 19, 2026
+What’s new at Google I/O 2026
+
+Material’s latest updates make it easier to create expressive, adaptive products
+
+May 13, 2025
+Start building with Material 3 Expressive
+
+Material’s latest evolution helps you make products even more engaging and easier to use
+
+link
+Copy link
+Read more on Google Design
+link
+Copy link
+Illustrating the Gemini app
+
+How dynamic cues help people discover, learn, and master evolving features in Google’s AI assistant
+
+Making Google Sans Flex
+
+How seven design problems shaped Google’s iconic typeface — from inception to going open-source
+
+link
+Copy link
+All Material blog posts
+link
+Copy link
+2026
+link
+Copy link
+Nov 18, 2026
+Compose Material 3 1.5.0 is stable
+
+Build production-ready UIs with expressive components, theming, and improved accessibility
+
+Nov 16, 2026
+Enhance your component designs with parametric prototyping
+
+Use AI tools to visualize your design explorations in real time
+
+link
+Copy link
+May 19, 2026
+What’s new at Google I/O 2026
+
+Material’s latest updates make it easier to create expressive, adaptive products
+
+May 19, 2026
+Material Android is Compose-first
+
+Start migrating to Compose to get the latest from Material
+
+link
+Copy link
+2025
+link
+Copy link
+May 20, 2025
+Adding Motion Physics with Jetpack Compose
+
+Supercharge your Android transitions and animations with the new M3 Expressive motion theming system
+
+May 13, 2025
+Start building with Material 3 Expressive
+
+Material’s latest evolution helps you make products even more engaging and easier to use
+
+link
+Copy link
+2024
+link
+Copy link
+Dec 12, 2024
+Material Design for XR (Developer Preview)
+
+Building UI that adapts for XR with familiar frameworks and tools
+
+Nov 04, 2024
+Unlocking component flexibility with slots in Figma
+
+One less reason to “detach instance”
+
+link
+Copy link
+Sep 10, 2024
+Material Design 3 for Compose version 1.3
+
+Exploring the 1.3 release of Material Design 3 for Compose
+
+May 13, 2024
+What does your UI say to your users?
+
+How we tested M2 and M3 interfaces to understand the impact of visual changes
+
+link
+Copy link
+May 08, 2024
+Material Design Components for Android 1.11.0 and 1.12.0
+
+New color options and carousel refinements
+
+May 07, 2024
+Using the Gemini app with Material Design 3
+
+Example prompts for designers and developers
+
+link
+Copy link
+Apr 30, 2024
+Material Design at Google I/O ‘24
+
+Catch the latest updates, resources, and guides at this year’s developer conference
+
+Feb 12, 2024
+Making it easier to get Google Fonts
+
+Website and API updates are making it simpler to get fonts and use them in your project
+
+link
+Copy link
+Feb 07, 2024
+Material Design 3 for Compose 1.2
+
+Exploring the 1.2 release of Material Design 3 for Compose
+
+link
+Copy link
+2023
+link
+Copy link
+Dec 19, 2023
+An updated theming experience with Material Theme Builder 2.0
+
+Celebrating two years of MTB with a major update including Color Match
+
+Oct 25, 2023
+Material Design Components for Android 1.10.0
+
+Updates, refinements and a new way to transition between destinations
+
+link
+Copy link
+Sep 07, 2023
+The new Google Fonts: find what you’re looking for
+
+A redesigned Google Fonts website helps you find the right fonts and icons for your project
+
+Aug 24, 2023
+Video: Fonts are software
+
+Catch up on Google Fonts' talk at Figma Config 2023
+
+link
+Copy link
+May 26, 2023
+The designer’s toolbox
+
+How Material resources work together, from customizing the design kit to Android Studio and Relay
+
+May 19, 2023
+What’s new in the M3 design kit
+
+New updates make it even easier to design and prototype Material apps in Figma
+
+link
+Copy link
+May 17, 2023
+Material Design Components for Android 1.9.0
+
+New ways to navigate in and interact with your applications
+
+May 12, 2023
+How to make your text more accessible
+
+Find all of Google Fonts’ typefaces, articles, and resources to make your text easier to read
+
+link
+Copy link
+May 10, 2023
+Material Design 3 for Compose gets new components and features
+
+Exploring the 1.1 release of Material Design 3 for Compose
+
+May 10, 2023
+Reinventing the carousel
+
+The research and design behind the evolution of the Material 3 carousel
+
+link
+Copy link
+May 01, 2023
+Material Design at I/O ‘23
+
+Get the latest Material 3 updates and online content at Google’s annual developer conference
+
+Apr 29, 2023
+Better design for bigger screens
+
+How Material You supports beautiful, efficient tablet and foldable experiences
+
+link
+Copy link
+Mar 23, 2023
+Introducing Tone-based Surfaces in Material 3
+
+New surface color roles offer more flexibility for large screens and rich color features
+
+Mar 22, 2023
+New SIL Typefaces
+
+Expanding type for legibility and lesser-served languages
+
+link
+Copy link
+Mar 09, 2023
+The Design of Readex Pro
+
+Exploring the boundaries of legibility in Arabic type
+
+Mar 07, 2023
+The Story of Shantell Sans
+
+How an artist created a typeface in Latin and Cyrillic
+
+link
+Copy link
+Feb 02, 2023
+Material Design Components for Android 1.8.0
+
+New ways to navigate in and interact with your applications
+
+Feb 02, 2023
+How Ravn solves design-developer handoff with Relay
+
+One team’s approach to sharing design intent using Google’s new design-to-code tool
+
+link
+Copy link
+2022
+link
+Copy link
+Dec 15, 2022
+The Best of Material in 2022
+
+Some of Material Design’s top moments from the past year
+
+Dec 01, 2022
+The 24-hour Clock Design Challenge
+
+Design and research create an accessible and user-friendly time picker
+
+link
+Copy link
+Nov 08, 2022
+Top Tips for Data Accessibility
+
+Six strategies for making your data visualization accessible, scalable, and helpful
+
+Oct 24, 2022
+Material Design at Android Developer Summit 2022
+
+Design, code, and tools: everything new in Material at this year’s ADS
+
+link
+Copy link
+Oct 24, 2022
+Announcing Relay Alpha
+
+A new design-to-code workflow for Android UI
+
+Oct 24, 2022
+Material Design 3 for Compose is now stable
+
+Exploring the first stable release of Material Design 3 for Compose
+
+link
+Copy link
+Oct 20, 2022
+MDC-Android Stable release 1.7.0
+
+with Material Design 3 shape guidance and improved a11y
+
+Oct 18, 2022
+Introducing the M3 design kit for Figma
+
+Jumpstart your designs with ready-to-use components and styles in Figma
+
+link
+Copy link
+Oct 18, 2022
+Magic, utility, and redesigning Material.io
+
+Pushing visual and interactive expression in design guidelines with Material Design 3
+
+Sep 13, 2022
+First Batch of Color Fonts Arrives on Google Fonts
+
+Customize color palettes, add gradients, and more with COLRv1
+
+link
+Copy link
+Aug 25, 2022
+Jamie Chung’s Artful, Abstract Photographs for Material Design
+
+From psychedelic bubbles to underwater plants, learn about the photos that challenge the limitations of imagery on the web
+
+Jul 07, 2022
+The Avatar Project: Derek Brahney
+
+What conceptual artist Derek Brahney is thinking about right now
+
+link
+Copy link
+Jul 07, 2022
+Material Design Components for Android 1.6.1
+
+With color harmony and Material Design 3 refinements
+
+Jun 09, 2022
+From Rebranding to Readability with Atkinson Hyperlegible
+
+Distinct and modern, the Atkinson Hyperlegible typeface aims to deliver both legibility and readability
+
+link
+Copy link
+Jun 02, 2022
+You Asked for it—Here Are Some of Our Favorite Font Pairings
+
+See our handpicked Google Fonts pairings in use, and start using them now in Figma
+
+May 19, 2022
+Celebrating Global Accessibility Awareness Day
+
+Resources from Material Design to help you design for everyone
+
+link
+Copy link
+May 11, 2022
+Material Icons: Sehee Lee
+
+An interview with Senior Visual Designer leading icons and design systems for Google Fonts, Sehee Lee
+
+May 11, 2022
+Adjusting Grade for Mode
+
+Measuring the impact font grade has on text readability
+
+link
+Copy link
+May 11, 2022
+Design for everyone
+
+Material Design’s latest accessibility, color, and components are featured at I/O
+
+May 11, 2022
+Join Material Design at I/O ‘22
+
+Get the full download on what Material Design updates you can expect at I/O this year
+
+link
+Copy link
+May 05, 2022
+Roboto … But Make It Flex
+
+Google’s most popular font gets customizable with the launch of Roboto Flex
+
+Apr 19, 2022
+Introducing Material Symbols
+
+Fine-tune weight, fill, optical size, and grade with the variable icon font, available on Google Fonts
+
+link
+Copy link
+Mar 31, 2022
+Looking for What’s Missing
+
+A guide to including world-building narratives in a designer’s toolkit
+
+Mar 24, 2022
+From Placeholders to Genuine Avatars
+
+Using stock imagery to create believable people
+
+link
+Copy link
+Mar 17, 2022
+Replacing “Users” with People
+
+Considering the real world by making human connections
+
+Feb 17, 2022
+Material Design Components for Android 1.5.0
+
+With Material Design 3 refinements and more color utilities
+
+link
+Copy link
+Feb 17, 2022
+The Science of Color & Design
+
+How Material used color science to make design easier and more expressive than ever before
+
+Feb 16, 2022
+Say hello to Roboto Serif
+
+The newest member of the Roboto superfamily is designed to make reading more comfortable at any size, in any format.
+
+link
+Copy link
+Feb 15, 2022
+Teaming Up to Improve Reading Research
+
+Google co-sponsors The Readability Consortium
+
+Feb 10, 2022
+Designing Harmony into Dynamic Color
+
+How Material enables makers to design with custom colors while respecting user choice
+
+link
+Copy link
+Jan 27, 2022
+How Oddfellows Illustrated Material You
+
+Explore (and download) the new illustrations that bring the Material Design 3 site to life
+
+Jan 20, 2022
+Choosing the Right Transitions
+
+Making interfaces feel "fancy" with animated transitions
+
+link
+Copy link
+Jan 05, 2022
+Using Block Patterns with Material Design for WordPress
+
+Plus other new features introduced in version 0.3.0
+
+link
+Copy link
+2021
+link
+Copy link
+Dec 16, 2021
+Material Design Award Winners 2021
+
+Learn from three product teams creating great experiences with Material
+
+Dec 07, 2021
+Announcing Google Fonts Knowledge
+
+A new resource to help designers and developers choose and use type with purpose
+
+link
+Copy link
+Oct 27, 2021
+Migrating to Material Design 3
+
+Learn how to migrate to our newest updates
+
+Oct 27, 2021
+Introducing Material Theme Builder
+
+Visualize dynamic color, build a custom theme, and export to code
+
+link
+Copy link
+Oct 27, 2021
+Design to Code: Turning Handoffs Into High-fives
+
+Teaming up with Figma to bring great UI from design to code
+
+Oct 27, 2021
+Start building with Material You
+
+Implement dynamic color and explore some of the latest personalization features of Material Design 3
+
+link
+Copy link
+Sep 16, 2021
+2021 Material Design Awards
+
+Nominate your product and help us showcase the expressive capability of Material Design
+
+Sep 16, 2021
+Adjusting the Focus
+
+How inclusive imagery changes a product from being made for some, to being made for all
+
+link
+Copy link
+Sep 16, 2021
+Looking for Noto? It’s now on the Google Fonts website and API
+
+Expand your font choices with the new Noto site
+
+Sep 09, 2021
+How to Reduce Layout Reflow When Using Web Fonts
+
+Applying best practices for font loading can help improve the user experience
+
+link
+Copy link
+Aug 30, 2021
+Principles and Techniques for Effective Localization
+
+Going beyond translation to create more inclusive experiences
+
+Jul 07, 2021
+Material Design Components for Android 1.4.0
+
+NavigationRailView, motion theming, and more
+
+link
+Copy link
+May 19, 2021
+Start Here: 5 Exercises to Prepare Your App for Large Screens
+
+What to prioritize when building a responsive experience
+
+May 19, 2021
+Introducing the Compose Material Catalog
+
+An overview of the new Material Design catalog for Jetpack Compose
+
+link
+Copy link
+May 18, 2021
+Unveiling Material You
+
+The next stage for Material Design
+
+May 14, 2021
+Introducing Material Design Guidance for Large Screens
+
+Designing and building for more devices
+
+link
+Copy link
+May 06, 2021
+Material Design at Google I/O 2021
+
+The sessions, workshops, discussions Material Design will host at Google I/O 2021
+
+Apr 22, 2021
+A Year in the Life of a Material Design Advocate
+
+What it’s like to be a Design Advocate at Google
+
+link
+Copy link
+Apr 16, 2021
+10 Steps to Translate Your iOS Designs for Android
+
+How to bring your iOS experiences to Android in record time
+
+Mar 11, 2021
+Designing Text for the People Who Read It
+
+The science behind visual acuity, legibility, and text size
+
+link
+Copy link
+Mar 02, 2021
+Google Fonts ❤️ Material Icons
+
+Google Fonts now supports open source icons, starting with the Material Design icon set
+
+Feb 24, 2021
+Jetpack Compose: Now in Beta
+
+Exploring the first beta release of Android’s modern, declarative toolkit for UI development
+
+link
+Copy link
+Feb 22, 2021
+Building a Dark Theme for Google Fonts
+
+How Google Fonts implemented a dark theme in its Angular App
+
+Feb 18, 2021
+Material Design Components for Android 1.3.0
+
+ProgressIndicator, MaterialTimePicker, i18n / l10n, and more
+
+link
+Copy link
+Feb 16, 2021
+Material Design for WordPress
+
+Apply Material Design directly to WordPress sites, no coding required
+
+link
+Copy link
+2020
+link
+Copy link
+Dec 16, 2020
+The State of Design Systems: 2020
+
+A community survey of design systems, from creation to implementation and beyond
+
+Dec 16, 2020
+Finding Ethical Design
+
+Incorporating ethics in the daily work of design
+
+link
+Copy link
+Dec 14, 2020
+Announcing the Material Design Award Winners for 2020
+
+Celebrating the product teams that bring Material to life
+
+Oct 20, 2020
+Introducing the Material Design YouTube Channel
+
+Material’s new home for video tutorials, live streams, and Q&As
+
+link
+Copy link
+Oct 01, 2020
+Finding Wellbeing in Filters and Selfies
+
+How to build transparency and control into face retouching features
+
+Sep 17, 2020
+People-First Principles for Digital Wellbeing
+
+A sneak peek at the UX foundations grounding Google's Digital Wellbeing Toolkit
+
+link
+Copy link
+Sep 16, 2020
+What “Digital Wellbeing” Means to Material Design
+
+Promote wellbeing by focusing on fundamental needs, not just clicks
+
+Sep 01, 2020
+Designing a Material Theme: Color
+
+Crafting the perfect palette with Material Design and Figma
+
+link
+Copy link
+Sep 01, 2020
+Building a Material Theme on Android: Color
+
+Color theming on Android using the MDC library
+
+Sep 01, 2020
+Designing a Material Theme: Typography
+
+Tailoring your typography with Material Design and Figma
+
+link
+Copy link
+Sep 01, 2020
+Building a Material Theme on Android: Typography
+
+Type theming on Android using the MDC library
+
+Sep 01, 2020
+Designing a Material Theme: Shape
+
+Rounded or angled? Choosing the right shape family with Material Design and Figma
+
+link
+Copy link
+Sep 01, 2020
+Building a Material Theme on Android: Shape
+
+Shape theming on Android using the MDC library
+
+Sep 01, 2020
+Building Beautiful Transitions with Material Motion for Android
+
+Introducing four transition patterns and how to add them to your app
+
+link
+Copy link
+Sep 01, 2020
+Welcome to the Material Blog—Letter from the Editor
+
+Material Design, beyond guidelines and code
+
+Aug 26, 2020
+Building a Material Dark Theme on Android
+
+How to turn out the lights on Android using the MDC library
+
+link
+Copy link
+Aug 25, 2020
+Why We Recommend Material Components for Android
+
+Ensuring that patterns learned in one app can be used in another
+
+Aug 04, 2020
+Material Components for Android 1.2.0
+
+Material motion system, Sliders, ShapeableImageView, and more
+
+link
+Copy link
+Jun 30, 2020
+Video: Craft a Dark Theme with Material Design
+
+Learn how to create a dark theme palette and apply it to surfaces, typography, and components
+
+May 19, 2020
+How to Find Device Metrics for Any Screen
+
+Calculate the right measurements for design across devices
+
+link
+Copy link
+Apr 16, 2020
+Migrating to Material Components for Android
+
+From Design Support Library 👉 MDC 1.0.0 👉 MDC 1.1.0 and beyond
+
+Jan 16, 2020
+Using Material Density on the Web
+
+A hands-on guide to applying default, comfortable, and compact density to your application
+
+link
+Copy link
+2019
+link
+Copy link
+Sep 01, 2019
+Video: Google Design Tutorials
+
+A series of hands-on tutorial videos covering design, tooling, and implementation
+
+link
+Copy link
+2018
+link
+Copy link
+May 09, 2018
+How Google created a custom Material theme
+
+Learn how Gmail, Google News, Google Pay, and Google Home use Material Design
+
+May 08, 2018
+Material Partner Studies
+
+Learn how apps like Lyft, Genius, NPR, Pocket Casts, and Zappos bring Material’s new expressive capabilities to life
+
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

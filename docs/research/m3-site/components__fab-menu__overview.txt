@@ -1,0 +1,150 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+FAB menu
+The floating action button (FAB) menu opens from a FAB to display multiple related actions
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+FAB menu
+Availability & resources
+M3 Expressive update
+Differences from M2
+link
+Copy link
+Opens from a FAB to show 2–6 related actions floating on screen
+One FAB menu size for all sizes of FABs
+Not used with extended FABs
+Available in primary, secondary, and tertiary color sets
+link
+Copy link
+
+The FAB menu comes in three color sets: primary, secondary, tertiary
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Unavailable
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+The FAB menu adds more options to the FAB. It should replace the speed dial and any usage of stacked small FABs. More on M3 Expressive
+
+link
+Copy link
+
+New component added to catalog:
+
+One menu size that pairs with any FAB
+Replaces any usage of stacked small FABs
+
+Color:
+
+Contrasting close button and item colors
+Supports dynamic color
+Compatible with any FAB color style
+
+The FAB menu uses contrasting color and large items to focus attention. It can open from any size FAB.
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+M2: The speed dial used small round FABs
+
+M3: The FAB menu uses dynamic color and a larger item size
+
+arrow_left_alt
+Previous
+Extended FABs: Overview
+Up next
+arrow_right_alt
+FAB menu: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

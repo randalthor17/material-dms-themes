@@ -1,0 +1,198 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Canonical layout examples
+Canonical layout examples are designs for common screen layouts across all breakpoints
+Overview
+Feed
+List-detail
+Supporting pane
+On this page
+Canonical layout examples
+Availability & resources
+Examples
+Advanced custom layouts
+link
+Copy link
+
+Canonical layout examples demonstrate how to implement the layout scaffold. They’re also available in code to provide a strong starting point for your product.
+
+Each layout example considers common use cases and components to address expectations and user needs for how products adapt across breakpoints (previously window size classes).
+
+link
+Copy link
+
+A layout scaffold can include bar, rail, and pane regions
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+
+Type
+
+	
+
+Resource
+
+	
+
+Status
+
+
+
+
+Design
+
+	
+
+M3 Design Kit (Figma)
+
+	
+
+Available
+
+
+
+
+Implementation
+
+	
+
+Jetpack Compose: Canonical layouts
+
+	
+
+Available
+
+
+
+
+Android Views (MDC-Android): Canonical layouts
+
+	
+
+Available
+
+link
+Copy link
+Examples
+link
+Copy link
+
+There are three canonical layout examples: feed, list-detail, and supporting pane. Each example has configurations for compact, medium, and expanded breakpoints.
+
+Use these canonical examples as a starting point to create layouts for a product.
+
+link
+Copy link
+Feed
+
+Use a feed layout to arrange elements like cards in a configurable grid for a quick, convenient view of a large amount of content.  
+
+More on feed layouts
+
+link
+Copy link
+link
+Copy link
+List-detail
+
+Use a list-detail layout to display explorable lists of items alongside each item’s details. This layout divides the window into two side-by-side panes.
+
+More on list-detail layouts
+
+link
+Copy link
+
+link
+Copy link
+Supporting pane
+
+Use a supporting pane layout to organize content into primary and secondary sections:
+
+Primary display area: Contains the main content and occupies the majority of the window (typically about two-thirds)
+
+Secondary display area: Presents supporting content in a panel that takes up the remainder of the space
+
+More on supporting pane layouts
+
+link
+Copy link
+link
+Copy link
+Advanced custom layouts
+
+To create a custom layout, build on top of canonical layouts or layer scaffold elements.
+
+link
+Copy link
+Layering
+
+Use the levitate adaptive strategy to create a layered layout. Layering panes above other content can create a focused, task-oriented experience such as:
+
+Reviewing a shopping basket
+
+Responding to comments
+
+Creating a calendar event
+
+link
+Copy link
+
+Layering panes helps people focus on a specific task
+
+arrow_left_alt
+Previous
+Bidirectionality & RTL
+Up next
+arrow_right_alt
+Canonical examples: Feed
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

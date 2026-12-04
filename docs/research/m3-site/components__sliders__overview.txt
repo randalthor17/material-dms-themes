@@ -1,0 +1,208 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Sliders
+Sliders allow users to make selections from a range of values
+Resources
+android
+android
++4
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Sliders
+Availability & resources
+M3 Expressive update
+Previous updates
+Differences from M2
+link
+Copy link
+
+Three variants: Standard, centered, range
+
+Has five sizes, vertical and horizontal orientation, and an optional inset icon
+
+Sliders should present the full range of available values
+
+The slider value should take effect immediately
+
+link
+Copy link
+pause
+
+Sliders change values along a range
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Available
+
+
+language
+Web
+	
+Available
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+The slider includes expressive configurations for orientation, shape sizes, and an inset icon. More on M3 Expressive
+
+link
+Copy link
+
+Updated on Android Views (MDC-Android) and Jetpack Compose.
+
+Variants and naming: 
+
+Changed continuous slider to standard slider
+
+The discrete slider is now the stops configuration
+
+New configurations: 
+
+Orientation: Horizontal, vertical
+
+Optional inset icon (standard slider only)
+
+Sizes: XS (existing default), S, M, L, XL
+
+Standard slider
+Centered slider
+Range slider
+link
+Copy link
+Previous updates
+link
+Copy link
+Visual refresh to improve non-text contrast
+
+Dec 2023: Updated on Android Views (MDC-Android) and Jetpack Compose.
+
+Configuration: Added centered configuration and range selection
+
+Shape: New shape for slider tracks and handles. Slider elements change shape when selected.
+
+Motion: Slider handle adjusts width upon selection. Slider tracks adjust in shape when sliding to the edge.
+
+Color: Refreshed color mappings
+
+M3 visual refresh: Sliders have a stop indicator, larger label text, and a vertical handle that narrows when pressed. Centered sliders start from the middle instead of the leading edge.
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+Color: New color mappings and compatibility with dynamic color
+
+M2: Sliders have a circular handle and a small label when pressed
+
+M3: Sliders have new color mappings and support dynamic color
+
+arrow_left_alt
+Previous
+Side sheets: Overview
+Up next
+arrow_right_alt
+Sliders: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

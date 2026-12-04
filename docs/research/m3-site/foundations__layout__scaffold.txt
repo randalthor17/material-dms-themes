@@ -1,0 +1,138 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Scaffold
+A fundamental UI design structure that provides a standard platform for assembling key components
+Overview
+Bars
+Rails
+Panes
+On this page
+Scaffold
+Availability & resources
+link
+Copy link
+
+The layout scaffold structures every piece of an adaptive layout into bars, rails, and panes
+
+Bars can frame the page to help people navigate through a product
+
+Rails create the perimeter space surrounding panes, creating space for elements like navigation and toolbars
+
+Panes hold a product’s primary content, adapting to breakpoints (previously window size classes) and other conditions
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+
+Type
+
+	
+
+Resource
+
+	
+
+Status
+
+
+
+
+Design
+
+	
+
+M3 Design Kit (Figma)
+
+	
+
+Available
+
+
+	
+
+Spacing system & tokens
+
+	
+
+Available
+
+
+
+
+Implementation
+
+	
+
+Jetpack Compose: Rulers
+
+	
+
+Available
+
+link
+Copy link
+
+Safety region
+
+Bar
+
+Pane
+
+Rail
+
+arrow_left_alt
+Previous
+Overview: Overview
+Up next
+arrow_right_alt
+Scaffold: Bars
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

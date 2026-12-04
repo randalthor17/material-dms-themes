@@ -1,0 +1,145 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Split buttons
+Split buttons open a menu to give people more options related to an action
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Split buttons
+Availability & resources
+M3 Expressive update
+link
+Copy link
+Use to show an action with a menu of related actions
+Same size range as buttons and icon buttons: XS, S, M, L, XL
+link
+Copy link
+pause
+
+Split buttons are made of a common button and a menu icon button
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Available
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+The split button has a separate menu button that spins and changes shape when activated. It can be used alongside other buttons of the same size. More on M3 Expressive
+
+link
+Copy link
+
+New component added to catalog.
+
+Sizes:
+
+Extra small
+Small
+Medium
+Large
+Extra large
+
+Color styles:
+
+Elevated
+Filled
+Tonal
+Outlined
+
+Split buttons have the same five recommended sizes as label and icon buttons
+
+arrow_left_alt
+Previous
+Segmented buttons: Overview
+Up next
+arrow_right_alt
+Split button: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

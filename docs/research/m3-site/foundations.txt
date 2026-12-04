@@ -1,0 +1,92 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Foundations
+Foundations inform the basis of any great user interface, from accessibility standards to essential patterns for layout and interaction.
+link
+Copy link
+Accessibility
+
+Accessible design enables users with diverse abilities to navigate, understand, and enjoy a UI.
+
+Content design
+
+UX writing and information design make UIs easy to use.
+
+link
+Copy link
+Customizing Material
+
+M3 makes brand expression in an interface simpler and more beautiful than ever before.
+
+Design tokens
+
+Tokens store style values like colors and fonts so the same values can be used across designs, code, tools, and platforms.
+
+link
+Copy link
+Interaction states
+
+States are visual indicators used to communicate the status of a component or interactive element.
+
+Layout
+
+Layout is the visual arrangement of elements on the screen.
+
+link
+Copy link
+Material A-Z
+
+Get to know the key terms and concepts behind Material, from A to Z.
+
+Building for all
+
+Building for everyone with everyone
+
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

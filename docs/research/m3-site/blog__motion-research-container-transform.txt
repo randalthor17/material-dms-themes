@@ -1,0 +1,108 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Jan 20, 2022
+Choosing the Right Transitions
+Making interfaces feel "fancy" with animated transitions
+On this page
+Choosing the Right Transitions
+The Study
+The Results
+Conclusion
+
+Share on
+
+Posted by
+
+Julia Feldman, Senior UX Researcher, Material Design
+Brenton Simpson, Senior UX Engineer, Material Design
+Jonas Naimark, Senior Motion Designer, Material Design
+Michael Gilbert, Staff UX Researcher, Material Design
+
+Imagine you're browsing through a restaurant menu on your phone, and you tap one of the entrees.  What should happen?  Should the entree's description appear instantly, or should the card you tapped animate, expanding to show the additional detail?
+
+Material Research wanted to find out.
+
+link
+Copy link
+The Study
+pause
+A variety of transitions tested in the Basil Material study app
+
+We constructed a food ordering experience and showed it to a series of users in a research study.  As participants tapped through the menu, they would see one of seven transitions, or no transition at all (also called a jump cut).  We interviewed these participants to learn which transition best suited a grid of cards, and why.
+
+link
+Copy link
+The Results
+
+A clear majority of participants told us they prefer the container transform. Container transform is a motion pattern that creates a visible connection between two UI elements by transforming one element into another to reinforce the relationship of the two elements. Participants shared a variety of reasons for this preference, ranging from how well the transition fit expectations to the emotions the transition inspired. We'll dig into some of their thoughts below.
+
+Participants thought it perfectly fit the context
+
+Some expressed that the transition felt like it ‘fit’ the experience. The card and its details represent the same information - in this case, a particular plate of food.  Having one seamlessly transform into the other helps users build a mental model of the application, so they don’t get lost. In fact, some participants expressed that it felt like they never left the page.
+
+Furthermore, some told us that container transform evoked the feeling of picking something up to get a closer look, or pulling a menu in closer. Material tries to leverage users' familiarity with the physical world to make the digital one easier to navigate. Participants noticed, comparing their interactions with our digital prototype to handling a real menu. Taking it further, not only was it reminiscent of a restaurant but for some it made them feel like they were being well taken care of at a fancy restaurant – which takes us to the next reason for the preference.
+
+Participants liked the feeling the transition added to the experience
+
+With the container transform transition, many participants told us that it felt warm and inviting - even cozy! Only the container transform transition was perceived as conveying positive emotions and felt high end – as we called out above, participants mentioned it feeling like they were at a fancy restaurant. In contrast, the few participants who preferred a jump cut or a fade through transition called those transitions “efficient” and “quick.” Notably however, those transitions were never preferred for enhancing the feeling of an experience, and were considered overwhelming and uncomfortable for most.
+
+link
+Copy link
+Conclusion
+
+With Material You, we aim to embrace emotion and expressiveness. Our results show that something as simple as the container transformation – the animated transition between two pages – can be a meaningful part of making an experience just feel right. It’s even able to inspire a positive emotional response in the people who see it.
+
+As we say at Material, "design is never done."  We always have more work to do and more insights to uncover.  No one transition fits every case; however, if you want to give your users a seamless, premium experience as they navigate through a list of information, give container transform a try. You can check out more details and get started adding motion into your own products by taking a look at the motion guidance on material.io.
+
+Up next
+Material Design Award Winners 2021
+Building Beautiful Transitions with Material Motion for Android
+Understanding motion
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

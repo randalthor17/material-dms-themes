@@ -1,0 +1,120 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Feb 17, 2022
+Material Design Components for Android 1.5.0
+With Material Design 3 refinements and more color utilities
+On this page
+Material Design Components for Android 1.5.0
+Material 3 Catalog App
+Extended Color Utilities
+What’s next for MDC?
+
+Share on
+
+Posted by
+
+James Williams, Material Developer Advocate
+
+Back in October, at Android Dev Summit, we released a preview of Material Design 3 for Material Design Components (MDC).
+
+Now we’re ready to announce the stable release of MDC 1.5.0 with more Material Design 3 support, component fixes and more color utilities. You can check out the release notes here.
+
+If you held off on migrating last year, now is a great time to explore the new design system. Beyond the resources listed above, some areas you should focus your attention on are the Material 3 Catalog App and extended color utilities.
+
+link
+Copy link
+Material 3 Catalog App
+
+Our engineering team uses the Material Catalog app to verify and show example implementations of new components and features relating to Material Design. It’s a great source for discovering the new system.
+
+If you haven’t yet migrated to Material 3 and dynamic color, the catalog app offers a settings area allowing you to see how a default light, dark, or user-generated theme will look throughout the app.
+
+You can download the apk file here. For each screen, there’s also source code to check out, organized by component.
+
+link
+Copy link
+Extended Color Utilities
+
+Also at Android Dev Summit, we launched the Material Theme Builder for Figma and the web. It provides designers and developers a means to experiment with dynamic color and Material 3 themes with the option to export as code.
+
+We've been pleasantly surprised by the community adoption of Material Theme Builder. We've also heard from you that you want to incorporate color roles from more than the standard key colors. At present, we only export the seed color for each extended (non-key) color, despite showing a visualization of them.
+
+In anticipation of more color features coming in the library, MDC 1.5.0 has a function in the MaterialColors class named getColorRoles that will return:
+
+accent
+onAccentColor
+accentContainer
+onAccentContainer
+
+The full signature is as follows:
+
+ColorRoles getColorRoles(@ColorInt int color,
+   boolean isLightTheme);
+
+With this ColorRoles object, you could retheme a component at runtime. In the following snippet, we change the colorContainer and onColorContainer values for a button. Always remember to reassess the onColorContainer(text) tone when altering the colorContainer tone to ensure text has proper contrast and readability.
+
+  val button = view.findViewById<Button>(R.id.button_first)
+  val green = resources.getColor(R.color.green, null)
+                // or Color.parseColor("#FF1BA132")
+  val roles = MaterialColors.getColorRoles(green, true)
+​
+  button.setBackgroundColor(roles.accentContainer)
+  button.setTextColor(roles.onAccentContainer)
+link
+Copy link
+What’s next for MDC?
+
+We’re fast at work on the next major version of MDC. You can follow the progress, file bug reports and feature requests on GitHub. Also feel free to reach out to us on Twitter @materialdesign.
+
+Up next
+Migrating to Material Design 3
+Introducing Material Theme Builder
+Start building with Material You
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

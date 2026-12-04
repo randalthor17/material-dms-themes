@@ -1,0 +1,151 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Loading indicator
+Loading indicators show the progress of a process for a short wait time
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Loading indicator
+Availability & resources
+M3 Expressive update
+link
+Copy link
+
+Recommended as a replacement for indeterminate circular progress indicators
+
+Always reflect an ongoing process and are never simply decorative
+
+Used for pull-to-refresh interactions
+
+Not used for processes that transition from indeterminate to determinate  
+
+Capture attention through motion
+
+link
+Copy link
+pause
+Loading indicator
+
+Contained loading indicator
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Available
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+The loading indicator is designed to show progress that loads in under five seconds. It should replace most uses of the indeterminate circular progress indicator. More on M3 Expressive
+
+link
+Copy link
+
+New component added to catalog.
+
+Loading indicators:
+
+
+Are used in pull-to-refresh functionality
+
+Can be contained or uncontained
+
+Use shape and motion to capture attention
+
+Can scale in size
+pause
+
+Loading indicators are used in the pull-to-refresh behavior
+
+arrow_left_alt
+Previous
+Lists: Overview
+Up next
+arrow_right_alt
+Loading indicator: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

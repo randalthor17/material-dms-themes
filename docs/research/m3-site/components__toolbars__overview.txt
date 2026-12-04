@@ -1,0 +1,201 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Toolbars
+Toolbars display frequently used actions relevant to the current page
+Resources
+android
+android
+android
++5
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Toolbars
+Availability & resources
+M3 Expressive update
+Differences from M2
+link
+Copy link
+
+Two expressive variants: docked toolbar and floating toolbar
+
+Use the vibrant color style for greater emphasis
+
+Can display a wide variety of control types, like buttons, icon buttons, and text fields
+
+Can be paired with FABs to emphasize certain actions
+
+Don’t show at the same time as a navigation bar
+
+link
+Copy link
+
+Configurations of floating toolbars
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+android
+Jetpack Compose - Bottom app bar
+	
+Available
+
+
+android
+Jetpack Compose: Expressive - Docked toolbar
+	
+Available
+
+
+android
+Jetpack Compose: Expressive - Floating toolbar
+	
+Available
+
+
+android
+Android Views (MDC-Android) - Bottom app bar
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive - Docked toolbar
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive - Floating toolbar
+	
+Available
+
+
+Flutter - Bottom app bar
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+The bottom app bar is no longer recommended and should be replaced with the docked toolbar, which functions similarly, but is shorter and has more flexibility. The floating toolbar was created for more versatility, greater amounts of actions, and more variety in where it's placed. More on GM3 Expressive
+
+link
+Copy link
+
+Variants and naming:
+
+Added docked toolbar to replace bottom app bar
+
+Size: Shorter height
+
+Color: Standard or vibrant
+
+Flexibility: More layout and element options
+
+Added floating toolbar with the following configurations:
+
+Layout: Horizontal or vertical
+
+Color: Standard or vibrant
+
+Flexibility: Can hold many elements and components. Can be paired with FAB.
+
+Bottom app bar is still available, but not recommended
+
+Floating, vibrant color scheme and paired with FAB
+Docked with embedded primary action instead of FAB
+link
+Copy link
+Differences from M2
+link
+Copy link
+Color: New color mappings and compatibility with dynamic color
+Elevation: No shadow
+Layout: Container height is taller and the FAB is now contained within the app bar container
+link
+Copy link
+
+M2: Bottom app bar had higher elevation of 8dp and didn't contain the FAB
+
+M3: Bottom app bar has new colors, a taller container, no elevation or shadow, and contains the FAB
+
+arrow_left_alt
+Previous
+Text fields: Overview
+Up next
+arrow_right_alt
+Toolbars: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

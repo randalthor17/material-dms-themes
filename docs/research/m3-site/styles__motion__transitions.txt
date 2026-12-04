@@ -1,0 +1,346 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Transitions
+Transitions help guide people as they navigate an app
+Transition patterns
+Applying transitions
+On this page
+Transitions
+Container transform
+Forward and backward
+Lateral
+Top level
+Enter and exit
+Skeleton loaders
+link
+Copy link
+star
+Note:M3 transitions use the legacy easing and duration system. They'll eventually be updated to use the motion physics system.
+link
+Copy link
+
+Transitions are short animations that connect individual elements or full-screen views of an app. They are fundamental to a great user experience because they help users understand how an app works. Well-designed transitions makes an experience feel high quality and expressive. They should be the top priority for a strong motion implementation. 
+
+These are six common transition patterns:
+
+Container transform
+Forward and backward
+Lateral
+Top level
+Enter and exit
+Skeleton loaders
+pause
+link
+Copy link
+Container transform
+
+This pattern is used to seamlessly transform an element to show more detail, like a Card expanding into a details page.
+
+Commonly used with: Cards, lists, image galleries, search boxes, sheets, FABs, and chips
+
+Read more: UX Research, Guidelines, Android implementation
+
+link
+Copy link
+
+Persistent elements are used to seamlessly connect the start and end state of the transition. The most common persistent element is a container, which is a shape used to represent an enclosed area. It can also be an important element, like a hero image. Of all transition patterns, this one creates the strongest relationship between elements. It's also perceived to be the most expressive.
+
+pause
+A container transform is used when opening an app and a card. This makes the relationship between screens clear and gives an expressive quality to the transition.
+link
+Copy link
+Between full-screen views
+link
+Copy link
+pause
+
+A container transform is used to expand this image to a fullscreen view
+
+pause
+
+A container transform is used to expand this List item to a fullscreen view
+
+pause
+
+A container transform is used to expand this Card and Search box to a fullscreen view
+
+link
+Copy link
+Within a screen
+link
+Copy link
+pause
+
+A container transform is used to expand this search box
+
+pause
+
+This container transform FAB transition has a persistent container and icon
+
+pause
+
+A container transform is used on an expanding Sheet
+
+link
+Copy link
+Forward and backward
+
+This pattern is used for navigating between screens at consecutive levels of hierarchy, like navigating from an inbox to a message thread.
+
+Commonly used with: Lists, cards, buttons, links
+Read more: Guidelines, Android implementation
+link
+Copy link
+
+A horizontal sliding motion indicates moving forward or backward between screens. Android and iOS have different default styles:
+
+1. Android uses a fade as screens slide. This reduces the amount of motion, since the screens don't have to slide the full width of the device.
+
+2. iOS uses a parallax effect, meaning the background slides slower than the foreground. This also reduces the amount of motion.
+
+pause
+Android’s default forward and backward transition
+iOS’ default forward and backward transition
+link
+Copy link
+pause
+
+A filled button on Android uses a forward and backward transition
+
+pause
+
+A card on iOS uses a forward and backward transition
+
+pause
+
+A search icon button in Android uses a forward and backward transition
+
+link
+Copy link
+pause
+
+Tapping a list item on a tablet uses a forward and backward transition
+
+link
+Copy link
+Lateral
+
+This pattern is used for navigating between peer content at the same level of hierarchy, like swiping between tabs of a content library.
+
+Commonly used with: Tabs, carousels, and image galleries
+Read more: Guidelines
+link
+Copy link
+
+Lateral transitions use a sliding motion similar to a forward and backward pattern, but it does not use a fade or parallax effect. Instead elements are grouped and slide in unison, creating a strong peer relationship. This also hints at being able to gesturally swipe elements to navigate.
+
+pause
+
+A lateral transition is used when tapping or swiping a Tab component
+
+link
+Copy link
+pause
+
+A lateral transition is used when swiping through a photo album
+
+pause
+
+A lateral transition used with a Carousel component
+
+link
+Copy link
+Top level
+
+This pattern is used to navigate between top-level destinations of an app, like tapping a destination in a Navigation bar.
+
+Commonly used with: Navigation bar, navigation rail, and navigation drawer
+Read more: Guidelines, Android implementation
+link
+Copy link
+
+The exiting screen quickly fades out and then the entering screen fades in. Since the content of top level destinations isn't necessarily related, the motion intentionally does not use grouping or persistent elements to create a strong relationship between screens.
+
+pause
+
+A navigation bar uses a top level transition
+
+link
+Copy link
+pause
+
+Tapping an item in a navigation drawer uses a top level transition to move between destinations
+
+pause
+
+A navigation rail uses a top level transition
+
+link
+Copy link
+Enter and exit
+
+This pattern is used to introduce or remove a component on the screen. Components can enter and exit within the screen bounds, like a dialog appearing over an app. They can also enter and exit by crossing the screen bounds, like a navigation drawer or bottom sheet that slides on and off screen.
+
+link
+Copy link
+Within screen bounds
+Commonly used with: FABs, dialogs, menus, snackbars, time pickers and tooltips
+Read more: Guidelines
+link
+Copy link
+
+Android components expand and collapse along the x or y axis as they enter and exit. Scale and z-axis motion is avoided since they imply elevation change, which doesn't match M3's reduced elevation model.
+
+iOS components uniformly scale as they enter and fade out to exit.
+
+pause
+Android enter and exit transitions 
+iOS enter and exit transitions
+link
+Copy link
+
+The direction a component enters is informed by their location on screen, expanding away from the device edge. A menu at the top of the screen expands downwards, and a snackbar at the bottom of the screen expands upwards.
+
+pause
+
+A menu at the top of the screen expands downwards as it enters
+
+pause
+
+A snackbar and FAB use an enter and exit transition
+
+link
+Copy link
+Beyond screen bounds
+Commonly used with: App bars, banners, navigation bar, navigation rail, navigation drawer, and sheets
+Read more: Guidelines
+link
+Copy link
+
+Android components expand and collapse along the x or y axis as they slide on and off screen. This emphasizes their shape, making an otherwise simple transition more expressive.
+
+iOS components slide on and off screen without changing shape.
+
+pause
+Android enter and exit transitions 
+iOS enter and exit transitions
+link
+Copy link
+
+Components like a side sheet can also enter and exit at the same elevation as the main content. Coplanar sheets shrink the available area for content.
+
+pause
+
+A coplanar side sheet uses an enter and exit transition
+
+link
+Copy link
+
+Components can enter and exit from beyond the screen bounds based on a scroll gesture. This allows for more screen space to browse.
+
+pause
+
+A top app bar slides off and on screen during a scroll
+
+pause
+
+A navigation bar slides off and on screen during a scroll
+
+link
+Copy link
+
+The location components enter and exit help establish a coherent spatial model of an app:
+
+A notification enters from the top indicating the notification drawer can also be pulled down from the top
+A nav drawer enters from the left helping users understand where it's located when it's off screen
+A bottom sheet and the keyboard enters from the bottom of the screen. This is a sensible default location for sheets to enter since the bottom of the screen is easiest to reach.
+pause
+
+The direction of enter and exit transitions help establish a coherent spatial model
+
+link
+Copy link
+Skeleton loaders
+
+This pattern is used to transition from a temporary loading state to a fully loaded UI.
+
+Read more: Guidelines
+
+link
+Copy link
+
+Skeleton loaders are UI abstractions that hint at where content will appear once it's loaded. They're used in combination with other transitions to reduce perceived latency and stabilize layouts as content loads.
+
+pause
+
+A skeleton loader is used after an app launches to indicate content is loading
+
+link
+Copy link
+
+Skeleton loaders have a subtle pulsing animation to indicate indeterminate progress. It starts at the top left of the screen and moves down to the bottom right.
+
+Once content is loaded, it quickly fades in on top of the skeleton loader.
+
+pause
+
+A pulsing animation indicates indeterminant loading
+
+pause
+
+Content quickly fades in once it's loaded
+
+arrow_left_alt
+Previous
+Easing and duration: Applying easing and duration
+Up next
+arrow_right_alt
+Transitions: Applying transitions
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

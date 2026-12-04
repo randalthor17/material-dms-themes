@@ -1,0 +1,130 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Dynamic color schemes
+Dynamic color can change a color palette to match user settings, like wallpapers, or in-product content
+Choosing a source
+User-generated source
+Content-based source
+On this page
+Dynamic color schemes
+User-generated color
+Content-based color
+Multiple color sources
+link
+Copy link
+
+There are two ways your product can get a source color:
+
+User-generated color from a user's wallpaper
+Content-based color from in-app content like a music album or book cover
+
+Learn how dynamic color works
+
+link
+Copy link
+
+Both types of dynamic color are accessible and personalized, so deciding which type to use is based on what's most important in the product: content or user preference.
+
+link
+Copy link
+User-generated color
+link
+Copy link
+
+Choose a user-generated color source if:
+
+Your users would benefit from a personalized experience that's tested well
+You want your product to showcase the latest and greatest Material features
+
+Get started with user-generated color
+
+An app colored with a dynamic user-generated scheme sourced from the user's red wallpaper.
+
+link
+Copy link
+Content-based color
+link
+Copy link
+
+Choose a content-based color source if:
+
+Content is front-and-center in your product
+Your team can do a bit of advanced customization
+Content-based color would support usability of specific features like media players
+Content-based color is best used for contained screen elements adjacent to the source image, though the source image is not always visible.
+
+Get started with content-based color
+
+An app colored with a dynamic content-based scheme sourced from the in-app album art.
+
+link
+Copy link
+Multiple color sources
+link
+Copy link
+
+Choose to use multiple color sources if:
+
+Your product requirements meet multiple criteria above
+You don't mind doing a bit of advanced customization
+
+Get started with user-generated color before customizing
+
+An app colored with schemes from multiple sources.
+
+Content-based color sourced from the in-app photo
+User-generated color sourced from the user's wallpaper
+arrow_left_alt
+Previous
+Static: Baseline
+Up next
+arrow_right_alt
+Dynamic: User-generated source
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

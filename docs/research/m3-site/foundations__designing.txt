@@ -1,0 +1,98 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Designing
+Implement intuitive, accessible layouts, considering structure, color, and flow
+Overview
+Color contrast
+Structure
+Flow
+Elements
+link
+Copy link
+
+Designing and implementing accessible product experiences involve a range of considerations. The framework Material uses draws on WCAG standards and industry best practices.
+
+The three stages described in these tabs help translate a visual UI into a text-based, linear user experience that maps to code. Color and contrast also support accessible navigation.
+
+link
+Copy link
+Accessibility markup
+
+Accessibility markup is an integral part of creating documentation for design specs. 
+
+1. Switch in the on state with visible focus 
+2. Switch in the off state with visible focus
+
+
+
+
+link
+Copy link
+Implementing accessibility
+
+By using standard platform controls and semantic HTML (on the web), apps automatically contain the markup and code needed to work well with a platform’s assistive technology. Meeting each platform's accessibility standards and supporting its assistive technology (including shortcuts and structure) gives users an efficient experience.
+
+
+
+check
+Do
+
+Use native elements, such as the standard platform dialog
+
+close
+Don’t
+Be wary of using non-standard elements, such as a non-standard platform dialog to perform a standard dialog task. It requires extra testing to work well with assistive technology.
+arrow_left_alt
+Previous
+Overview: Principles
+Up next
+arrow_right_alt
+Designing: Color contrast
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

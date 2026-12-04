@@ -1,0 +1,199 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Nov 18, 2026
+Compose Material 3 1.5.0 is stable
+Includes expressive components, theming, improved accessibility, and more
+On this page
+Compose Material 3 1.5.0 is stable
+What’s new
+Migrate to Compose Material 3 today
+Resources
+
+Share on
+
+link
+Copy link
+
+Posted by
+
+Material Android
+
+link
+Copy link
+
+With the release of Compose Material 3 version 1.5.0 and Jetpack Compose 1.13, Material 3 core and Expressive APIs graduated to stable. This milestone gives you a complete, production-ready design system for building modern, expressive UIs in Jetpack Compose.
+
+As Material 3 enters its sixth year of availability, the Compose Material 2 library is no longer actively maintained. We recommend migrating from Material 2 to Material 3 to get the latest bug fixes and design language for Android.
+
+link
+Copy link
+What’s new
+link
+Copy link
+Compose Material 3 1.5.0
+
+Compose Material 3 version 1.5.0 promotes most M3 experimental APIs to stable, and includes improved M3 Expressive component behaviors, performance, expressive theming, typography, accessibility, and keyboard navigation. Adopt M3 Expressive APIs to deliver premium Android experiences.
+
+link
+Copy link
+
+With this release:
+
+Every core Material 2 component has a stable Material 3 equivalent, with long-standing components like app bars, search, sliders, carousels, and basic alert dialogs graduating to stable
+
+New stable M3 Expressive components include split buttons, button groups, shape-morphing toggle buttons and chips, floating toolbars, wavy progress indicators, nested menu and segmented list items
+
+Expressive color schemes, shapes, and motion are now stable, and you can set a custom brand font across the entire type scale at once
+
+Accessibility and keyboard navigation are improved, with updated focus order and keyboard support across date pickers, time pickers, sliders, scaffolds, and navigation components
+
+See all the new features in action in the Compose Material 3 catalog. For the full list of changes, read the Compose Material 3 version 1.5.0 release notes.
+
+pause
+link
+Copy link
+link
+Copy link
+Jetpack Compose 1.13 release
+
+Alongside the Compose Material 3 release, Jetpack Compose version 1.13 is also rolling out as stable. Compose 1.13 makes UI development easier and more expressive with a new performance analysis skill, stable flexbox and grid layouts, native progressive blur, custom failure handling in UI tests, and more.
+
+Read more about Jetpack Compose 1.13
+
+link
+Copy link
+Migrate to Compose Material 3 today
+
+With all core Material 2 equivalents and Material 3 Expressive components now production-ready, there’s no reason to wait to make the switch. The Compose Material 2 library (androidx.compose.material) is deprecated and no longer actively maintained.
+
+link
+Copy link
+Why migrate now?
+
+Every core Material 2 component now has a stable Material 3 equivalent
+
+You get access to Material 3 Expressive components, theming, and motion
+
+Material 3 receives ongoing accessibility improvements and bug fixes
+
+link
+Copy link
+Still using Material 2?
+
+Follow our guide to migrate from Material 2 to Material 3.
+
+link
+Copy link
+Still building with Material Views?
+
+Material Views is in maintenance mode. Now’s the time to migrate to Jetpack Compose. Get started by migrating your apps screen-by-screen with the migration Android skill, which you can use with Android Studio, Android CLI, or any other AI tool.
+
+link
+Copy link
+link
+Copy link
+Resources
+link
+Copy link
+
+Type
+
+	
+
+Resource
+
+
+
+
+Compose Material 3 implementation
+
+	
+
+M2 to M3 migration guide
+
+
+	
+
+Compose M3 catalog
+
+
+	
+
+Compose M3 version 1.5.0 release notes
+
+
+	
+
+Compose M3 API reference
+
+
+
+
+Jetpack Compose implementation
+
+	
+
+Compose 1.13 release blog post
+
+
+
+
+Design
+
+	
+
+M3 design guidelines
+
+
+	
+
+M3 Figma Design Kit
+
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

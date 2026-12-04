@@ -1,0 +1,101 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Building for all
+Building for everyone with everyone
+User needs
+Co-design
+On this page
+Building for all
+Dimensions of experience
+link
+Copy link
+
+Product teams can't always represent all of their users, but they can better understand different people’s experiences and needs by working with communities, organizations, experts, and researchers. Including perspectives of those who are often overlooked leads to building more helpful products for everyone.
+
+link
+Copy link
+link
+Copy link
+Dimensions of experience
+link
+Copy link
+
+Considering people’s attributes and environments can help:
+
+Ensure you take into account a variety of lived experiences
+Discover insights into who to collaborate with to gather different perspectives
+Expand product benefits to more people
+link
+Copy link
+link
+Copy link
+
+Keep this evolving list in mind when you conduct research and design, comprehensive testing, and marketing:
+
+Age
+Culture
+Disability
+Education and literacy
+Ethnicity
+Gender
+Geography and global relevance
+Physical attributes
+Race
+Religion
+Sexual orientation
+Socioeconomic status
+Technology proficiency
+arrow_left_alt
+Previous
+Writing and text: Best practices
+Up next
+arrow_right_alt
+Building for all: Co-design
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

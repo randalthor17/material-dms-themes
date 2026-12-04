@@ -1,0 +1,212 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+May 08, 2024
+Material Design Components for Android 1.11.0 and 1.12.0
+New color options and carousel refinements
+On this page
+Material Design Components for Android 1.11.0 and 1.12.0
+Carousel Updates
+Color Changes
+What’s next for MDC?
+
+Share on
+
+Posted by
+
+James Williams, Material Developer Advocate
+
+Material Design Components versions 1.11 and 1.12 come on the eve of our yearly developer conference Google I/O and offer a number of new options for Carousel control, an expansion to color theming, and non-text contrast updates for progress indicators and sliders. The minimum SDK version for MDC Views raises to API 19 in version 1.12, similar to the rest of AndroidX. 1.12 also updates its dependency on androidx.transition (used in SharedElement transitions, Fade, and Predictive Back animations) to version 1.5.0 from 1.2.0.
+
+link
+Copy link
+Carousel Updates
+
+In the last post we announced a new Carousel strategy, HeroCarouselStrategy, that can be used to showcase large, more immersive content. In MDC 1.11, we’ve added two new strategies - UncontainedCarouselStrategy and FullscreenCarouselStrategy. Additionally, we’ve added the option to center-align any carousel so large, focal items can be placed in the center of the scroll container.
+
+Start-aligned HeroCarouselStrategy
+
+Center-aligned HeroCarouselStrategy
+
+UncontainedCarouselStrategy doesn’t alter the aspect ratio of the carousel items. This is a useful strategy when altering an item’s size could detract from its meaning - for example, a carousel of album covers might benefit from retaining a recognizable 1:1 aspect ratio.
+
+FullScreenCarouselStrategy allows a single item to take all the available space in a container. This is useful for fully immersive content like video or slideshows where items are interacted with, or viewed, one-at-a-time. We only recommend using this strategy in the vertical orientation.
+
+Item Snapping
+
+CarouselSnapHelper allows your carousels to give focus to the nearest item. They can be used on all strategies but are strongly encouraged on hero carousels and full-screen carousels.
+
+val snapHelper = CarouselSnapHelper()
+snapHelper.attachToRecyclerView(carouselRecyclerView)
+link
+Copy link
+Color Changes
+
+API 34 has an expanded color set giving you more ways to personalize your apps. Some of the additions like the new surface options have been incorporated in components. Fixed and Dim colors on the other hand are developer options but not used by the component set at time of writing.
+
+System UI access to named color roles
+
+Before API 34, when you used dynamic color, the color was stored as individual tones of the color palettes. MDC would map those colors to dynamic color properties and then assign those properties to color roles.
+
+<!-- Primary colors -->
+  <color name="m3_sys_color_dynamic_dark_primary">@color/m3_ref_palette_dynamic_primary80</color>
+  <color name="m3_sys_color_dynamic_dark_on_primary">@color/m3_ref_palette_dynamic_primary20</color>
+  <color name="m3_sys_color_dynamic_dark_primary_container">@color/m3_ref_palette_dynamic_primary30</color>
+  <color name="m3_sys_color_dynamic_dark_on_primary_container">@color/m3_ref_palette_dynamic_primary90</color>
+​
+<!-- Baseline palette – Primary -->
+  <color name="m3_ref_palette_dynamic_primary100">@android:color/system_accent1_0</color>
+  <color name="m3_ref_palette_dynamic_primary99">@android:color/system_accent1_10</color>
+  <color name="m3_ref_palette_dynamic_primary95">@android:color/system_accent1_50</color>
+  <color name="m3_ref_palette_dynamic_primary90">@android:color/system_accent1_100</color>
+
+As of API 34, the traversal is more direct and compact. Material color roles directly map to color resources from @android:color namespace.
+
+<color name="m3_sys_color_dynamic_light_primary">@android:color/system_primary_light</color>
+  <color name="m3_sys_color_dynamic_light_on_primary">@android:color/system_on_primary_light</color>
+  <color name="m3_sys_color_dynamic_light_primary_container">@android:color/system_primary_container_light</color>
+  <color name="m3_sys_color_dynamic_light_on_primary_container">@android:color/system_on_primary_container_light</color>
+​
+<color name="m3_sys_color_dynamic_dark_primary">@android:color/system_primary_dark</color>
+  <color name="m3_sys_color_dynamic_dark_on_primary">@android:color/system_on_primary_dark</color>
+  <color name="m3_sys_color_dynamic_dark_primary_container">@android:color/system_primary_container_dark</color>
+  <color name="m3_sys_color_dynamic_dark_on_primary_container">@android:color/system_on_primary_container_dark</color>
+
+Fixed and Fixed Dim
+
+Fixed and Fixed Dim color roles are new additions to the color spec. Fixed color roles do not change between light and dark themes. Dim color roles offer a less emphasized option to the associated color role. Neither of these categories of color roles are used in components but are available to further customize your UIs.
+
+Surfaces
+
+Previously in Material themes, we provided a single surface color value and calculated interpolated variants of it at runtime by blending with the primary color (based on elevation). This was frustrating for developers and designers when it came to implementing UIs because they were unable to assign those colors directly.
+
+Color roles simulating different elevation levels have been added to theming. There are now three surface color options and five surface container options.
+
+Surface Bright is guaranteed to be the lightest surface color.
+
+Surface is largely unchanged from previous versions.
+
+Surface Dim is equivalent or darker than its relative Surface color role.
+
+Surface Container Lowest, Low, High and Highest are additional color roles that can provide more or less emphasis in contrast to Surface Container.
+
+These components use some of the new surface container color roles:
+
+Elevated Button
+
+Bottom App Bar
+
+Navigation Bar
+
+Bottom Sheet
+
+Modal Side Sheet
+
+Elevated Card
+
+Elevated Chips
+
+Datepicker
+
+Dialogs
+
+Surface FAB/ Surface exFAB
+
+Menu
+
+Navigation Drawer
+
+Search
+
+Switch
+
+Text Fields
+
+Timepicker
+
+Top App Bar
+
+The new color roles are already available in Material Theme Builder.
+
+Non-Text Contrast Updates (NTC) for Progress Indicators and Sliders
+
+Non-text contrast standards involve first evaluating which parts of controls are essential to demark their state, interactivity options, and legibility and secondly making changes to improve the identified attributes and making sure those portions have a minimum contrast ratio (3:1 in standard contrast at time of writing). Progress Indicators and Sliders have been updated to implement these standards.
+
+Progress indicators 
+
+The NTC changes to progress indicators include a clearly identified gap between the active and inactive tracks for linear progress indicators. In circular progress indicators, the pre-1.12 version does not by default include a track making it more difficult to estimate its value. An inactive track is now drawn to complete the full circle with gaps on both ends where the track meets the active indicator.
+
+A number of these options such as the size of the gap size and track attributes are addressable in XML code. You can see the full listing here.
+
+MDC 1.11 version of Progress Indicators
+Basic Progress Indicator Options
+Advanced Progress Indicator Options
+
+Sliders
+
+Sliders have undergone similar changes to progress indicators. There are now gaps between the active and inactive tracks.The default thumb for sliders has also changed from a connected filled circle to a vertical bar with configurable gaps on each side. The shape for formatted labels have also undergone a few tweaks to assist with NTC.
+
+As is the case with progress indicators, you can configure these attributes inXML code. You can see the full listing here.
+
+MDC 1.11 version of Sliders
+Basic Slider Options
+Advanced Slider Options
+link
+Copy link
+What’s next for MDC?
+
+We’re hard at work on the 1.13.0 release. The components or features we highlight in these posts are only a fraction of the work that lands in each release. Check out the release notes for a full listing.
+
+You can follow the progress of new versions, file bug reports and submit feature requests on GitHub. Check out the catalog app to see the components in action. Also feel free to reach out to us on Twitter @materialdesign.
+
+Up next
+Material Design at I/O 2024
+Reinventing the Carousel
+Designing Harmony into Dynamic Color
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

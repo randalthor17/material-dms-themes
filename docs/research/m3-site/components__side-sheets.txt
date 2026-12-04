@@ -1,0 +1,137 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Side sheets
+Side sheets show secondary content anchored to the side of the screen
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Side sheets
+Availability & resources
+Differences from M2
+link
+Copy link
+
+Use side sheets to provide optional content and actions without interrupting the main content
+
+Two variants: standard and modal
+
+People can navigate to another region within the sheet
+
+Side sheets can contain a back icon for navigation
+
+link
+Copy link
+Standard side sheet
+
+Modal side sheet
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Unavailable
+
+
+android
+Jetpack Compose
+	
+Unavailable
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+Right-to-left (RTL) language support with left side sheet
+
+Color: New color mappings and compatibility with dynamic color
+
+Shape: Modal side sheets have a 16dp corner radius
+
+Side sheets have new color mappings to support dynamic color
+
+arrow_left_alt
+Previous
+Bottom sheets: Overview
+Up next
+arrow_right_alt
+Side sheets: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

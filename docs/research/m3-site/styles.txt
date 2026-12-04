@@ -1,0 +1,82 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Styles
+Styles are the visual aspects of a UI that give it a distinct look and feel. They can be customized by changing your Material theme.
+link
+Copy link
+Color
+
+Color is used to express style and communicate meaning. With dynamic color, Material puts personal color preferences and individual needs at the forefront of systematic color application.
+
+Elevation
+
+Elevation is the relative distance between two surfaces along the z-axis. All surfaces and components have elevation values.
+
+link
+Copy link
+Icons
+
+Icons can be used to represent common actions. Material Symbols are a set of variable icon fonts created at seven weights across three different styles.
+
+Motion
+
+Use motion to make a UI expressive and easy to use. Material transitions help guide users as they navigate an app.
+
+link
+Copy link
+Shape
+
+The shape scale defines the style of container corners, offering a range of roundedness from square to fully circular.
+
+Typography
+
+Use typography to make writing legible and beautiful. Material's default type scale includes contrasting and flexible styles to support a wide range of use cases.
+
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,128 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Jun 09, 2022
+From Rebranding to Readability with Atkinson Hyperlegible
+Distinct and modern, the Atkinson Hyperlegible typeface aims to deliver both legibility and readability
+
+Posted by
+
+Susanna Zaraysky, Content Strategist, Fonts
+
+According to the World Health Organization (WHO), at least 2.2 billion people have a vision impairment. Major financial burdens can occur when people can’t read fluently or work to their full potential. For example, the WHO estimates that “losses associated with vision impairment from uncorrected myopia and presbyopia alone were estimated to be US$ 244 billion and US$ 25.4 billion, respectively.” Typeface design can help.
+
+When Braille Institute hired Applied Design Works to create a new brand identity and branding strategy to coincide with their 2019 centennial anniversary, the firm looked for a beautiful and functional font specifically designed for improved legibility and readability. Brad Scott and Elliott Scott of Applied Design Works were concerned about typefaces that look a little like old ransom notes, where each letter and number were dramatically different from each other. They wondered if, despite designers’ intentions, these typefaces could actually be more difficult to read for some people. They decided that no existing typeface met their legibility, readability, and branding goals. So they endeavored to create a new typeface called Atkinson Hyperlegible, named after the organization’s founder J. Robert Atkinson. The work would go on to be recognized with a 2019 Fast Company ‘Innovation by Design’ Award.
+
+Atkinson Hyperlegible uses circular shapes to reference Braille dots.
+
+The typeface’s circular elements evoke the dot shapes that are the basis of the Braille writing system. In addition to the Braille reference, the designers thought the typeface should resemble some of the physical qualities of the Braille Institute building, which was made in the brutalist architecture style with hard edges and straight lines. They determined that a mid-century modernist and neo-grotesque typeface was suitable. However, modernist fonts posed a problem since they have uniform letterforms, and the designers’ goal was the opposite of uniformity; they wanted the letterforms to be in the same style, yet distinct enough so low-vision readers could differentiate the letterforms. Applied Design Works compared each letter, number, symbol, and punctuation mark, and found ways to make each of them visually distinct from each other.
+
+Brutalist architecture style of the Braille Institute
+
+Here are some examples of what Applied Design Works did to reduce confusion between letterforms.
+
+Using different geometric shapes
+
+To prevent readers from confusing the uppercase “B” and number 8, Applied Design Works made sure to use different geometric shapes.
+
+The number 8 has a small circle on top of an oval, making it look very different from the uppercase “B” with its two bowl shapes.
+Distinguishing letters, numbers and punctuation marks with dots, serifs, spurs, curved terminals, and increased inter-letter spacing
+
+To clarify potential misreading, some letterforms are exaggerated.
+
+Atkinson Hyperlegible is a sans-serif typeface. However, the type designers added selective serifs to increase legibility for certain letterforms.
+
+Increased spaces prevent forms from bleeding together.
+
+The lowercase “j” has an exaggerated tail, the uppercase “I” has serifs. The lowercase “i” has a spur on the top left of the stem. The lowercase “l” has a curved terminal at the bottom right. There is more space than usual between the bottom of the exclamation mark and the dot.
+Avoiding letter flipping by changing spurs and descenders
+
+Lowercase b, d, p, and q are commonly confused letters because people can flip the letters in their heads. To increase letter recognition and define a distinctive style, Atkinson Hyperlegible has asymmetrical spurs. The typeface’s exaggerated descenders help distinguish letterforms from one another.
+
+To differentiate between the lowercase b and d, Atkinson Hyperlegible has an asymmetric spur on the “d”. To make the lowercase “p” and “q” distinct, the lowercase “q” has an exaggerated descender.
+Making the font attractive
+
+The type designers wanted to make the font attractive to people who were losing their vision and still appeal to a wide variety of audiences.
+
+“The problem is that often fonts that are designed for low-vision readers are difficult for readers without vision impairments to read," explained Elliott Scott, Creative Director at Applied Design Works. “Characters are too exaggerated or drawn in unconventional ways. One of the goals of Atkinson Hyperlegible was to develop a font that readers without vision impairments could easily read too, and ideally not realize they were reading with a ‘legibility’ font.”
+
+The goal of making a product both accessible and appealing is common in the field of accessibility. Those with disabilities don’t necessarily want “the accessible product” that sets them apart from everyone else. They want to use the same products that other people do. This is similar to how people who need extra support for their feet may avoid wearing bulky and comfortable orthopedic shoes that are not fashionable.
+
+Global audience
+
+Expanding the font to the Latin extended alphabet presented the designers with another challenge: how to avoid the problems of the letterforms blending and blurring together with accent or diacritic marks.
+
+To reduce crowding between letters and diacritics, the designers used these four techniques:
+
+Circular shapes instead of square-like marks
+Increasing the space between the letter and mark
+Making the marks larger than usual
+Increasing the contrast between the letter and mark
+For extended Latin, the typeface uses large diacritic marks, circles to reflect the Braille origins of the font, increased space, and high contrast between the letter and diacritic mark.
+
+Beyond improving readability, the type designers see the font as a way to build awareness about the needs of people with vision impairments. “It really is as much about the conversation as it is about the font. As people age, they may have a harder time seeing. When people talk about how they tried out this font to help them read better, they are opening up about their vision problems and it becomes less taboo or uncomfortable to discuss reading and visual difficulties," said Brad Scott, Founder and Managing Director at Applied Design Works.
+
+“I’d love for Atkinson Hyperlegible to be able to help readers across the vision acuity spectrum to be able to continue—or return to—reading,” said Elliott Scott.
+
+"Braille Institute's mission is to positively transform the lives of those with vision loss and we therefore decided to make the font available for anyone to use without cost," said Sandy Shin, VP of Marketing & Communication at Braille Institute. “We would love Atkinson Hyperlegible to be ubiquitous and to help those with low vision continue to enjoy the written word."
+
+Atkinson Hyperlegible is available without payment with the SIL Open Font license and via Google Fonts in Regular, Bold, Italic and Bold Italic, with extended Latin accent characters supporting 27 languages. The typeface is also available on Google Docs, Sheets, and Slides in Google Workspace.
+
+Google has a variety of accessibility features and products. Google Fonts is delighted to offer Atkinson Hyperlegible as one of the many tools available to assist those with reading challenges. Please share your feedback about the Atkinson Hyperlegible font on  twitter.com/googlefonts.
+
+Founded in 2015, Applied Design Works is based in New York City and specializes in all aspects of design, planning, strategy, and implementation. Applied’s clients include a broad range of mission-driven organizations. (Brad Scott and Elliott Scott are not related.)  
+
+Learn more about Atkinson Hyperlegible and Applied Design Works.
+
+Disclaimer: The opinions and claims contained in this article are presented for informational purposes only, and do not constitute agreement or endorsement on the part of Google or any of Google’s affiliated entities. The Google Fonts website offers a variety of fonts for users to choose from to fit their needs.
+Up next
+Say hello to Roboto Serif
+Roboto ... but make it Flex
+Announcing Google Fonts Knowledge
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

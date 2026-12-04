@@ -1,0 +1,207 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Selection
+Selection is how people interact with UI elements or choose which items to act on
+On this page
+Selection
+Resources
+Selection indicators
+Types of selection
+link
+Copy link
+Selection is shown through changes to surface color or other visible elements
+An entire component can be selected, or just certain parts in a component
+Selection can be performed via tap, cursor, keyboard, or voice
+link
+Copy link
+Resources
+link
+Copy link
+
+Type
+
+	
+
+Link
+
+	
+
+Status
+
+
+
+
+Design
+
+	
+
+Design Kit (Figma)
+
+	
+
+Available
+
+link
+Copy link
+Selection indicators
+link
+Copy link
+
+Selections are displayed using a check mark icon, a checkbox component, a change in surface color, or a combination.
+
+Selections are inherited by the following components: 
+
+Cards
+Checkboxes
+Chips
+Data tables
+Icon buttons
+List items
+Menu items
+Pickers
+Radio buttons
+Segmented buttons
+Sliders
+Switch
+
+Selected components:
+
+Segmented buttons
+Chips
+List items 
+Checkboxes
+Radio buttons 
+Switch
+Slider
+link
+Copy link
+
+The following components use an active indicator to represent which item is currently selected:
+
+Navigation bar
+Navigation drawer
+Navigation rail
+Tabs
+
+The color and shape of the active indicator varies between components. In these components, only one item should be selected at a time.
+
+Selected components with active indicators:
+
+Tab
+
+Expanded navigation rail
+
+link
+Copy link
+Types of selection
+link
+Copy link
+Touch
+
+On touch devices, select items using:
+
+Long press touch or two-finger touch
+Selection shortcut, if available, such as tapping an avatar
+pause
+
+Items in a list selected via touch
+
+link
+Copy link
+Entering & exiting selection mode
+
+To select an item and enter selection mode, long press the item or use a shortcut, such as tapping the item’s avatar. To select additional items, tap each of them.
+
+To exit a selection mode, tap each selected item until they’re unselected, or tap an action on the toolbar.
+
+pause
+
+Entering and exiting selection mode
+
+link
+Copy link
+Larger selections
+
+To select multiple items simultaneously, long press and drag across items. Don’t use this gesture combination if it's already in use to pick up and move items, like cards.
+
+pause
+check
+Do
+
+Long press and drag can be used together to select items in batches
+
+pause
+close
+Don’t
+
+If the long press and drag combination is already in use to pick up and move components, like cards, then the combined gesture can’t also be used for selecting items in batches
+
+link
+Copy link
+Click
+
+On desktop, checkboxes are always visible when selection is the primary activity. When selection is secondary, checkboxes (or other indicators) are displayed:
+
+As a single checkbox for that item on hover
+For all items after one item is selected
+
+To make a selection, hover over an item to reveal a checkbox. The checkbox can then be clicked.
+
+pause
+
+Checkboxes are visible by default in this table because selection is a primary activity
+
+arrow_left_alt
+Previous
+Inputs
+Up next
+arrow_right_alt
+States: Overview
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

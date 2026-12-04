@@ -1,0 +1,82 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Color resources
+Use color tools and tutorials to quickly create and apply color palettes
+On this page
+Color resources
+Tutorials and codelabs
+link
+Copy link
+Material Theme Builder
+
+Material Theme Builder (MTB) is a Figma plugin that allows makers to emulate the color extraction process for dynamic color and create custom tonal schemes.
+
+MTB creates a full tonal scheme, contrast checking, and tokens. 
+
+Material Theme Builder plugin
+
+Material Theme Builder lets you create color schemes and apply them to your designs.
+
+link
+Copy link
+Tutorials and codelabs
+link
+Copy link
+Visualizing dynamic color in your app — Learn how to apply user-generated color to your app
+Designing with accessible colors — Learn how color relates to accessibility and contrast guidelines
+Customizing Material color — Learn how to create a custom theme with the Material Theme Builder and apply it to design mockups in Figma
+Build a Material color scheme — Make a M3 color scheme with the color roles used in Material Components
+arrow_left_alt
+Previous
+Advanced: Overview
+Up next
+arrow_right_alt
+Elevation: Overview
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

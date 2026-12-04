@@ -1,0 +1,203 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Search
+Search lets people enter a keyword or phrase to get relevant information
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Search
+Availability & resources
+M3 Expressive update
+Differences from M2 to M3 baseline
+link
+Copy link
+
+Use search for navigating a product with queries
+
+A search bar can include a leading search icon, hinted search text, and optional trailing icons
+
+Search can display suggested keywords or phrases as a person types
+
+A search bar displays search suggestions or results in a list
+
+Use a search app bar to provide an emphasized, global entry-point
+
+link
+Copy link
+pause
+
+When inputting text, search suggestions or results appear below the search bar
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Unavailable
+
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+Search has a new visual style, motion, and more flexibility for trailing icons. More on M3 Expressive
+
+link
+Copy link
+
+February 2025 
+
+Naming
+
+Search bar and search view are now collectively named search
+
+Configurations
+
+Styles: Search can be contained (recommended) or divided
+
+Gaps can separate results into groups
+
+Motion
+
+The search bar grows wider when focused
+
+Supported platforms:
+
+Jetpack Compose
+
+pause
+
+The contained search style features a persistent, filled search container
+
+link
+Copy link
+Differences from M2 to M3 baseline
+link
+Copy link
+
+Color: New color mappings and compatibility with dynamic color
+
+Elevation: Lower elevation and no shadow by default
+
+Name: Search was formerly known as open search bar
+
+Variants: Two official variants of search components: search bar and search view
+
+link
+Copy link
+
+M2 open search bars were square and elevated
+
+M3 search bars are rounded, use tonal surface, and support dynamic color
+
+arrow_left_alt
+Previous
+Scroll fields: Overview
+Up next
+arrow_right_alt
+Search: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

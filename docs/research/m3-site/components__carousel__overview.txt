@@ -1,0 +1,190 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Carousel
+Carousels show a collection of items that can be scrolled on and off the screen
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Carousel
+Availability & resources
+Updates
+Differences from M2
+Research
+link
+Copy link
+
+Contain visual items like images or video, along with optional label text
+
+Six layouts: Multi-browse, uncontained,  uncontained multi-aspect ratio,  hero, center-aligned hero and full-screen
+
+Layouts can be start-aligned or center-aligned
+
+Item visuals have a parallax effect when scrolled
+
+Items change size as they move through the carousel
+
+link
+Copy link
+pause
+
+Carousels can show items of various sizes
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+link
+Copy link
+Updates
+link
+Copy link
+
+November 2025
+
+New carousel layout:
+
+Uncontained multi-aspect ratio
+
+2023 
+
+Additional layouts and configurations:
+
+Uncontained
+
+Full-screen
+
+Centered carousels
+
+Hero carousel layout
+
+Multi-browse layout
+
+New carousel layout: uncontained multi-aspect ratio
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+This component is new in Material 3.
+
+Shape: Dynamic carousel items change shape when scrolled
+Motion: Carousel items move at a different speed than their content, creating a parallax effect
+Interaction: When scrolled, carousel items snap into place to maintain the same layout.  Hero carousels swipe through one item at a time.  Multi-browse carousels scroll through many items at once.
+
+Hero carousels scroll through one large item at a time
+
+link
+Copy link
+Research
+link
+Copy link
+
+The Material Research Team conducted two studies (quantitative and qualitative) with over 200 participants to understand their perspectives of five different carousel designs. The studies measured their understanding of how to interact with each carousel, their expectations of the number of items in each design, and how they expected carousels to be used.
+
+Summary of findings:
+
+Participants thought carousels were a good way to explore many different kinds of content
+
+A previewed or squished item strongly indicated that there was more content to swipe through
+
+Participants expected around 10 items in a carousel that scrolled multiple items at once
+
+While some contexts were considered better for some carousel designs, all designs were considered similarly usable
+
+arrow_left_alt
+Previous
+Cards: Overview
+Up next
+arrow_right_alt
+Carousel: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

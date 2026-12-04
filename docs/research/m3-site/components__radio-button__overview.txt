@@ -1,0 +1,130 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Radio button
+Radio buttons let people select one option from a set of options
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Radio button
+Resources & availability
+What’s new
+link
+Copy link
+Use radio buttons (not switches) when only one item can be selected from a list
+Label should be scannable
+Selected items are more prominent than unselected items
+link
+Copy link
+
+Radio buttons can be selected
+
+link
+Copy link
+Resources & availability
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Available
+link
+Copy link
+What’s new
+link
+Copy link
+Color: New color mappings and compatibility with dynamic color
+
+
+
+
+Radio buttons feature new color mappings
+arrow_left_alt
+Previous
+Navigation rail: Overview
+Up next
+arrow_right_alt
+Radio button: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

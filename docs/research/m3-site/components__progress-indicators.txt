@@ -1,0 +1,194 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Progress indicators
+Progress indicators show the status of a process in real time
+Resources
+android
+android
++4
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Progress indicators
+Availability & resources
+M3 Expressive update
+Previous updates
+Differences from M2
+link
+Copy link
+
+Two variants: linear and circular
+
+Use the same configuration for all instances of a process (like loading)
+
+They capture attention through motion
+
+Option to apply a wave to the active track for use cases that would benefit from increased expressiveness
+
+link
+Copy link
+
+Linear and circular progress indicators have visual configurations for shape and thickness
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Available
+
+
+language
+Web
+	
+Available
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+Aug 2024
+
+The progress indicators have configurations for height and wavy shape. Choose the visual style that best fits your product. More on M3 Expressive
+
+link
+Copy link
+Track height: Configurable
+Shape: Wavy
+pause
+
+Progress indicators have a new rounded, colorful style, and more configurations to choose from, including a wavy shape and variable track height
+
+link
+Copy link
+Previous updates
+link
+Copy link
+
+Dec 2023: Non-text contrast (NTC)
+
+Anatomy: Added an end stop indicator to improve accessibility
+Contrast: Higher contrast between track and active indicator to enhance the perception of progress
+Motion: New motion behavior
+Shape: Rounded corners
+
+Progress indicators have a new rounded, colorful style
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+July 2022: Added to Material 3
+
+Color: New color mappings and compatibility with dynamic color
+link
+Copy link
+
+M2: Progress indicators have a boxier, neutral style
+
+M3: Progress indicators are compatible with dynamic color
+
+arrow_left_alt
+Previous
+Loading indicator: Overview
+Up next
+arrow_right_alt
+Progress indicators: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

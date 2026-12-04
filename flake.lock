@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "mcu": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796085487,
+        "narHash": "sha256-xn5+0T0QwGl5T/xztCsEYyNJhJS5pr7SXqNRpGuqRzc=",
+        "owner": "material-foundation",
+        "repo": "material-color-utilities",
+        "rev": "fac5217ed82f8e9674d4b23e590afd33862fcd2b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "material-foundation",
+        "repo": "material-color-utilities",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "mcu": "mcu",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

@@ -1,0 +1,135 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Text fields
+Text fields let users enter text into a UI
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Text fields
+Availability & resources
+Differences from M2
+link
+Copy link
+
+Make sure text fields look interactive
+
+Two variants: filled and outlined
+
+The text field’s state (blank, with input, error, etc) should be visible at a glance
+
+Keep labels and error messages brief and easy to act on
+
+Text fields commonly appear in forms and dialogs
+
+link
+Copy link
+Filled text field
+Outlined text field
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Available
+link
+Copy link
+Differences from M2
+link
+Copy link
+Color: New color mappings and compatibility with dynamic color
+
+Text fields have new color mappings
+
+arrow_left_alt
+Previous
+Tabs: Overview
+Up next
+arrow_right_alt
+Text fields: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

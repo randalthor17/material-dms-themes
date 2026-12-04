@@ -1,0 +1,218 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for desktop
+Create desktop experiences with adaptive layouts and multiple inputs
+Overview
+Layout
+Components
+Interaction
+On this page
+Design for desktop
+Availability & resources
+Design principles
+link
+Copy link
+
+People can use any Android app in a desktop environment by opening it on a Chromebook or Googlebook, docking a tablet to a folio, or connecting a phone to an external monitor
+
+Design apps so they’re easy to use on desktop, rather than feeling like a stretched mobile app
+
+Take advantage of the expanded space and longer viewing distances, and consider denser layouts that show more information at once
+
+Use adaptive components and layouts so apps scale smoothly across breakpoints
+
+Support external devices for efficient navigation across every input type, including mice, trackpads, and physical keyboards
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+
+Type
+
+	
+
+Resource
+
+	
+
+Status
+
+
+
+
+Design
+
+	
+
+M3 Design Kit (Figma)
+
+	
+
+Available
+
+
+
+
+Android design guidelines
+
+	
+
+Available
+
+
+
+
+Material layout guidelines
+
+	
+
+Available
+
+
+
+
+Implementation
+
+	
+
+Android large screen dev docs
+
+	
+
+Available
+
+
+
+
+Jetpack Compose
+
+	
+
+Available
+
+
+
+
+Android media query API
+
+	
+
+Available
+
+link
+Copy link
+Design principles
+link
+Copy link
+Adaptive from the start
+
+Adapting an app to the desktop experience shouldn’t be an afterthought. Design an app's layout and information hierarchy in a flexible and modular way, so it can seamlessly adapt from mobile to a larger screen.
+
+More on adaptive design
+
+Design layouts to adapt seamlessly from mobile to expanded windows
+
+link
+Copy link
+More screen, more done
+
+Use the expanded window to show more information in a denser layout. Don’t simply scale elements to fill empty space.
+
+More on desktop layouts
+
+On desktop, use dense layouts to take advantage of the large screen
+
+link
+Copy link
+Refine the motion
+
+Desktop transitions can be faster with small elements and short distances because the screen is unobstructed. When moving large elements across long distances, slow down or simplify transitions to prevent visual overwhelm.
+
+pause
+
+Motion duration should adjust based on distance and element size
+
+link
+Copy link
+Multitasking at the core
+
+People expect to work on more than one thing at a time on desktop. While the multi-window OS supports working across apps, allow people to multitask within an app too.
+
+In-app panels and multi-window views support concurrent workflows
+
+link
+Copy link
+Balance efficiency with simplicity
+
+While mobile design focuses on simplicity, people expect to accomplish more in fewer steps on desktop.
+
+Balance shorter task flows with clear layouts to avoid overwhelming people with information.
+
+Desktop workflows should balance density with visual clarity
+
+link
+Copy link
+All input types are equally important
+
+People frequently switch between touch, pointer, and physical keyboard inputs while on desktop. Support pointer and keyboard interactions to ensure efficient navigation across every input type.
+
+More on desktop interactions
+
+Support all input types, including touch, keyboard, and pointer
+
+arrow_left_alt
+Previous
+Customizing Material
+Up next
+arrow_right_alt
+Desktop: Layout
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

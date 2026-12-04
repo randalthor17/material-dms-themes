@@ -1,0 +1,6 @@
+/result
+/out/
+/m3-site-capture/
+.direnv/
+node_modules/
+__pycache__/

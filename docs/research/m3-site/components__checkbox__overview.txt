@@ -1,0 +1,133 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Checkbox
+Checkboxes let users select one or more items from a list, or turn an item on or off
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Checkbox
+Availability & resources
+Differences from M2
+link
+Copy link
+Use checkboxes (instead of switches or radio buttons) if multiple options can be selected from a list
+Label should be scannable
+Selected items are more prominent than unselected items
+link
+Copy link
+
+Unselected, selected (hover), and indeterminate checkboxes
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+language
+Web
+	
+Available
+link
+Copy link
+Differences from M2
+link
+Copy link
+
+Color: New color mappings and compatibility with  dynamic color
+
+States: New indeterminate states as well as error states for unselected, selected, and indeterminate
+
+M2
+
+M3
+
+arrow_left_alt
+Previous
+Carousel: Overview
+Up next
+arrow_right_alt
+Checkbox: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

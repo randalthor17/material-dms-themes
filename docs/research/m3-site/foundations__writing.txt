@@ -1,0 +1,130 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Writing and text
+Ensure text is helpful, clear, and resilient to change
+Best practices
+Text truncation
+Text resizing
+On this page
+Writing and text
+Accessibility text
+Text color
+link
+Copy link
+Accessibility text
+
+Accessibility text refers to text that is used by screen reader accessibility software, such as Google’s TalkBack on Android, Apple’s VoiceOver on iOS, and Freedom Scientific’s JAWS on desktop. Screen readers read aloud the on-screen text and elements (such as buttons), including both visible and nonvisible alternative text.
+
+link
+Copy link
+Adjacent text
+
+To make an image more accessible, the text in and around images should consider presenting key information about the image.
+
+Image
+Caption
+Adjacent text
+link
+Copy link
+Captions
+
+Captions are the text that appear below an image. They explain contextual information about the image to help the reader understand how it relates to the content. Both sighted and screen reader users rely on captions for descriptions of images.
+
+check
+Do
+
+Use captions to help readers understand how the image relates to the content
+
+link
+Copy link
+Embedded text in images
+
+Screen readers are unable to read text that is embedded in imagery. If there is essential information embedded as text in the image, include the essential information in the alt text.
+
+exclamation
+Caution
+
+Take caution when embedding essential information anywhere a screenreader can't access, like text inside an image
+
+link
+Copy link
+Alternative text (Alt text)
+
+Alt text helps translate a visual UI into a text-based UI. Alt text is a short label (up to 125 characters) in the code that describes an image for users who are unable to see them. Since alt text is only for images, there is no need to add “image of” or “picture of” to the alt text. A screen reader will read the alt text aloud in place of the image. 
+
+Alt text is valuable for sighted users, as well, because alt text appears if an image fails to load. Include targeted keywords to help inform the user about the image. Keywords can also improve search engine optimization (SEO).
+
+Learn more about writing alt text
+
+check
+Do
+Use alt text to convey what the image is showing in an informative, short phrase.
+Alt text example: A DJ performs a set under lights and lasers
+link
+Copy link
+Text color
+link
+Copy link
+Essential and non-essential elements
+
+Informative images have essential and non-essential elements. Essential information should have a 3:1 minimum color contrast for large text and 4.5:1 for small text.
+
+The illustration contains both essential and non-essential information:
+
+Essential: The text meets all contrast ratios and size requirements
+Essential: An illustrative visual representation of the instructions that follows color contrast guidelines
+Non-essential: The decorative elements create background and personality for the illustration. They do not relay information and do not have to meet Material's contrast requirements.
+arrow_left_alt
+Previous
+Designing: Overview
+Up next
+arrow_right_alt
+Writing and text: Text truncation
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

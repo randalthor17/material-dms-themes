@@ -1,0 +1,200 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Navigation rail
+Navigation rails let people switch between UI views on mid-sized devices
+Resources
+android
+android
++3
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Navigation rail
+Availability & resources
+M3 Expressive update
+Differences from M2
+link
+Copy link
+Use navigation rails in medium, expanded, large, or extra-large window sizes
+Can contain 3-7 destinations plus an optional FAB
+Always put the rail in the same place, even on different screens of an app
+link
+Copy link
+pause
+
+Collapsed and expanded navigation rails can transition between each other on any device, including: 
+
+1. Large or medium window size classes like tablets
+2. Compact window size classes like phones in portrait orientation
+
+link
+Copy link
+Availability & resources
+link
+Copy link
+Type	Resource	Status
+Design
+
+Design Kit (Figma)
+	
+Available
+
+Implementation
+
+Flutter
+	
+Available
+
+
+android
+Jetpack Compose
+	
+Available
+
+
+android
+Jetpack Compose: Expressive
+	
+Available
+
+
+android
+Android Views (MDC-Android)
+	
+Available
+
+
+android
+Android Views (MDC-Android): Expressive
+	
+Available
+
+
+language
+Web
+	
+Unavailable
+
+
+language
+Web: Expressive
+	
+Unavailable
+link
+Copy link
+M3 Expressive update
+link
+Copy link
+
+May 2025
+
+A collapsed and expanded navigation rail have been introduced to replace the baseline nav rail. The expanded nav rail is meant to replace the  navigation drawer. More on M3 Expressive
+
+link
+Copy link
+
+Variants and naming:
+
+The baseline navigation rail is no longer recommended
+
+Added two wider navigation rails:
+
+Collapsed: replaces baseline nav rail
+
+Expanded: replaces navigation drawer
+
+Configurations:
+
+Expanded rail modality:
+
+Non-modal
+
+Modal
+
+Expanded behavior:
+
+Transition to collapsed navigation rail
+
+Hide when collapsed
+
+Color:
+
+Active label on vertical items changed from on surface variant to secondary 
+
+The collapsed and expanded navigation rails match visually and can transition into each other
+
+link
+Copy link
+Differences from M2
+link
+Copy link
+Behavior: Predictive back interaction
+Color: New color mappings and compatibility with dynamic color
+States: The active destination can be indicated with a pill shape in a contrasting color
+link
+Copy link
+
+M2: The navigation rail uses icon color, weight, and fill to communicate which destination is active
+
+M3: The navigation rail uses a pill-shaped active indicator to communicate which destination is active
+
+arrow_left_alt
+Previous
+Navigation drawer: Overview
+Up next
+arrow_right_alt
+Navigation rail: Specs
+material_design
+
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+
+Social
+
+GitHub
+X
+YouTube
+Blog RSS
+
+Libraries
+
+Android
+Compose
+Flutter
+Web
+
+More Google sites
+
+Google Design
+
+Archived versions
+
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback
