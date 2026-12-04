@@ -16,7 +16,7 @@ done
 if [ -z "$color" ]; then
   color=$(matugen image "$image" --dry-run --json hex -t "$type" 2>/dev/null | jq -r '.colors.source_color.default.color // .colors.source_color.dark.color')
 fi
-mkdir -p "$out"
+out=$(realpath -m "$out"); mkdir -p "$out"
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 python3 -I "$root/tools/tokens.py" "$root/tokens/m3e.toml" > "$tmp/tokens.json"
 m3e-palette --color "$color" --type "$type" --contrast "$contrast" --mode "$mode" --tokens "$tmp/tokens.json" > "$out/palette.json"

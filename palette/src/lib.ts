@@ -2,7 +2,7 @@
 // Always asks for the newest spec ('2026'); the library falls back per variant (tonal-spot/vibrant/expressive/neutral -> 2025,
 // content/fidelity/rainbow/fruit-salad/monochrome -> 2021, cmf -> 2026), so we never pin an older spec ourselves.
 import {
-  argbFromHex, blueFromArgb, DynamicColor, greenFromArgb, Hct, hexFromArgb, MaterialDynamicColors, redFromArgb,
+  argbFromHex, Blend, blueFromArgb, DynamicColor, greenFromArgb, Hct, hexFromArgb, MaterialDynamicColors, redFromArgb,
   SchemeCmf, SchemeContent, SchemeExpressive, SchemeFidelity, SchemeFruitSalad, SchemeMonochrome, SchemeNeutral,
   SchemeRainbow, SchemeTonalSpot, SchemeVibrant,
 } from '../../mcu/index';
@@ -24,7 +24,7 @@ export function colorEntry(argb: number) {
   const r = redFromArgb(argb), g = greenFromArgb(argb), b = blueFromArgb(argb);
   return {
     hex, hex_stripped: hex.slice(1), hex_alpha: `${hex}ff`, hex_alpha_stripped: `${hex.slice(1)}ff`,
-    rgb: `rgb(${r}, ${g}, ${b})`, rgba: `rgba(${r}, ${g}, ${b}, 1)`,
+    csv: `${r},${g},${b}`, rgb: `rgb(${r}, ${g}, ${b})`, rgba: `rgba(${r}, ${g}, ${b}, 1)`,
     red: String(r), green: String(g), blue: String(b), alpha: '1',
   };
 }
@@ -51,7 +51,27 @@ export function buildColors(seed: number, o: Options, mode: 'light' | 'dark') {
     if (dc instanceof DynamicColor) put(snake(dc.name), dc.getArgb(s.light), dc.getArgb(s.dark));
   }
   put('source_color', seed, seed);
+  Object.assign(colors, buildCustom(seed, o, mode));
   return { colors, specVersion: s.light.specVersion as string };
+}
+
+// Status colours Material has no roles for. Harmonized toward the seed (Blend.harmonize), then a scheme of the same
+// type is built from them and its primary roles become <name>, on_<name>, <name>_container, on_<name>_container.
+export const CUSTOM_COLORS: Record<string, string> = { success: '#2E9E4F', warning: '#E8A000' };
+
+export function buildCustom(seed: number, o: Options, mode: 'light' | 'dark') {
+  const out: Record<string, any> = {};
+  const mdc: any = new MaterialDynamicColors();
+  for (const [name, hex] of Object.entries(CUSTOM_COLORS)) {
+    const s = makeSchemes(Blend.harmonize(argbFromHex(hex), seed), o);
+    const put = (n: string, role: string) => {
+      const l = colorEntry(mdc[role]().getArgb(s.light)), d = colorEntry(mdc[role]().getArgb(s.dark));
+      out[n] = { light: l, dark: d, default: mode === 'dark' ? d : l };
+    };
+    put(name, 'primary'); put(`on_${name}`, 'onPrimary');
+    put(`${name}_container`, 'primaryContainer'); put(`on_${name}_container`, 'onPrimaryContainer');
+  }
+  return out;
 }
 
 export const seedFromHex = (hex: string) => argbFromHex(hex);

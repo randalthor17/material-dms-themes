@@ -7,6 +7,9 @@ for seed in '#6750A4' '#0B6E4F' '#C2410C'; do
     for mode in light dark; do
       "$root/scripts/generate.sh" --color "$seed" --type "$type" --mode "$mode" --out "$d/o" >/dev/null
       grep -q "^primary=#" "$d/o/smoke.txt" && grep -q "button_sm_height=40dp" "$d/o/smoke.txt" || { echo "FAIL $seed $type $mode"; exit 1; }
+      python3 -I "$root/tools/check_kde.py" "$d/o/kde/color-schemes/M3E.colors" || { echo "KDE scheme FAIL $seed $type $mode"; exit 1; }
+      jq -e '.colors | has("success") and has("warning_container")' "$d/o/palette.json" >/dev/null
+      jq -e . "$d/o/qtengine/config.json" >/dev/null
       jq -e '.colors | length >= 50' "$d/o/palette.json" >/dev/null
     done
   done

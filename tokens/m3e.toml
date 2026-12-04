@@ -230,3 +230,8 @@ medium_height = 80
 [navigation_bar]
 indicator_h = 32
 indicator_w = 56
+
+[font]             # Roboto Flex is the M3 baseline variable font; Qt sizes in pt (14sp body ~ 10.5pt)
+family = "Roboto Flex"
+fixed = "monospace"
+size = 10
