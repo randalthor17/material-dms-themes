@@ -27,15 +27,17 @@
           chmod +x $out/bin/m3e-palette
         '';
         # Qt Widgets style plugin (+ gallery): tokens come from tokens/m3e.toml, colors from ~/.config/m3e/colors.conf
-        qt-style = pkgs.stdenv.mkDerivation {
-          pname = "m3e-qt-style"; version = "0.1";
-          src = pkgs.lib.fileset.toSource { root = ./.; fileset = pkgs.lib.fileset.unions [ ./qt-style ./tokens ]; };
-          sourceRoot = "source/qt-style";
-          nativeBuildInputs = [ pkgs.cmake pkgs.python3 pkgs.qt6.wrapQtAppsHook ];
-          buildInputs = [ pkgs.qt6.qtbase ];
-        };
+        qt-style = pkgs.callPackage ./nix/qt-style.nix { };
+        baked = pkgs.callPackage ./nix/baked.nix { };
         default = palette;
       });
+
+      nixosModules.default = import ./nix/nixos-module.nix self;
+      homeManagerModules = {
+        default = import ./nix/hm-module.nix self;
+        matugen-templates = ./nix/matugen-templates-module.nix;
+      };
+      overlays.default = final: _: { m3e-qt-style = final.callPackage ./nix/qt-style.nix { }; };
 
       devShells = forAll (pkgs: {
         default = pkgs.mkShell {

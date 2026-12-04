@@ -1,0 +1,17 @@
+{
+  "_doc": "Template -> output map shared by tools/bake.py and the Nix modules. modal: one output per mode (MODE -> light|dark, explicit roles); auto: single output following the running mode (DMS decides); plain: no mode handling. Roots: @CONFIG@ = XDG config dir, @DATA@ = XDG data dir.",
+  "templates": [
+    { "src": "kde/color-scheme.colors", "out": "@DATA@/color-schemes/M3E-MODE.colors", "kind": "modal" },
+    { "src": "kde/color-scheme.colors", "out": "@DATA@/color-schemes/M3E.colors", "kind": "auto", "name": "kde/color-scheme-auto.colors" },
+    { "src": "gtk4/colors.css", "out": "@CONFIG@/gtk-4.0/m3e-colors-MODE.css", "kind": "modal" },
+    { "src": "gtk4/colors-dark-media.css", "out": "@CONFIG@/gtk-4.0/m3e-colors-dark-media.css", "kind": "plain" },
+    { "src": "gtk4/components.css", "out": "@CONFIG@/gtk-4.0/m3e-components.css", "kind": "plain" },
+    { "src": "gtk4/gtk.css", "out": "@CONFIG@/gtk-4.0/gtk.css", "kind": "plain" },
+    { "src": "gtk3/colors.css", "out": "@DATA@/themes/M3E/gtk-3.0/m3e-colors-MODE.css", "kind": "modal" },
+    { "src": "gtk3/theme-light.css", "out": "@DATA@/themes/M3E/gtk-3.0/gtk.css", "kind": "plain" },
+    { "src": "gtk3/theme-dark.css", "out": "@DATA@/themes/M3E/gtk-3.0/gtk-dark.css", "kind": "plain" },
+    { "src": "gtk3/components.css", "out": "@CONFIG@/gtk-3.0/m3e-components.css", "kind": "plain" },
+    { "src": "gtk3/user.css", "out": "@CONFIG@/gtk-3.0/gtk.css", "kind": "plain" },
+    { "src": "qt/colors.conf", "out": "@CONFIG@/m3e/colors.conf", "kind": "plain" }
+  ]
+}

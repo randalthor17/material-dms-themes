@@ -1,0 +1,33 @@
+# Home-manager module: renders the M3E themes (GTK 3/4, KDE color schemes, Qt style colors) through matugen.
+self: { config, lib, pkgs, ... }:
+let
+  cfg = config.programs.m3e-themes;
+  manifest = (builtins.fromJSON (builtins.readFile ../templates/manifest.json)).templates;
+  baked = pkgs.callPackage ./baked.nix { };
+  resolve = lib.replaceStrings [ "@CONFIG@" "@DATA@" ] [ config.xdg.configHome config.xdg.dataHome ];
+  key = n: "m3e-" + lib.replaceStrings [ "/" "." ] [ "-" "-" ] n;
+  entries = lib.concatMap (e:
+    if e.kind == "modal" then map (m: { name = "${e.src}.${m}"; out = lib.replaceStrings [ "MODE" ] [ m ] e.out; }) [ "light" "dark" ]
+    else if e.kind == "auto" then [ { name = e.name or "${e.src}.auto"; inherit (e) out; } ]
+    else [ { name = e.src; inherit (e) out; } ]) manifest;
+in {
+  imports = [ ./matugen-templates-module.nix ];
+
+  options.programs.m3e-themes = {
+    enable = lib.mkEnableOption "Material 3 Expressive themes rendered through matugen";
+    gtkTheme = lib.mkOption { type = lib.types.bool; default = true; description = "Select the generated GTK 3 theme (M3E) in settings.ini."; };
+    qtStyle = lib.mkOption { type = lib.types.str; default = "m3e"; readOnly = true; description = "Qt style name (plugin from the NixOS module)."; };
+    colorScheme = lib.mkOption {
+      type = lib.types.str; readOnly = true; default = "${config.xdg.dataHome}/color-schemes/M3E.colors";
+      description = "KDE color scheme following the running mode: point qtengine/kdeglobals at it.";
+    };
+  };
+
+  config = lib.mkIf cfg.enable {
+    matugen.templates = lib.listToAttrs (map (e: lib.nameValuePair (key e.name) {
+      input_path = "${baked}/templates/${e.name}";
+      output_path = resolve e.out;
+    }) entries);
+    gtk.theme = lib.mkIf cfg.gtkTheme { name = lib.mkDefault "M3E"; package = lib.mkDefault null; };
+  };
+}

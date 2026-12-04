@@ -6,9 +6,10 @@ root=$(cd "$(dirname "$0")/.." && pwd); d=$(mktemp -d); trap 'rm -rf "$d"' EXIT
 check() { # OUT_DIR
   local o=$1
   for m in light dark; do python3 -I "$root/tools/check_kde.py" "$o/data/color-schemes/M3E-$m.colors"; done
+  python3 -I "$root/tools/check_kde.py" "$o/data/color-schemes/M3E.colors"
+  grep -q "^ColorScheme=M3E$" "$o/data/color-schemes/M3E.colors"
   python3 -I "$root/tools/check_gtk.py" 4 "$o"/config/gtk-4.0/m3e-*.css
   python3 -I "$root/tools/check_gtk.py" 3 "$o"/config/gtk-3.0/m3e-*.css "$o"/data/themes/M3E/gtk-3.0/m3e-*.css
-  jq -e . "$o/config/qtengine/config.json" >/dev/null
   grep -q "success-bg-color: #" "$o/config/gtk-4.0/m3e-colors-dark.css"
   if grep -rlE '\{\{|<\*|@(MODE|Mode|VIEW|ROOT|OUT|DARKVARS)@' "$o/config" "$o/data"; then echo "unresolved template text in output"; exit 1; fi
 }
