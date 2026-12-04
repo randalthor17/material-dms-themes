@@ -49,6 +49,12 @@
       "kind": "plain"
     },
     {
+      "src": "gtk3/colors.css",
+      "out": "@CONFIG@/gtk-3.0/m3e-colors.css",
+      "kind": "auto",
+      "name": "gtk3/colors-user.css"
+    },
+    {
       "src": "gtk3/user.css",
       "out": "@CONFIG@/gtk-3.0/gtk.css",
       "kind": "plain"
