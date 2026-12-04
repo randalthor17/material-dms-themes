@@ -27,14 +27,20 @@ Aurorae config keys cross-checked against the plugin binary and the artwork rend
 
 ## Flatpak (Qt apps)
 Flatpak KDE-runtime apps get the colors through the exposed `kdeglobals`; the m3e Qt style reaches them as a Flatpak extension
-(`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). Build it once per branch,
-and again after a runtime branch bump (needs the KDE SDK for that branch; remove it afterwards, it is ~3 GB):
+(`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). A prebuilt, unsigned OSTree
+repo for 6.10 and 6.11 lives in `flatpak/repo` (flake package `flatpak-repo`); the home-manager module installs from it into the user
+installation on every switch: `programs.m3e-themes.flatpak.extensions = [ "6.10" "6.11" ];` (it re-points the `m3e-local` remote at the
+current store path and runs `flatpak install --or-update`). nix-flatpak is not used: it has no branch option, and two branches of one ID are ambiguous.
 
-    flatpak --user install flathub org.kde.Sdk//6.11
-    nix run ~/git-repos/material-dms-themes#flatpak-style -- 6.11     # installs org.kde.KStyle.M3E//6.11 (user installation)
-    flatpak --user uninstall org.kde.Sdk//6.11 org.kde.Sdk.Locale//6.11   # note: also asks to remove other unused refs, read the list
+For a new runtime branch (or after style changes), rebuild into the repo and commit it; needs the KDE SDK for that branch (~3 GB, remove after;
+use `--no-related` when uninstalling so unrelated refs stay):
 
-Done here for 6.10 and 6.11 (verified: qBittorrent on 6.11 draws the style; Ladybird on 6.10 loads but ships its own dark palette).
+    flatpak --user install flathub org.kde.Sdk//6.12
+    nix shell nixpkgs#flatpak-builder -c flatpak/build.sh 6.12 --repo flatpak/repo
+    flatpak --user uninstall --no-related org.kde.Sdk//6.12 org.kde.Sdk.Locale//6.12
+
+Rebuild 6.10/6.11 the same way after changing anything under `qt-style/`: the repo holds binaries, not sources.
+Verified: qBittorrent on 6.11 draws the style; Ladybird on 6.10 loads but ships its own dark palette.
 Home-manager exposes `programs.m3e-themes.flatpak.{filesystems,environment}` (xdg-config/m3e and M3E_COLORS, because the sandbox
 has its own XDG_CONFIG_HOME); merge them into the global override, as done in `home/theming.nix`.
 

@@ -29,6 +29,8 @@
         # Qt Widgets style plugin (+ gallery): tokens come from tokens/m3e.toml, colors from ~/.config/m3e/colors.conf
         qt-style = pkgs.callPackage ./nix/qt-style.nix { };
         baked = pkgs.callPackage ./nix/baked.nix { };
+        # Prebuilt Flatpak extension repo (unsigned; add as a remote with --no-gpg-verify). Rebuild: flatpak/build.sh BRANCH --repo flatpak/repo
+        flatpak-repo = pkgs.callPackage ./nix/flatpak-repo.nix { };
         default = palette;
       });
 

@@ -29,6 +29,13 @@ in {
   };
 
   options.programs.m3e-themes.flatpak = {
+    extensions = lib.mkOption {
+      type = lib.types.listOf lib.types.str; default = [ ]; example = [ "6.10" "6.11" ];
+      description = ''
+        KDE runtime branches to install the Qt style extension (org.kde.KStyle.M3E) for, into the user Flatpak installation, from the
+        prebuilt repo in this flake. Branches missing from the repo are reported and skipped. Build new ones with flatpak/build.sh.
+      '';
+    };
     filesystems = lib.mkOption { type = lib.types.listOf lib.types.str; readOnly = true; default = [ "xdg-config/m3e:ro" ];
       description = "Flatpak filesystem permissions the style needs (merge into your global override)."; };
     environment = lib.mkOption { type = lib.types.attrsOf lib.types.str; readOnly = true;
@@ -41,6 +48,23 @@ in {
       input_path = "${baked}/templates/${e.name}";
       output_path = resolve e.out;
     }) entries);
+    # Declarative like services.flatpak.packages: (re)point the local remote at the current store path, then install or update each ref.
+    home.activation.m3eFlatpakStyle = lib.mkIf (cfg.flatpak.extensions != [ ]) (lib.hm.dag.entryAfter [ "writeBoundary" ] (
+      let
+        repo = self.packages.${pkgs.stdenv.hostPlatform.system}.flatpak-repo;
+        fp = "${pkgs.flatpak}/bin/flatpak --user";
+      in ''
+        if ${fp} remotes | ${pkgs.gnugrep}/bin/grep -q '^m3e-local'; then
+          run ${fp} remote-modify --no-gpg-verify --url=file://${repo} m3e-local
+        else
+          run ${fp} remote-add --no-gpg-verify m3e-local file://${repo}
+        fi
+        ${lib.concatMapStringsSep "
+" (b: ''
+          run ${fp} install --noninteractive --or-update m3e-local runtime/org.kde.KStyle.M3E/x86_64/${b}             || echo "m3e: could not install org.kde.KStyle.M3E//${b} (not in the repo? build it with flatpak/build.sh ${b} --repo flatpak/repo)"
+        '') cfg.flatpak.extensions}
+      ''));
+
     gtk.theme = lib.mkIf cfg.gtkTheme { name = lib.mkDefault "M3E"; package = lib.mkDefault null; };
   };
 }
