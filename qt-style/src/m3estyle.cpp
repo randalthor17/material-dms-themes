@@ -305,8 +305,14 @@ void M3EStyle::drawPrimitive(PrimitiveElement e, const QStyleOption *o, QPainter
         const auto *v = qstyleoption_cast<const QStyleOptionViewItem *>(o);
         if (!v) break;
         const QRectF r = QRectF(v->rect).adjusted(0, 1, 0, -1);
-        if (v->state & State_Selected) rounded(p, r, shape_md, c.secondaryContainer);
-        else if (v->state & State_MouseOver) rounded(p, r, shape_md, withAlpha(c.onSurface, state_hover));
+        const QColor fill = (v->state & State_Selected) ? c.secondaryContainer : (v->state & State_MouseOver) ? withAlpha(c.onSurface, state_hover) : QColor();
+        if (!fill.isValid()) return;
+        // multi-column rows: one pill across the row (round only the first cell's left and last cell's right corners)
+        using Pos = QStyleOptionViewItem;
+        const qreal rad = shape_md;
+        const bool first = v->viewItemPosition == Pos::Beginning || v->viewItemPosition == Pos::OnlyOne || v->viewItemPosition == Pos::Invalid;
+        const bool last = v->viewItemPosition == Pos::End || v->viewItemPosition == Pos::OnlyOne || v->viewItemPosition == Pos::Invalid;
+        roundedCorners(p, r, first ? rad : 0, last ? rad : 0, last ? rad : 0, first ? rad : 0, fill);
         return;
     }
     default: break;
@@ -332,6 +338,12 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
             QProxyStyle::drawControl(e, &copy, p, w); return;
         }
         break;
+    case CE_HeaderSection: {                 // flat table header: bottom divider, hover state layer (not a pill button)
+        p->save(); p->setRenderHint(QPainter::Antialiasing, false);
+        if (on(o, State_MouseOver) && on(o, State_Enabled)) p->fillRect(o->rect, withAlpha(c.onSurface, state_hover));
+        p->setPen(QPen(c.outlineVariant, 1)); p->drawLine(o->rect.bottomLeft(), o->rect.bottomRight());
+        p->restore(); return;
+    }
     case CE_ProgressBarGroove: return;       // drawn with the contents so the gap between fill and track is exact
     case CE_ProgressBarContents: {
         const auto *pb = qstyleoption_cast<const QStyleOptionProgressBar *>(o);

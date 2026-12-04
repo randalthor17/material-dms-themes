@@ -32,6 +32,18 @@
         default = palette;
       });
 
+      # `nix run github:.../m3e#flatpak-style -- 6.11`: build+install the Qt style extension for a KDE runtime branch (needs the KDE SDK)
+      apps = forAll (pkgs: {
+        flatpak-style = {
+          type = "app";
+          program = nixpkgs.lib.getExe (pkgs.writeShellApplication {
+            name = "m3e-flatpak-style";
+            runtimeInputs = [ pkgs.flatpak-builder ];
+            text = ''exec ${self}/flatpak/build.sh "$@"'';
+          });
+        };
+      });
+
       nixosModules.default = import ./nix/nixos-module.nix self;
       homeManagerModules = {
         default = import ./nix/hm-module.nix self;

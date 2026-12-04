@@ -23,6 +23,14 @@ in {
     };
   };
 
+  options.programs.m3e-themes.flatpak = {
+    filesystems = lib.mkOption { type = lib.types.listOf lib.types.str; readOnly = true; default = [ "xdg-config/m3e:ro" ];
+      description = "Flatpak filesystem permissions the style needs (merge into your global override)."; };
+    environment = lib.mkOption { type = lib.types.attrsOf lib.types.str; readOnly = true;
+      default = { M3E_COLORS = "${config.xdg.configHome}/m3e/colors.conf"; };
+      description = "Flatpak environment for the style: the sandbox's XDG_CONFIG_HOME differs, so the colors file is given explicitly."; };
+  };
+
   config = lib.mkIf cfg.enable {
     matugen.templates = lib.listToAttrs (map (e: lib.nameValuePair (key e.name) {
       input_path = "${baked}/templates/${e.name}";
