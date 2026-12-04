@@ -57,6 +57,72 @@
       "src": "qt/colors.conf",
       "out": "@CONFIG@/m3e/colors.conf",
       "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/decoration.svg",
+      "out": "@DATA@/aurorae/themes/M3E/decoration.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/close.svg",
+      "out": "@DATA@/aurorae/themes/M3E/close.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/maximize.svg",
+      "out": "@DATA@/aurorae/themes/M3E/maximize.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/restore.svg",
+      "out": "@DATA@/aurorae/themes/M3E/restore.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/minimize.svg",
+      "out": "@DATA@/aurorae/themes/M3E/minimize.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/M3Erc",
+      "out": "@DATA@/aurorae/themes/M3E/M3Erc",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/aurorae/metadata.json",
+      "out": "@DATA@/aurorae/themes/M3E/metadata.json",
+      "kind": "plain"
+    },
+    {
+      "src": "plasma/desktoptheme/metadata.json",
+      "out": "@DATA@/plasma/desktoptheme/M3E/metadata.json",
+      "kind": "plain"
+    },
+    {
+      "src": "plasma/desktoptheme/dialogs/background.svg",
+      "out": "@DATA@/plasma/desktoptheme/M3E/dialogs/background.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "plasma/desktoptheme/widgets/background.svg",
+      "out": "@DATA@/plasma/desktoptheme/M3E/widgets/background.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "plasma/desktoptheme/widgets/panel-background.svg",
+      "out": "@DATA@/plasma/desktoptheme/M3E/widgets/panel-background.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "plasma/desktoptheme/widgets/tooltip.svg",
+      "out": "@DATA@/plasma/desktoptheme/M3E/widgets/tooltip.svg",
+      "kind": "plain"
+    },
+    {
+      "src": "kde/color-scheme.colors",
+      "out": "@DATA@/plasma/desktoptheme/M3E/colors",
+      "kind": "auto",
+      "name": "kde/plasma-colors.colors"
     }
   ]
 }

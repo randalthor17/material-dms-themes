@@ -1,0 +1,16 @@
+<!-- M3E Plasma theme element (colors rendered by matugen) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="57" viewBox="0 0 57 57">
+  <path id="topleft" d="M0,28 A28,28 0 0 1 28,0 L28,28 Z" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <path id="topright" transform="translate(29,0)" d="M0,0 A28,28 0 0 1 28,28 L0,28 Z" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <path id="bottomleft" transform="translate(0,29)" d="M28,0 L28,28 A28,28 0 0 1 0,0 Z" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <path id="bottomright" transform="translate(29,29)" d="M0,0 L0,28 A28,28 0 0 0 28,0 Z" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="top" x="28" y="0" width="1" height="28" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="bottom" x="28" y="29" width="1" height="28" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="left" x="0" y="28" width="28" height="1" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="right" x="29" y="28" width="28" height="1" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="center" x="28" y="28" width="1" height="1" fill="{{ colors.surface_container_high.default.hex }}"/>
+  <rect id="hint-left-margin" x="0" y="0" width="16" height="1" fill="none"/>
+  <rect id="hint-top-margin" x="0" y="0" width="1" height="16" fill="none"/>
+  <rect id="hint-right-margin" x="0" y="0" width="16" height="1" fill="none"/>
+  <rect id="hint-bottom-margin" x="0" y="0" width="1" height="16" fill="none"/>
+</svg>

@@ -17,6 +17,14 @@
 3. Trigger a Dux theme change (change wallpaper, or toggle light/dark): the files above appear. Restart apps.
    Until that first run, `M3E.colors` does not exist: Qt apps fall back to the style's own palette.
 
+## Plasma theme and window decoration (KDE Plasma sessions only; not part of the niri setup)
+Rendered with the other templates into `~/.local/share/plasma/desktoptheme/M3E/` (colors, dialog/panel/plasmoid/tooltip frames)
+and `~/.local/share/aurorae/themes/M3E/` (Aurorae SVG decoration: 40 dp title bar, rounded top corners, circular state-layer buttons,
+close hover in error_container). Select them in System Settings -> Appearance -> Plasma Style / Window Decorations
+(Aurorae section). KWin reads the decoration at startup: run `qdbus6 org.kde.KWin /KWin reconfigure` or log out and in.
+Status: **not verified in a running Plasma/KWin** (headless KWin screenshots did not work out); only checked as valid XML, with the
+Aurorae config keys cross-checked against the plugin binary and the artwork rendered in a browser. Treat as experimental.
+
 ## Back out
 Set `programs.m3e-themes.enable = false` (or `sudo nixos-rebuild switch --rollback`), switch Dux's GTK/Qt toggles back on and
 change the wallpaper once to rewrite `gtk.css`.

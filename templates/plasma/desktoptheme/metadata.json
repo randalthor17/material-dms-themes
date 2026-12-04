@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Id": "M3E",
+        "Name": "M3E",
+        "Description": "Material 3 Expressive Plasma theme (colors follow the Dux/matugen palette)",
+        "License": "MIT",
+        "EnabledByDefault": true,
+        "Version": "0.1"
+    },
+    "X-Plasma-API": "5.0"
+}

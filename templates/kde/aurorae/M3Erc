@@ -1,0 +1,26 @@
+[General]
+ActiveTextColor={{ colors.on_surface.default.red }},{{ colors.on_surface.default.green }},{{ colors.on_surface.default.blue }}
+InactiveTextColor={{ colors.on_surface_variant.default.red }},{{ colors.on_surface_variant.default.green }},{{ colors.on_surface_variant.default.blue }}
+Animation=150
+Shadow=false
+
+[Layout]
+BorderLeft=1
+BorderRight=1
+BorderBottom=1
+TitleHeight=40
+TitleEdgeTop=0
+TitleEdgeBottom=0
+TitleEdgeLeft=16
+TitleEdgeRight=8
+TitleBorderLeft=0
+TitleBorderRight=0
+ButtonWidth=32
+ButtonHeight=32
+ButtonSpacing=4
+ButtonMarginTop=4
+ExplicitButtonSpacer=0
+PaddingTop=0
+PaddingBottom=0
+PaddingLeft=0
+PaddingRight=0

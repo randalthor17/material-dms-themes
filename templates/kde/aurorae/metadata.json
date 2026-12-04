@@ -1,0 +1,4 @@
+{
+    "KPlugin": { "Id": "M3E", "Name": "M3E", "Description": "Material 3 Expressive window decoration", "License": "MIT" },
+    "KPackageStructure": "KWin/Decoration"
+}

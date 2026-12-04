@@ -1,0 +1,47 @@
+<!-- M3E Aurorae decoration element (colors rendered by matugen) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="176" viewBox="0 0 64 176">
+<g transform="translate(0,0)">
+  <path id="decoration-topleft" d="M0,40 L0,16 A16,16 0 0 1 16,0 L16,40 Z" fill="{{ colors.surface_container.default.hex }}"/>
+  <path id="decoration-topright" d="M0,0 A16,16 0 0 1 16,16 L16,40 L0,40 Z" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-top" x="0" y="0" width="1" height="40" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-left" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-right" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-bottomleft" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-bottom" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-bottomright" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-center" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+</g>
+<g transform="translate(0,44)">
+  <path id="decoration-inactive-topleft" d="M0,40 L0,16 A16,16 0 0 1 16,0 L16,40 Z" fill="{{ colors.surface.default.hex }}"/>
+  <path id="decoration-inactive-topright" d="M0,0 A16,16 0 0 1 16,16 L16,40 L0,40 Z" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-top" x="0" y="0" width="1" height="40" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-left" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-right" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-bottomleft" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-bottom" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-bottomright" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-inactive-center" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+</g>
+<g transform="translate(0,88)">
+  <rect id="decoration-maximized-topleft" x="0" y="0" width="1" height="40" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-topright" x="0" y="0" width="1" height="40" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-top" x="0" y="0" width="1" height="40" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-left" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-right" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-bottomleft" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-bottom" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-bottomright" x="0" y="0" width="1" height="1" fill="{{ colors.surface_container.default.hex }}"/>
+  <rect id="decoration-maximized-center" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+</g>
+<g transform="translate(0,132)">
+  <rect id="decoration-maximized-inactive-topleft" x="0" y="0" width="1" height="40" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-topright" x="0" y="0" width="1" height="40" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-top" x="0" y="0" width="1" height="40" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-left" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-right" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-bottomleft" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-bottom" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-bottomright" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+  <rect id="decoration-maximized-inactive-center" x="0" y="0" width="1" height="1" fill="{{ colors.surface.default.hex }}"/>
+</g>
+</svg>

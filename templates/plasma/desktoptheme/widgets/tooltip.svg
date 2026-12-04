@@ -1,0 +1,16 @@
+<!-- M3E Plasma theme element (colors rendered by matugen) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 9 9">
+  <path id="topleft" d="M0,4 A4,4 0 0 1 4,0 L4,4 Z" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <path id="topright" transform="translate(5,0)" d="M0,0 A4,4 0 0 1 4,4 L0,4 Z" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <path id="bottomleft" transform="translate(0,5)" d="M4,0 L4,4 A4,4 0 0 1 0,0 Z" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <path id="bottomright" transform="translate(5,5)" d="M0,0 L0,4 A4,4 0 0 0 4,0 Z" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="top" x="4" y="0" width="1" height="4" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="bottom" x="4" y="5" width="1" height="4" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="left" x="0" y="4" width="4" height="1" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="right" x="5" y="4" width="4" height="1" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="center" x="4" y="4" width="1" height="1" fill="{{ colors.inverse_surface.default.hex }}"/>
+  <rect id="hint-left-margin" x="0" y="0" width="8" height="1" fill="none"/>
+  <rect id="hint-top-margin" x="0" y="0" width="1" height="8" fill="none"/>
+  <rect id="hint-right-margin" x="0" y="0" width="8" height="1" fill="none"/>
+  <rect id="hint-bottom-margin" x="0" y="0" width="1" height="8" fill="none"/>
+</svg>
