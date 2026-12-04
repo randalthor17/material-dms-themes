@@ -1,3 +1,0 @@
-/* M3E for GTK 3: Adwaita base, then M3E colors and components */
-@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained.css");
-@import url("m3e-colors-light.css");

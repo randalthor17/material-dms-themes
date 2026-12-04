@@ -242,3 +242,24 @@ indicator_w = 56
 family = "Roboto Flex"
 fixed = "monospace"
 size = 10
+
+# Status colors Material has no roles for. Static base per mode, harmonized toward `primary` by matugen at render time
+# ({{ base | to_color | harmonize: primary }}); on_* are fixed. KDE gets the unharmonized base (no component access after filters).
+[status.success]
+light = "#1F7A3D"
+dark = "#8BD8A0"
+on_light = "#FFFFFF"
+on_dark = "#00391A"
+container_light = "#B8F0C8"
+container_dark = "#00522A"
+on_container_light = "#00210D"
+on_container_dark = "#B8F0C8"
+[status.warning]
+light = "#8A5A00"
+dark = "#FFB951"
+on_light = "#FFFFFF"
+on_dark = "#472A00"
+container_light = "#FFDDB0"
+container_dark = "#693F00"
+on_container_light = "#2B1700"
+on_container_dark = "#FFDDB0"

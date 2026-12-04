@@ -22,12 +22,14 @@ Pure matugen templates + static theme assets; no Python generator, no patched Ki
   This relaxes "stock only": the compiled QStyle ships as a Flatpak extension (org.kde.Platform matching) from NixOS.
 - Reference projects: see docs/research/reference-projects.md (m3e-gnome for GTK, DoodlebookOS for KDE).
 
-- Palette source (user): DankMaterialShell controls the colors. If `~/.cache/dms/dms-colors.json` exists (full 50 roles,
-  both modes, written by DMS on every theme build; DMS settings carry type/contrast/`matugenSpec`), we read it
-  (`m3e-palette --dms`). Only if it is missing do we run our own pipeline (matugen + material-color-utilities).
-  We still add `success`/`warning` roles (harmonized to DMS's source_color). DMS writes dank-colors.css, DankMatugen*.colors
-  and the qtengine config.json itself: ours are separate files, except gtk.css and qtengine config.json (installer must settle).
-  Trigger: a user systemd path unit on dms-colors.json (installer phase).
+- Palette source (user): DankMaterialShell controls the colors, and we plug into its matugen run instead of reading its
+  output. DMS has a "Run user templates" setting (`runUserMatugenTemplates`) that renders the templates in
+  `~/.config/matugen/config.toml` with its own palette on every theme build (type, contrast, `matugenSpec`, mode all DMS's).
+  So the deliverable is a set of *baked*, self-contained matugen templates plus a config snippet (`tools/bake.py`):
+  tokens substituted, light/dark outputs expanded, KDE r,g,b triplets, success/warning harmonized in-template. No trigger
+  unit, no JSON adapter. Fallback without DMS: plain `matugen image|color -c baked/matugen.toml` (`scripts/generate.sh`);
+  `--pinned` renders our own newest-spec palette (material-color-utilities) through `matugen json`.
+  Collisions to settle in the installer: DMS also writes gtk.css (an `@import dank-colors.css`) and qtengine config.json.
 
 ## Principles
 1. Single source of truth: `tokens/m3e.toml` (shape, spacing, type, state opacities, motion) mirrors docs/research/m3e-spec.md. Colors come only from matugen.

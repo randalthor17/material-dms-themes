@@ -1,0 +1,4 @@
+/* dark variables behind a media query: GTK picks gtk-dark.css unreliably under libadwaita, @define-color is not allowed in @media */
+@media (prefers-color-scheme: dark) {
+@DARKVARS@
+}

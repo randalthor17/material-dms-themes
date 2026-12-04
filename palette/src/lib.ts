@@ -57,7 +57,7 @@ export function buildColors(seed: number, o: Options, mode: 'light' | 'dark') {
 
 // Status colours Material has no roles for. Harmonized toward the seed (Blend.harmonize), then a scheme of the same
 // type is built from them and its primary roles become <name>, on_<name>, <name>_container, on_<name>_container.
-export const CUSTOM_COLORS: Record<string, string> = { success: '#2E9E4F', warning: '#E8A000' };
+export const CUSTOM_COLORS: Record<string, string> = { success: "#2E9E4F", warning: "#E8A000" };
 
 export function buildCustom(seed: number, o: Options, mode: 'light' | 'dark') {
   const out: Record<string, any> = {};
@@ -75,18 +75,3 @@ export function buildCustom(seed: number, o: Options, mode: 'light' | 'dark') {
 }
 
 export const seedFromHex = (hex: string) => argbFromHex(hex);
-
-/** Palette from DankMaterialShell's ~/.cache/dms/dms-colors.json ({mode, colors:{dark:{role:'#hex'}, light:{...}}}).
- *  DMS owns scheme type, contrast, spec and mode; we only add the status colours Material has no roles for. */
-export function fromDms(dms: any, o: Options) {
-  const colors: Record<string, any> = {};
-  const mode: 'light' | 'dark' = dms.mode === 'light' ? 'light' : 'dark';
-  for (const role of Object.keys(dms.colors.dark)) {
-    if (!(role in dms.colors.light)) continue;
-    const l = colorEntry(argbFromHex(dms.colors.light[role])), d = colorEntry(argbFromHex(dms.colors.dark[role]));
-    colors[role] = { light: l, dark: d, default: mode === 'dark' ? d : l };
-  }
-  const seed = argbFromHex(dms.colors.dark.source_color ?? dms.colors.dark.primary);
-  Object.assign(colors, buildCustom(seed, { ...o, type: 'scheme-tonal-spot' }, mode));
-  return { colors, mode };
-}
