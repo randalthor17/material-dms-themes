@@ -162,7 +162,7 @@ QSize M3EStyle::sizeFromContents(ContentsType t, const QStyleOption *o, const QS
         if (t == CT_SpinBox) r.setWidth(s.width() + 24 + space_s150 + 8);
         return r;
     }
-    case CT_ItemViewItem: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(std::max(r.height() + 12, 40)); return r; }
+    case CT_ItemViewItem: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(std::max(r.height() + 6, 32)); return r; }   // dense desktop lists (spec rows are 56 dp: too tall for sidebars)
     case CT_TabBarTab: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(tab_height); r.setWidth(r.width() + space_s200); return r; }
     case CT_MenuItem: {
         QSize r = QProxyStyle::sizeFromContents(t, o, s, w);
