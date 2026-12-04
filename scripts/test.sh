@@ -10,6 +10,8 @@ for seed in '#6750A4' '#0B6E4F' '#C2410C'; do
       for m in light dark; do python3 -I "$root/tools/check_kde.py" "$d/o/kde/color-schemes/M3E-$m.colors"; done || { echo "KDE scheme FAIL $seed $type $mode"; exit 1; }
       jq -e '.colors | has("success") and has("warning_container")' "$d/o/palette.json" >/dev/null
       jq -e . "$d/o/qtengine/config.json" >/dev/null
+      python3 -I "$root/tools/check_gtk.py" 4 "$d"/o/gtk-4.0/m3e-*.css
+      ! grep -rlE '\{\{|@(MODE|Mode|VIEW|ROOT|OUT)@' "$d"/o || { echo "unresolved template in output"; exit 1; }
       jq -e '.colors | length >= 50' "$d/o/palette.json" >/dev/null
     done
   done

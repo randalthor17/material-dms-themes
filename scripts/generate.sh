@@ -21,11 +21,23 @@ tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 python3 -I "$root/tools/tokens.py" "$root/tokens/m3e.toml" > "$tmp/tokens.json"
 m3e-palette --color "$color" --type "$type" --contrast "$contrast" --mode "$mode" --tokens "$tmp/tokens.json" > "$out/palette.json"
 sed -e "s|@ROOT@|$root|g" -e "s|@OUT@|$out|g" "$root/matugen/config.toml" > "$tmp/config.toml"
-# KDE schemes are single-mode files: ship both (M3E-light, M3E-dark); templates use the explicit light/dark roles.
-for m in light dark; do
-  M=$(printf '%s' "${m:0:1}" | tr a-z A-Z)${m:1}
-  sed -e "s/\.default\.csv/.$m.csv/g" -e "s/@MODE@/$m/g" -e "s/@Mode@/$M/g" "$root/templates/kde/color-scheme.colors" > "$tmp/kde-$m.colors"
-  printf '\n[templates.kde-%s]\ninput_path = "%s"\noutput_path = "%s/kde/color-schemes/M3E-%s.colors"\n' "$m" "$tmp/kde-$m.colors" "$out" "$m" >> "$tmp/config.toml"
-done
+# Mode-specific outputs (KDE scheme, GTK colors): one rendered file per mode from a single template.
+# Explicit light/dark roles replace `default`; @MODE@/@Mode@ name the output; @VIEW@ is the content surface per mode.
+modal() { # template output-pattern (with MODE)
+  local src=$1 dstpat=$2 name=$3
+  for m in light dark; do
+    local M view
+    M=$(printf '%s' "${m:0:1}" | tr a-z A-Z)${m:1}
+    if [ "$m" = dark ]; then view=surface_container_low; else view=surface_container_lowest; fi
+    sed -e "s/\.default\./.$m./g" -e "s/@MODE@/$m/g" -e "s/@Mode@/$M/g" -e "s/@VIEW@/$view/g" "$root/templates/$src" > "$tmp/$name-$m"
+    printf '\n[templates.%s-%s]\ninput_path = "%s"\noutput_path = "%s/%s"\n' "$name" "$m" "$tmp/$name-$m" "$out" "${dstpat//MODE/$m}" >> "$tmp/config.toml"
+  done
+}
+modal kde/color-scheme.colors kde/color-schemes/M3E-MODE.colors kde
+modal gtk4/colors.css gtk-4.0/m3e-colors-MODE.css gtk4colors
+# GTK picks gtk-dark.css unreliably under libadwaita, so gtk.css also carries the dark variables behind a media query
+# (media-qualified @import is not supported, and @define-color is not allowed inside @media: only the variables move).
+{ echo '@media (prefers-color-scheme: dark) {'; sed '/\/\*@DEFINES@\*\//,$d' "$tmp/gtk4colors-dark"; echo '}'; } > "$tmp/gtk4-dark-media.css"
+printf '\n[templates.gtk4-dark-media]\ninput_path = "%s"\noutput_path = "%s/gtk-4.0/m3e-colors-dark-media.css"\n' "$tmp/gtk4-dark-media.css" "$out" >> "$tmp/config.toml"
 matugen -c "$tmp/config.toml" json "$out/palette.json" >/dev/null
 echo "generated into $out (seed $color, $type, $mode)"

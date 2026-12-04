@@ -10,3 +10,15 @@ output_path = "@OUT@/smoke.txt"
 [templates.qtengine]
 input_path = "@ROOT@/templates/qtengine/config.json"
 output_path = "@OUT@/qtengine/config.json"
+
+[templates.gtk4-components]
+input_path = "@ROOT@/templates/gtk4/components.css"
+output_path = "@OUT@/gtk-4.0/m3e-components.css"
+
+[templates.gtk4-entry]
+input_path = "@ROOT@/templates/gtk4/gtk.css"
+output_path = "@OUT@/gtk-4.0/gtk.css"
+
+[templates.gtk4-entry-dark]
+input_path = "@ROOT@/templates/gtk4/gtk-dark.css"
+output_path = "@OUT@/gtk-4.0/gtk-dark.css"

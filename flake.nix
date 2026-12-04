@@ -31,7 +31,12 @@
 
       devShells = forAll (pkgs: {
         default = pkgs.mkShell {
-          packages = [ pkgs.nodejs pkgs.esbuild pkgs.matugen pkgs.python3 pkgs.jq self.packages.${pkgs.system}.palette ];
+          packages = [
+            pkgs.nodejs pkgs.esbuild pkgs.matugen pkgs.jq self.packages.${pkgs.system}.palette
+            (pkgs.python3.withPackages (p: [ p.pygobject3 p.playwright ]))
+            pkgs.gtk4 pkgs.gtk3 pkgs.libadwaita pkgs.gobject-introspection pkgs.adwaita-icon-theme
+            pkgs.xorg-server pkgs.imagemagick
+          ];
           PLAYWRIGHT_BROWSERS_PATH = pkgs.playwright-driver.browsers;
           PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS = "true";
         };

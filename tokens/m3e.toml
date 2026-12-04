@@ -208,8 +208,15 @@ item = "xs"
 item_hover = "md"
 item_selected = "lg"
 
-[menu]
-radius = "xs"
+[menu]              # expressive (segmented/standard) menu: SegmentedMenuTokens
+radius = "lg"
+group_radius = "sm"
+group_pad = 4
+item_h = 44
+item_gap = 2
+item_pad = 16
+item_radius = "xs"
+item_selected_radius = "md"
 [dialog]
 radius = "xl"
 [tooltip]
