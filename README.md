@@ -95,6 +95,10 @@ Quick try without installing anything: `nix develop -c ./scripts/generate.sh --c
 - Window corners at the bottom stay square in the Aurorae decoration (it cannot clip the client).
 - Plasma theme and Aurorae decoration are unverified in a live KWin.
 
+## License
+
+MIT, Copyright (c) 2026 S. M. A Kahar Auhon: see [LICENSE](LICENSE). Material under `docs/research/` keeps its own terms (see [NOTICE.md](NOTICE.md)).
+
 ## Credits and notices
 
 Spec data: Google Material Design (CC BY 4.0 text, Apache-2.0 tokens), see [NOTICE.md](NOTICE.md). Studied, not copied: m3e-gnome (MIT),
