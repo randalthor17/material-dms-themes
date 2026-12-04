@@ -73,8 +73,7 @@ docs/
 Done: palette/DMS integration (baked matugen templates), KDE color schemes (light+dark), qtengine config, GTK 4/libadwaita, GTK 3,
 Qt Widgets style plugin, fidelity audit (docs/FIDELITY.md). Installer: done (nix/ modules, docs/INSTALL.md; wired into ~/nixos-config, evaluates and assembles; not yet switched).
 Plasma desktop theme + Aurorae decoration: generated and artwork-checked, NOT verified in a running Plasma/KWin (see INSTALL.md).
-Not done: Qt Quick (QML) styling beyond colors, bottom-rounded window corners (Aurorae cannot clip the client), Flatpak extension for the style, hot reload
-of colors in the Qt style.
+Not done: Qt Quick (QML) styling beyond colors, bottom-rounded window corners (Aurorae cannot clip the client), Flatpak extension for the style, 
 
 ## Phases
 0. Done: research + branch.

@@ -51,7 +51,7 @@ change the wallpaper once to rewrite `gtk.css`.
 - Flatpak apps get the colors (kdeglobals / gtk dirs are exposed) but not the Qt style: the style would have to ship as a Flatpak
   extension per KDE runtime (not done yet).
 - GTK 3 follows the running mode through the generated theme (Adwaita base chosen at render time), but only re-reads it when an app starts.
-- Colors in running Qt apps are read at startup; restart apps after a theme change.
+- Qt Widgets apps with the m3e style follow theme changes live: the style watches `~/.config/m3e/colors.conf` (it carries the running mode) and rebuilds the app palette itself, independent of the platform theme. GTK and Qt Quick/Kirigami apps follow whatever their toolkit reloads (GTK 4 live, GTK 3 on restart).
 
 ## Apps to try (host, via qtengine style m3e + generated colors)
 Qt Widgets (full style): `nix shell nixpkgs#kdePackages.dolphin nixpkgs#kdePackages.kate nixpkgs#kdePackages.kcalc nixpkgs#kdePackages.ark`

@@ -80,7 +80,20 @@ static void waveLine(QPainter *p, qreal x0, qreal x1, qreal cy, qreal amp, qreal
     p->setBrush(Qt::NoBrush); p->setPen(QPen(col, thick, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin)); p->drawPath(path);
 }
 
-M3EStyle::M3EStyle() : QProxyStyle(QStringLiteral("Fusion")) {}
+M3EStyle::M3EStyle() : QProxyStyle(QStringLiteral("Fusion")) {
+    // live colors: when the generated colors file changes, rebuild the application palette and repaint everything
+    M3EColors::watch([] {
+        if (!M3EColors::fromFile() || !qApp) return;
+        QApplication::setPalette(M3EColors::palette());
+        for (QWidget *w : QApplication::allWidgets()) w->update();
+    });
+}
+M3EStyle::~M3EStyle() = default;
+
+void M3EStyle::polish(QPalette &pal) {
+    QProxyStyle::polish(pal);
+    if (M3EColors::fromFile()) pal = M3EColors::palette();   // the roles carry the full scheme: no dependence on the platform theme
+}
 
 void M3EStyle::polish(QWidget *w) {
     QProxyStyle::polish(w);

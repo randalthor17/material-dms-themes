@@ -11,6 +11,7 @@ check() { # OUT_DIR
   python3 -I "$root/tools/check_gtk.py" 4 "$o"/config/gtk-4.0/m3e-*.css
   python3 -I "$root/tools/check_gtk.py" 3 "$o"/config/gtk-3.0/m3e-*.css "$o"/data/themes/M3E/gtk-3.0/m3e-*.css
   grep -q "success-bg-color: #" "$o/config/gtk-4.0/m3e-colors-dark.css"
+  grep -qE "^mode=(dark|light)$" "$o/config/m3e/colors.conf"
   if grep -rlE '\{\{|<\*|@(MODE|Mode|VIEW|ROOT|OUT|DARKVARS)@' "$o/config" "$o/data"; then echo "unresolved template text in output"; exit 1; fi
 }
 for seed in '#6750A4' '#0B6E4F' '#C2410C'; do

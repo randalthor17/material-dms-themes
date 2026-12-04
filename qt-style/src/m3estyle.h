@@ -7,9 +7,11 @@ class M3EStyle : public QProxyStyle {
     Q_OBJECT
 public:
     M3EStyle();
+    void polish(QPalette &pal) override;
     void polish(QWidget *w) override;
     void unpolish(QWidget *w) override;
     using QProxyStyle::polish;
+    ~M3EStyle() override;
     using QProxyStyle::unpolish;
 
     void drawPrimitive(PrimitiveElement e, const QStyleOption *o, QPainter *p, const QWidget *w) const override;
