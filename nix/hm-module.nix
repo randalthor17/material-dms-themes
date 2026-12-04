@@ -23,6 +23,11 @@ in {
     };
   };
 
+  options.programs.m3e-themes.qtQuickConf = lib.mkOption {
+    type = lib.types.str; readOnly = true; default = "${config.xdg.configHome}/m3e/qtquickcontrols2.conf";
+    description = "Set QT_QUICK_CONTROLS_CONF to this: Material-style QML apps get the M3 palette (other QML styles follow the Qt palette).";
+  };
+
   options.programs.m3e-themes.flatpak = {
     filesystems = lib.mkOption { type = lib.types.listOf lib.types.str; readOnly = true; default = [ "xdg-config/m3e:ro" ];
       description = "Flatpak filesystem permissions the style needs (merge into your global override)."; };

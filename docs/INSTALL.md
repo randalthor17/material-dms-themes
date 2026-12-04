@@ -25,6 +25,27 @@ close hover in error_container). Select them in System Settings -> Appearance ->
 Status: **not verified in a running Plasma/KWin** (headless KWin screenshots did not work out); only checked as valid XML, with the
 Aurorae config keys cross-checked against the plugin binary and the artwork rendered in a browser. Treat as experimental.
 
+## Flatpak (Qt apps)
+Flatpak KDE-runtime apps get the colors through the exposed `kdeglobals`; the m3e Qt style reaches them as a Flatpak extension
+(`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). Build it once per branch,
+and again after a runtime branch bump (needs the KDE SDK for that branch; remove it afterwards, it is ~3 GB):
+
+    flatpak --user install flathub org.kde.Sdk//6.11
+    nix run ~/git-repos/material-dms-themes#flatpak-style -- 6.11     # installs org.kde.KStyle.M3E//6.11 (user installation)
+    flatpak --user uninstall org.kde.Sdk//6.11 org.kde.Sdk.Locale//6.11   # note: also asks to remove other unused refs, read the list
+
+Done here for 6.10 and 6.11 (verified: qBittorrent on 6.11 draws the style; Ladybird on 6.10 loads but ships its own dark palette).
+Home-manager exposes `programs.m3e-themes.flatpak.{filesystems,environment}` (xdg-config/m3e and M3E_COLORS, because the sandbox
+has its own XDG_CONFIG_HOME); merge them into the global override, as done in `home/theming.nix`.
+
+## QML apps (not DMS)
+- Kirigami / org.kde.desktop apps: shapes come from the m3e QStyle (QQC2 desktop controls draw through it; verified with Kirigami
+  Gallery: pill buttons, outlined fields/combo boxes) and colors from the color scheme. No Kirigami patching.
+- Material-style Qt Quick apps ignore the palette: `~/.config/m3e/qtquickcontrols2.conf` (set `QT_QUICK_CONTROLS_CONF` to it) gives them
+  the M3 roles in the running mode (`programs.m3e-themes.qtQuickConf`). Other styles (Fusion/Basic) follow the Qt palette.
+- Known gap: the QML Switch of org.kde.desktop keeps Qt's thin default look (QStyle has no switch element, and replacing it would mean
+  patching qqc2-desktop-style).
+
 ## Back out
 Set `programs.m3e-themes.enable = false` (or `sudo nixos-rebuild switch --rollback`), switch Dux's GTK/Qt toggles back on and
 change the wallpaper once to rewrite `gtk.css`.

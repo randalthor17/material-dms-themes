@@ -123,6 +123,12 @@
       "out": "@DATA@/plasma/desktoptheme/M3E/colors",
       "kind": "auto",
       "name": "kde/plasma-colors.colors"
+    },
+    {
+      "src": "qt/qtquickcontrols2.conf",
+      "out": "@CONFIG@/m3e/qtquickcontrols2.conf",
+      "kind": "auto",
+      "name": "qt/qtquickcontrols2-auto.conf"
     }
   ]
 }
