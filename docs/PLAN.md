@@ -101,7 +101,7 @@ of colors in the Qt style.
 4. (resolved) everything is in scope: Plasma theme + Aurorae/KWin decoration included.
 
 ## Source material (all local under docs/research or reproducible)
-- docs/research/m3-site/*.txt: text of 207 m3.material.io pages (components, styles, foundations, blog), captured with
+- docs/research/m3e-site/*.txt: text of 207 m3.material.io pages (components, styles, foundations, blog), captured with
   `tools/spec-capture/run.sh` (playwright + chromium from nix). Screenshots are regenerated on demand, not committed.
   Not captured (timeouts): styles/color/choosing-a-scheme, blog/building-with-m3-expressive, blog/readability-consortium.
 - docs/research/m3-compose-tokens + m3e-component-tokens.md: exact token values (androidx compose material3).

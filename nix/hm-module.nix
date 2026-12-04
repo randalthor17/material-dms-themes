@@ -29,11 +29,15 @@ in {
   };
 
   options.programs.m3e-themes.flatpak = {
+    remote = {
+      name = lib.mkOption { type = lib.types.str; default = "flats"; description = "User-installation remote name."; };
+      url = lib.mkOption { type = lib.types.str; default = "https://randalthor17.github.io/flats/repo"; description = "OSTree repo URL (unsigned, served over HTTPS)."; };
+    };
     extensions = lib.mkOption {
       type = lib.types.listOf lib.types.str; default = [ ]; example = [ "6.10" "6.11" ];
       description = ''
         KDE runtime branches to install the Qt style extension (org.kde.KStyle.M3E) for, into the user Flatpak installation, from the
-        prebuilt repo in this flake. Branches missing from the repo are reported and skipped. Build new ones with flatpak/build.sh.
+        `remote` below (built and published by CI in the flats repo). Branches not published yet are reported and skipped.
       '';
     };
     filesystems = lib.mkOption { type = lib.types.listOf lib.types.str; readOnly = true; default = [ "xdg-config/m3e:ro" ];
@@ -48,20 +52,18 @@ in {
       input_path = "${baked}/templates/${e.name}";
       output_path = resolve e.out;
     }) entries);
-    # Declarative like services.flatpak.packages: (re)point the local remote at the current store path, then install or update each ref.
+    # Declarative like services.flatpak.packages: make sure the remote exists, then install or update each ref (user installation).
     home.activation.m3eFlatpakStyle = lib.mkIf (cfg.flatpak.extensions != [ ]) (lib.hm.dag.entryAfter [ "writeBoundary" ] (
-      let
-        repo = self.packages.${pkgs.stdenv.hostPlatform.system}.flatpak-repo;
-        fp = "${pkgs.flatpak}/bin/flatpak --user";
+      let fp = "${pkgs.flatpak}/bin/flatpak --user";
       in ''
-        if ${fp} remotes | ${pkgs.gnugrep}/bin/grep -q '^m3e-local'; then
-          run ${fp} remote-modify --no-gpg-verify --url=file://${repo} m3e-local
+        if ${fp} remotes | ${pkgs.gnugrep}/bin/grep -q '^${cfg.flatpak.remote.name}'; then
+          run ${fp} remote-modify --no-gpg-verify --url=${cfg.flatpak.remote.url} ${cfg.flatpak.remote.name} || true
         else
-          run ${fp} remote-add --no-gpg-verify m3e-local file://${repo}
+          run ${fp} remote-add --no-gpg-verify ${cfg.flatpak.remote.name} ${cfg.flatpak.remote.url} || true
         fi
-        ${lib.concatMapStringsSep "
-" (b: ''
-          run ${fp} install --noninteractive --or-update m3e-local runtime/org.kde.KStyle.M3E/x86_64/${b}             || echo "m3e: could not install org.kde.KStyle.M3E//${b} (not in the repo? build it with flatpak/build.sh ${b} --repo flatpak/repo)"
+        ${lib.concatMapStringsSep "\n" (b: ''
+          run ${fp} install --noninteractive --or-update ${cfg.flatpak.remote.name} runtime/org.kde.KStyle.M3E/x86_64/${b} \
+            || echo "m3e: could not install org.kde.KStyle.M3E//${b} (offline, or not published for this branch yet: see the flats repo)"
         '') cfg.flatpak.extensions}
       ''));
 

@@ -29,21 +29,7 @@
         # Qt Widgets style plugin (+ gallery): tokens come from tokens/m3e.toml, colors from ~/.config/m3e/colors.conf
         qt-style = pkgs.callPackage ./nix/qt-style.nix { };
         baked = pkgs.callPackage ./nix/baked.nix { };
-        # Prebuilt Flatpak extension repo (unsigned; add as a remote with --no-gpg-verify). Rebuild: flatpak/build.sh BRANCH --repo flatpak/repo
-        flatpak-repo = pkgs.callPackage ./nix/flatpak-repo.nix { };
         default = palette;
-      });
-
-      # `nix run github:.../m3e#flatpak-style -- 6.11`: build+install the Qt style extension for a KDE runtime branch (needs the KDE SDK)
-      apps = forAll (pkgs: {
-        flatpak-style = {
-          type = "app";
-          program = nixpkgs.lib.getExe (pkgs.writeShellApplication {
-            name = "m3e-flatpak-style";
-            runtimeInputs = [ pkgs.flatpak-builder ];
-            text = ''exec ${self}/flatpak/build.sh "$@"'';
-          });
-        };
       });
 
       nixosModules.default = import ./nix/nixos-module.nix self;

@@ -27,20 +27,11 @@ Aurorae config keys cross-checked against the plugin binary and the artwork rend
 
 ## Flatpak (Qt apps)
 Flatpak KDE-runtime apps get the colors through the exposed `kdeglobals`; the m3e Qt style reaches them as a Flatpak extension
-(`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). A prebuilt, unsigned OSTree
-repo for 6.10 and 6.11 lives in `flatpak/repo` (flake package `flatpak-repo`); the home-manager module installs from it into the user
-installation on every switch: `programs.m3e-themes.flatpak.extensions = [ "6.10" "6.11" ];` (it re-points the `m3e-local` remote at the
-current store path and runs `flatpak install --or-update`). nix-flatpak is not used: it has no branch option, and two branches of one ID are ambiguous.
-
-For a new runtime branch (or after style changes), rebuild into the repo and commit it; needs the KDE SDK for that branch (~3 GB, remove after;
-use `--no-related` when uninstalling so unrelated refs stay):
-
-    flatpak --user install flathub org.kde.Sdk//6.12
-    nix shell nixpkgs#flatpak-builder -c flatpak/build.sh 6.12 --repo flatpak/repo
-    flatpak --user uninstall --no-related org.kde.Sdk//6.12 org.kde.Sdk.Locale//6.12
-
-Rebuild 6.10/6.11 the same way after changing anything under `qt-style/`: the repo holds binaries, not sources.
-Verified: qBittorrent on 6.11 draws the style; Ladybird on 6.10 loads but ships its own dark palette.
+(`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). No binaries live in this repo:
+the `flats` repo (github.com/randalthor17/flats) builds the extension for every listed KDE branch in CI whenever this repo's
+`m3e-rewrite` head changes, and publishes an OSTree remote (https://randalthor17.github.io/flats/repo). The home-manager module installs from it
+into the user installation on every switch: `programs.m3e-themes.flatpak.extensions = [ "6.10" "6.11" ];`. nix-flatpak is not used for this: it
+has no branch option, and two branches of one ID are ambiguous. To support a new KDE runtime branch, add it to `flats/packages.json`.
 Home-manager exposes `programs.m3e-themes.flatpak.{filesystems,environment}` (xdg-config/m3e and M3E_COLORS, because the sandbox
 has its own XDG_CONFIG_HOME); merge them into the global override, as done in `home/theming.nix`.
 
