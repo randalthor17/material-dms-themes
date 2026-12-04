@@ -155,7 +155,7 @@ void M3EStyle::drawButtonBevel(const QStyleOptionButton *o, QPainter *p, const Q
     else if (def) { bg = c.primary; fg = c.onPrimary; }
     else { bg = c.secondaryContainer; fg = c.onSecondaryContainer; }
     const QRectF r = QRectF(o->rect);
-    const qreal full = r.height() / 2;
+    const qreal full = std::min({r.height() / 2, r.width() / 2, qreal(button_md_half)});   // pill, but tall buttons stay rounded rectangles
     // shape: pill at rest, 12 selected, 8 pressed (ButtonSmall tokens)
     const qreal target = !enabled ? full : down ? shape_sm : checked ? shape_md : full;
     const qreal radius = animated(w, "m3e.radius", target);

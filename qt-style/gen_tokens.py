@@ -10,5 +10,10 @@ def walk(prefix, d):
         elif isinstance(v, bool): continue
         elif isinstance(v, int): out.append(f"constexpr int {n} = {v};")
         elif isinstance(v, float): out.append(f"constexpr double {n} = {v};")
+def derive(d):
+    for v in list(d.values()):
+        if isinstance(v, dict): derive(v)
+    if isinstance(d.get("height"), int): d["half"] = d["height"] // 2
+derive(t)
 walk("", t); out.append("}")
 open(sys.argv[2], "w").write("\n".join(out) + "\n")
