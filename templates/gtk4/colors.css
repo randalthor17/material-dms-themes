@@ -51,6 +51,7 @@
   --active-toggle-fg-color: {{ colors.on_secondary_container.default.hex }};
   --shade-color: {{ colors.shadow.default.rgba | set_alpha: 0.07 }};
   --scrollbar-outline-color: transparent;
+  --m3-view: {{ colors.@VIEW@.default.hex }};
 <* for name, value in colors *>  --m3-{{ name | replace: "_", "-" }}: {{ value.default.hex }};
 <* endfor *>}
 
