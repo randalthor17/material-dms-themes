@@ -1,6 +1,6 @@
 # Plan: Material 3 Expressive themes on top of matugen (clean rewrite)
 
-Branch `m3e-rewrite` (orphan, no history). Nothing implemented yet.
+Branch `master` (a rewrite of the earlier project, kept on the `old` branch).
 
 ## Goal
 One matugen palette -> consistent M3E look across KDE/Plasma, Qt (qtengine), GTK3, GTK4/libadwaita.

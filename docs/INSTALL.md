@@ -29,7 +29,7 @@ Aurorae config keys cross-checked against the plugin binary and the artwork rend
 Flatpak KDE-runtime apps get the colors through the exposed `kdeglobals`; the m3e Qt style reaches them as a Flatpak extension
 (`org.kde.KStyle.M3E`, one per runtime branch: Qt plugins only load into the Qt they were built for). No binaries live in this repo:
 the `flats` repo (github.com/randalthor17/flats) builds the extension for every listed KDE branch in CI whenever this repo's
-`m3e-rewrite` head changes, and publishes an OSTree remote (https://randalthor17.github.io/flats/repo). The home-manager module installs from it
+`master` head changes, and publishes an OSTree remote (https://randalthor17.github.io/flats/repo). The home-manager module installs from it
 into the user installation on every switch: `programs.m3e-themes.flatpak.extensions = [ "6.10" "6.11" ];`. nix-flatpak is not used for this: it
 has no branch option, and two branches of one ID are ambiguous. To support a new KDE runtime branch, add it to `flats/packages.json`.
 Home-manager exposes `programs.m3e-themes.flatpak.{filesystems,environment}` (xdg-config/m3e and M3E_COLORS, because the sandbox
