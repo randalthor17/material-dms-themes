@@ -71,8 +71,9 @@ docs/
 
 ## Status snapshot (end of phase 4)
 Done: palette/DMS integration (baked matugen templates), KDE color schemes (light+dark), qtengine config, GTK 4/libadwaita, GTK 3,
-Qt Widgets style plugin, fidelity audit (docs/FIDELITY.md). Not done: Plasma desktop theme, KWin decoration, Qt Quick (QML) styling
-beyond colors, installer / home-manager / NixOS module, Flatpak extension for the style, hot reload of colors in the Qt style.
+Qt Widgets style plugin, fidelity audit (docs/FIDELITY.md). Installer: done (nix/ modules, docs/INSTALL.md; wired into ~/nixos-config, evaluates and assembles; not yet switched).
+Not done: Plasma desktop theme, KWin decoration, Qt Quick (QML) styling beyond colors, Flatpak extension for the style, hot reload
+of colors in the Qt style.
 
 ## Phases
 0. Done: research + branch.
