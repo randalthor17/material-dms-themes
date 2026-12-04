@@ -15,6 +15,7 @@ button {
 }
 button:hover { background-image: linear-gradient(alpha(currentColor, {{ m3e.state.hover }}), alpha(currentColor, {{ m3e.state.hover }})); }
 button:focus { outline: {{ m3e.state.focus_ring_width }}px solid @m3_secondary; }
+button:hover:not(:disabled) { box-shadow: 0 1px 2px alpha(@m3_shadow, .30), 0 1px 3px 1px alpha(@m3_shadow, .15); }   /* elevation level 1 */
 button:active, button.keyboard-activating {
   border-radius: {{ m3e.shape.sm }}px;                               /* PressedContainerShape */
   background-image: linear-gradient(alpha(currentColor, {{ m3e.state.pressed }}), alpha(currentColor, {{ m3e.state.pressed }}));
@@ -30,6 +31,7 @@ button.flat, headerbar button:not(.suggested-action):not(.destructive-action), .
   background-color: transparent; color: @m3_on_surface_variant;
 }
 button.flat.text-button, button.text-button.flat { color: @m3_primary; }
+button.flat:hover, headerbar button:hover, .toolbar button:hover, searchbar button:hover, button:active, button:disabled { box-shadow: none; }
 button.flat:checked, headerbar button:checked { background-color: @m3_secondary_container; color: @m3_on_secondary_container; }
 button.circular, button.image-button { min-width: {{ m3e.icon_button.sm.height }}px; padding: 0; }
 button.image-button.text-button, button.text-button.image-button { padding: 0 {{ m3e.button.sm.pad }}px; }

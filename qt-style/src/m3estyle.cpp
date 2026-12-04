@@ -56,6 +56,29 @@ void chevron(QPainter *p, const QRectF &r, const QColor &c, bool down) {
 }
 }
 
+// Phase (0..1) of an endless animation owned by the widget; keeps the widget repainting while it is visible.
+static qreal loopPhase(const QWidget *w, int ms) {
+    if (!w) return 0;
+    auto *ww = const_cast<QWidget *>(w);
+    auto *a = ww->findChild<QVariantAnimation *>(QStringLiteral("m3e.phase"), Qt::FindDirectChildrenOnly);
+    if (!a) {
+        a = new QVariantAnimation(ww); a->setObjectName(QStringLiteral("m3e.phase"));
+        a->setStartValue(0.0); a->setEndValue(1.0); a->setDuration(ms); a->setLoopCount(-1);
+        QObject::connect(a, &QVariantAnimation::valueChanged, ww, [ww] { if (ww->isVisible()) ww->update(); });
+        a->start();
+    }
+    return a->currentValue().toReal();
+}
+// A horizontal wave of the given amplitude/wavelength between x0..x1 centred on cy, as a stroked round-capped path.
+static void waveLine(QPainter *p, qreal x0, qreal x1, qreal cy, qreal amp, qreal wl, qreal phase, qreal thick, const QColor &col) {
+    QPainterPath path; bool first = true;
+    for (qreal x = x0; x <= x1 + 0.5; x += 1.5) {
+        const qreal xx = std::min(x, x1), y = cy + amp * std::sin(2 * M_PI * ((xx - x0) / wl - phase));
+        if (first) { path.moveTo(xx, y); first = false; } else path.lineTo(xx, y);
+    }
+    p->setBrush(Qt::NoBrush); p->setPen(QPen(col, thick, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin)); p->drawPath(path);
+}
+
 M3EStyle::M3EStyle() : QProxyStyle(QStringLiteral("Fusion")) {}
 
 void M3EStyle::polish(QWidget *w) {
@@ -103,7 +126,7 @@ int M3EStyle::pixelMetric(PixelMetric m, const QStyleOption *o, const QWidget *w
     case PM_DefaultFrameWidth: return 1;
     case PM_TabBarTabVSpace: return 0;
     case PM_ProgressBarChunkWidth: return 1;
-    case PM_MenuPanelWidth: return space_s100;           // group padding around menu items
+    case PM_MenuPanelWidth: return menu_group_pad;        // panel padding around the groups
     case PM_SmallIconSize: return 20;
     default: return QProxyStyle::pixelMetric(m, o, w);
     }
@@ -143,7 +166,7 @@ QSize M3EStyle::sizeFromContents(ContentsType t, const QStyleOption *o, const QS
     case CT_MenuItem: {
         QSize r = QProxyStyle::sizeFromContents(t, o, s, w);
         const auto *mi = qstyleoption_cast<const QStyleOptionMenuItem *>(o);
-        if (mi && mi->menuItemType == QStyleOptionMenuItem::Separator) return QSize(r.width(), space_s100 + 1);
+        if (mi && mi->menuItemType == QStyleOptionMenuItem::Separator) return QSize(r.width(), menu_item_gap);   // the gap between groups
         r.setHeight(menu_item_h); r.setWidth(r.width() + menu_item_pad + 24); return r;
     }
     case CT_CheckBox: case CT_RadioButton: { QSize r = QProxyStyle::sizeFromContents(t, o, s, w); r.setHeight(std::max(r.height(), checkbox_state_layer)); return r; }
@@ -253,7 +276,26 @@ void M3EStyle::drawPrimitive(PrimitiveElement e, const QStyleOption *o, QPainter
         if (checked) rounded(p, b.adjusted(5, 5, -5, -5), 5, col);
         return;
     }
-    case PE_PanelMenu: { rounded(p, QRectF(o->rect), shape_lg, c.surfaceContainerHigh); return; }
+    case PE_PanelMenu: {
+        // Expressive grouped menu: items between separators form groups (large outer corners, small inner ones, 2 dp apart)
+        rounded(p, QRectF(o->rect), shape_lg + 2, c.surfaceContainerLow);
+        const auto *menu = qobject_cast<const QMenu *>(w);
+        QList<QRectF> groups; QRectF cur;
+        if (menu) {
+            for (QAction *a : menu->actions()) {
+                if (!a->isVisible()) continue;
+                if (a->isSeparator()) { if (!cur.isNull()) groups << cur; cur = QRectF(); continue; }
+                const QRectF g(menu->actionGeometry(a)); cur = cur.isNull() ? g : cur.united(g);
+            }
+            if (!cur.isNull()) groups << cur;
+        }
+        if (groups.isEmpty()) { rounded(p, QRectF(o->rect).adjusted(menu_group_pad, menu_group_pad, -menu_group_pad, -menu_group_pad), shape_lg, c.surfaceContainerHigh); return; }
+        for (int i = 0; i < groups.size(); ++i) {
+            const qreal top = i == 0 ? shape_lg : shape_xs, bot = i == groups.size() - 1 ? shape_lg : shape_xs;
+            roundedCorners(p, groups[i].adjusted(0, i == 0 ? 0 : 0, 0, 0), top, top, bot, bot, c.surfaceContainerHigh);
+        }
+        return;
+    }
     case PE_FrameMenu: return;
     case PE_PanelTipLabel: { rounded(p, QRectF(o->rect), shape_xs, c.inverseSurface); return; }
     case PE_FrameTabBarBase + 1000: break;
@@ -295,6 +337,20 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
         const qreal t = progress_thickness;
         QRectF track = QRectF(pb->rect);
         track = horiz ? QRectF(track.left(), track.center().y() - t / 2, track.width(), t) : QRectF(track.center().x() - t / 2, track.top(), t, track.height());
+        const bool busy = pb->maximum == pb->minimum;
+        const bool wavy = horiz && (busy || (w && w->property("m3eWavy").toBool()));
+        if (wavy) {                              // wavy active indicator: 3 dp amplitude, 40 dp wavelength (20 indeterminate)
+            const qreal len = track.width(), cy = track.center().y();
+            const qreal ph = loopPhase(w, busy ? 1100 : 1600);
+            const qreal frac = busy ? 0.35 : std::clamp((pb->progress - pb->minimum) / qreal(pb->maximum - pb->minimum), 0.0, 1.0);
+            qreal a0 = track.left(), a1 = track.left() + len * frac;
+            if (busy) { const qreal c0 = -0.35 + 1.35 * ph; a0 = track.left() + len * std::max(0.0, c0); a1 = track.left() + len * std::min(1.0, c0 + 0.35); }
+            const qreal gapw = progress_gap + t / 2;
+            if (a1 + gapw < track.right()) rounded(p, QRectF(a1 + gapw, cy - t / 2, track.right() - a1 - gapw, t), t / 2, c.secondaryContainer);
+            if (busy && a0 - gapw > track.left()) rounded(p, QRectF(track.left(), cy - t / 2, a0 - gapw - track.left(), t), t / 2, c.secondaryContainer);
+            if (a1 > a0 + 1) waveLine(p, a0 + t / 2, a1 - t / 2, cy, progress_wave_amplitude, busy ? progress_wave_length_indeterminate : progress_wave_length, busy ? 0 : ph, t, c.primary);
+            p->restore(); return;
+        }
         const qreal span = pb->maximum - pb->minimum;
         const qreal frac = span > 0 ? std::clamp((pb->progress - pb->minimum) / span, 0.0, 1.0) : 0.0;
         const qreal len = (horiz ? track.width() : track.height());
@@ -329,7 +385,7 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
     case CE_MenuItem: {
         const auto *m = qstyleoption_cast<const QStyleOptionMenuItem *>(o);
         if (!m) break;
-        if (m->menuItemType == QStyleOptionMenuItem::Separator) { p->save(); p->setPen(QPen(c.outlineVariant, 1)); p->drawLine(QPoint(m->rect.left() + 12, m->rect.center().y()), QPoint(m->rect.right() - 12, m->rect.center().y())); p->restore(); return; }
+        if (m->menuItemType == QStyleOptionMenuItem::Separator) return;      // groups are separated by a gap, not a line
         p->save(); p->setRenderHint(QPainter::Antialiasing);
         const QRectF r = QRectF(m->rect).adjusted(0, menu_item_gap / 2.0, 0, -menu_item_gap / 2.0);
         const bool sel = (m->state & State_Selected) && (m->state & State_Enabled);

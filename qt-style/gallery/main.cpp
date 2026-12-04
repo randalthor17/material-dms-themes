@@ -74,13 +74,15 @@ int main(int argc, char **argv) {
     auto *sl = new QSlider(Qt::Horizontal); sl->setValue(60); sl->setMinimumWidth(420);
     row("Slider", {sl});
     auto *pb = new QProgressBar; pb->setValue(60); pb->setTextVisible(false); pb->setMinimumWidth(420);
-    row("Progress", {pb});
+    auto *pw = new QProgressBar; pw->setValue(60); pw->setTextVisible(false); pw->setMinimumWidth(200); pw->setProperty("m3eWavy", true);
+    auto *pi = new QProgressBar; pi->setRange(0, 0); pi->setTextVisible(false); pi->setMinimumWidth(200);
+    row("Progress", {pb, pw, pi});
     auto *tabs = new QTabWidget; tabs->addTab(new QLabel("  Page one"), "General"); tabs->addTab(new QLabel("  Two"), "Advanced"); tabs->addTab(new QLabel("  Three"), "About");
     auto *list = new QListWidget; list->addItems({"Wi-Fi", "Bluetooth", "Dark style", "Notifications"}); list->setCurrentRow(1);
     auto *h = new QHBoxLayout; h->addWidget(tabs, 1); h->addWidget(list, 1); root->addLayout(h, 1);
     win.show();
     QMenu *m = nullptr;
-    if (menu) { m = new QMenu(&win); m->addAction("New window"); m->addAction("Preferences"); m->addSeparator(); auto *a = m->addAction("Checked item"); a->setCheckable(true); a->setChecked(true); m->addAction("Quit"); }
+    if (menu) { m = new QMenu(&win); m->addAction("New window"); m->addAction("Preferences"); m->addSeparator(); m->addAction("Settings");  m->addSeparator(); auto *a = m->addAction("Checked item"); a->setCheckable(true); a->setChecked(true); m->addAction("Quit"); }
     QTimer::singleShot(600, [&] {
         if (m) m->popup(win.mapToGlobal(QPoint(560, 120)));
         QTimer::singleShot(600, [&] {
