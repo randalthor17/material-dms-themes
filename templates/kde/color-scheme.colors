@@ -133,8 +133,8 @@ ForegroundVisited={{ colors.tertiary.default.csv }}
 
 [General]
 AccentColor={{ colors.primary.default.csv }}
-ColorScheme=M3E
-Name=M3E
+ColorScheme=M3E-@MODE@
+Name=M3E @Mode@
 shadeSortColumn=true
 accentActiveTitlebar=false
 accentInactiveTitlebar=false

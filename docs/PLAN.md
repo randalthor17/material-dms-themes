@@ -64,6 +64,7 @@ docs/
 0. Done: research + branch.
 1a. Done: flake (pinned mcu main), palette step, tokens/m3e.toml, scripts/generate.sh + test.sh, smoke template.
 2a. Done: KDE color scheme + qtengine config templates, contrast-checked (tools/check_kde.py). Not yet applied on a live desktop.
+2b. Done: both modes (M3E-light, M3E-dark); verified by rendering KCalc under Xvfb with plasma-integration + stock Breeze.
 1. Foundation: tokens file, matugen config, scheme generation script, role-mapping table, test palette fixtures (3 seeds x light/dark).
 2. KDE color scheme + qtengine config (smallest end-to-end loop, visible in Plasma/Qt apps).
 3. GTK4/libadwaita then GTK3.

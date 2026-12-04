@@ -1,6 +1,6 @@
 {
   "theme": {
-    "colorScheme": "~/.local/share/color-schemes/M3E.colors",
+    "colorScheme": "~/.local/share/color-schemes/M3E-{{ mode }}.colors",
     "iconTheme": "",
     "style": "m3e",
     "quickStyle": "org.kde.desktop",

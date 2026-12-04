@@ -7,10 +7,6 @@ version_check = false
 input_path = "@ROOT@/templates/smoke/smoke.txt"
 output_path = "@OUT@/smoke.txt"
 
-[templates.kde-colors]
-input_path = "@ROOT@/templates/kde/color-scheme.colors"
-output_path = "@OUT@/kde/color-schemes/M3E.colors"
-
 [templates.qtengine]
 input_path = "@ROOT@/templates/qtengine/config.json"
 output_path = "@OUT@/qtengine/config.json"

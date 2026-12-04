@@ -21,5 +21,11 @@ tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 python3 -I "$root/tools/tokens.py" "$root/tokens/m3e.toml" > "$tmp/tokens.json"
 m3e-palette --color "$color" --type "$type" --contrast "$contrast" --mode "$mode" --tokens "$tmp/tokens.json" > "$out/palette.json"
 sed -e "s|@ROOT@|$root|g" -e "s|@OUT@|$out|g" "$root/matugen/config.toml" > "$tmp/config.toml"
+# KDE schemes are single-mode files: ship both (M3E-light, M3E-dark); templates use the explicit light/dark roles.
+for m in light dark; do
+  M=$(printf '%s' "${m:0:1}" | tr a-z A-Z)${m:1}
+  sed -e "s/\.default\.csv/.$m.csv/g" -e "s/@MODE@/$m/g" -e "s/@Mode@/$M/g" "$root/templates/kde/color-scheme.colors" > "$tmp/kde-$m.colors"
+  printf '\n[templates.kde-%s]\ninput_path = "%s"\noutput_path = "%s/kde/color-schemes/M3E-%s.colors"\n' "$m" "$tmp/kde-$m.colors" "$out" "$m" >> "$tmp/config.toml"
+done
 matugen -c "$tmp/config.toml" json "$out/palette.json" >/dev/null
 echo "generated into $out (seed $color, $type, $mode)"
