@@ -22,3 +22,19 @@ output_path = "@OUT@/gtk-4.0/gtk.css"
 [templates.gtk4-entry-dark]
 input_path = "@ROOT@/templates/gtk4/gtk-dark.css"
 output_path = "@OUT@/gtk-4.0/gtk-dark.css"
+
+[templates.gtk3-components]          # user priority (~/.config/gtk-3.0): beats the theme's Adwaita rules at any specificity
+input_path = "@ROOT@/templates/gtk3/components.css"
+output_path = "@OUT@/gtk-3.0/m3e-components.css"
+
+[templates.gtk3-user]
+input_path = "@ROOT@/templates/gtk3/user.css"
+output_path = "@OUT@/gtk-3.0/gtk.css"
+
+[templates.gtk3-theme-light]         # theme dir M3E: Adwaita base + M3E colors, picks gtk-dark.css for dark variant
+input_path = "@ROOT@/templates/gtk3/theme-light.css"
+output_path = "@OUT@/themes/M3E/gtk-3.0/gtk.css"
+
+[templates.gtk3-theme-dark]
+input_path = "@ROOT@/templates/gtk3/theme-dark.css"
+output_path = "@OUT@/themes/M3E/gtk-3.0/gtk-dark.css"

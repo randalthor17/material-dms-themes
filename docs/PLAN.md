@@ -65,6 +65,7 @@ docs/
 1a. Done: flake (pinned mcu main), palette step, tokens/m3e.toml, scripts/generate.sh + test.sh, smoke template.
 2a. Done: KDE color scheme + qtengine config templates, contrast-checked (tools/check_kde.py). Not yet applied on a live desktop.
 2b. Done: both modes (M3E-light, M3E-dark); verified by rendering KCalc under Xvfb with plasma-integration + stock Breeze.
+3a. Done: GTK 4/libadwaita (colors + components, media-query dark) and GTK 3 (theme dir M3E + user-priority components). Verified by rendering galleries (tools/preview, docs/screenshots). Gaps: wavy progress, switch icons, slider gap are approximations; entry height is 40 not 56.
 1. Foundation: tokens file, matugen config, scheme generation script, role-mapping table, test palette fixtures (3 seeds x light/dark).
 2. KDE color scheme + qtengine config (smallest end-to-end loop, visible in Plasma/Qt apps).
 3. GTK4/libadwaita then GTK3.

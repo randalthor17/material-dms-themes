@@ -1,0 +1,28 @@
+/* m3e colors (@MODE@) for GTK 3: named colors only (GTK 3 has no CSS variables); @m3_<role> for every M3 role */
+<* for name, value in colors *>@define-color m3_{{ name }} {{ value.default.hex }};
+<* endfor *>
+@define-color theme_bg_color {{ colors.surface.default.hex }};
+@define-color theme_fg_color {{ colors.on_surface.default.hex }};
+@define-color theme_base_color {{ colors.@VIEW@.default.hex }};
+@define-color theme_text_color {{ colors.on_surface.default.hex }};
+@define-color theme_selected_bg_color {{ colors.primary.default.hex }};
+@define-color theme_selected_fg_color {{ colors.on_primary.default.hex }};
+@define-color theme_unfocused_bg_color {{ colors.surface.default.hex }};
+@define-color theme_unfocused_fg_color {{ colors.on_surface_variant.default.hex }};
+@define-color theme_unfocused_base_color {{ colors.@VIEW@.default.hex }};
+@define-color theme_unfocused_text_color {{ colors.on_surface.default.hex }};
+@define-color theme_unfocused_selected_bg_color {{ colors.primary.default.hex }};
+@define-color theme_unfocused_selected_fg_color {{ colors.on_primary.default.hex }};
+@define-color insensitive_bg_color {{ colors.surface_container.default.hex }};
+@define-color insensitive_fg_color {{ colors.on_surface_variant.default.hex }};
+@define-color insensitive_base_color {{ colors.@VIEW@.default.hex }};
+@define-color borders {{ colors.outline_variant.default.hex }};
+@define-color unfocused_borders {{ colors.outline_variant.default.hex }};
+@define-color warning_color {{ colors.warning.default.hex }};
+@define-color error_color {{ colors.error.default.hex }};
+@define-color success_color {{ colors.success.default.hex }};
+@define-color content_view_bg {{ colors.@VIEW@.default.hex }};
+@define-color text_view_bg {{ colors.@VIEW@.default.hex }};
+@define-color tooltip_bg_color {{ colors.inverse_surface.default.hex }};
+@define-color tooltip_fg_color {{ colors.inverse_on_surface.default.hex }};
+@define-color m3_view {{ colors.@VIEW@.default.hex }};

@@ -35,6 +35,7 @@ modal() { # template output-pattern (with MODE)
 }
 modal kde/color-scheme.colors kde/color-schemes/M3E-MODE.colors kde
 modal gtk4/colors.css gtk-4.0/m3e-colors-MODE.css gtk4colors
+modal gtk3/colors.css themes/M3E/gtk-3.0/m3e-colors-MODE.css gtk3colors
 # GTK picks gtk-dark.css unreliably under libadwaita, so gtk.css also carries the dark variables behind a media query
 # (media-qualified @import is not supported, and @define-color is not allowed inside @media: only the variables move).
 { echo '@media (prefers-color-scheme: dark) {'; sed '/\/\*@DEFINES@\*\//,$d' "$tmp/gtk4colors-dark"; echo '}'; } > "$tmp/gtk4-dark-media.css"
