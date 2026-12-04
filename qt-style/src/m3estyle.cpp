@@ -23,6 +23,19 @@ void rounded(QPainter *p, const QRectF &r, qreal radius, const QColor &fill) {
     radius = std::min(radius, std::min(r.width(), r.height()) / 2);
     p->drawRoundedRect(r, radius, radius);
 }
+// per-corner radii (top-left, top-right, bottom-right, bottom-left), each capped to half the shorter side
+void roundedCorners(QPainter *p, const QRectF &r, qreal tl, qreal tr, qreal br, qreal bl, const QColor &fill) {
+    const qreal m = std::min(r.width(), r.height()) / 2;
+    tl = std::min(tl, m); tr = std::min(tr, m); br = std::min(br, m); bl = std::min(bl, m);
+    QPainterPath path;
+    path.moveTo(r.left() + tl, r.top());
+    path.lineTo(r.right() - tr, r.top());          path.arcTo(QRectF(r.right() - 2 * tr, r.top(), 2 * tr, 2 * tr), 90, -90);
+    path.lineTo(r.right(), r.bottom() - br);       path.arcTo(QRectF(r.right() - 2 * br, r.bottom() - 2 * br, 2 * br, 2 * br), 0, -90);
+    path.lineTo(r.left() + bl, r.bottom());        path.arcTo(QRectF(r.left(), r.bottom() - 2 * bl, 2 * bl, 2 * bl), 270, -90);
+    path.lineTo(r.left(), r.top() + tl);           path.arcTo(QRectF(r.left(), r.top(), 2 * tl, 2 * tl), 180, -90);
+    path.closeSubpath();
+    p->setPen(Qt::NoPen); p->setBrush(fill); p->drawPath(path);
+}
 void outlined(QPainter *p, const QRectF &r, qreal radius, const QColor &line, qreal width, const QColor &fill = Qt::transparent) {
     QRectF rr = r.adjusted(width / 2, width / 2, -width / 2, -width / 2);
     p->setPen(QPen(line, width)); p->setBrush(fill);
@@ -320,12 +333,14 @@ void M3EStyle::drawControl(ControlElement e, const QStyleOption *o, QPainter *p,
         p->save(); p->setRenderHint(QPainter::Antialiasing);
         const QRectF r = QRectF(m->rect).adjusted(0, menu_item_gap / 2.0, 0, -menu_item_gap / 2.0);
         const bool sel = (m->state & State_Selected) && (m->state & State_Enabled);
-        if (sel) rounded(p, r, shape_md, withAlpha(c.onSurface, 0.12));
+        if (m->checked && m->menuItemType != QStyleOptionMenuItem::SubMenu) rounded(p, r, shape_md, c.tertiaryContainer);
+        if (sel) rounded(p, r, shape_md, withAlpha(c.onSurface, state_hover));
         p->restore();
         QStyleOptionMenuItem copy(*m);
         copy.state &= ~State_Selected;                    // we painted the highlight; keep Fusion from painting its own
         copy.rect = m->rect.adjusted(menu_item_pad / 2, 0, -menu_item_pad / 2, 0);
-        for (auto g : {QPalette::Active, QPalette::Inactive}) { copy.palette.setColor(g, QPalette::Text, c.onSurface); copy.palette.setColor(g, QPalette::WindowText, c.onSurface); copy.palette.setColor(g, QPalette::ButtonText, c.onSurface); }
+        const QColor mfg = m->checked ? c.onTertiaryContainer : c.onSurface;
+        for (auto g : {QPalette::Active, QPalette::Inactive}) { copy.palette.setColor(g, QPalette::Text, mfg); copy.palette.setColor(g, QPalette::WindowText, mfg); copy.palette.setColor(g, QPalette::ButtonText, mfg); }
         QProxyStyle::drawControl(e, &copy, p, w); return;
     }
     case CE_MenuEmptyArea: return;
@@ -370,15 +385,17 @@ void M3EStyle::drawSlider(const QStyleOptionSlider *o, QPainter *p, const QWidge
         const qreal cy = groove.center().y();
         QRectF left(groove.left(), cy - t / 2, std::max(0.0, handle.left() - gap - groove.left()), t);
         QRectF right(handle.right() + gap, cy - t / 2, std::max(0.0, groove.right() - handle.right() - gap), t);
-        if (left.width() > 0) rounded(p, left, t / 2, active);
-        if (right.width() > 0) rounded(p, right, t / 2, inactive);
+        const qreal in = 2;                                  // corners facing the handle (slider spec image)
+        if (left.width() > 0) roundedCorners(p, left, t / 2, in, in, t / 2, active);
+        if (right.width() > 0) roundedCorners(p, right, in, t / 2, t / 2, in, inactive);
         if (right.width() > slider_stop * 2) rounded(p, QRectF(right.right() - slider_stop_gap - slider_stop, cy - slider_stop / 2.0, slider_stop, slider_stop), slider_stop / 2.0, active);
     } else {
         const qreal cx = groove.center().x();
         QRectF bottom(cx - t / 2, handle.bottom() + gap, t, std::max(0.0, groove.bottom() - handle.bottom() - gap));
         QRectF top(cx - t / 2, groove.top(), t, std::max(0.0, handle.top() - gap - groove.top()));
-        if (bottom.height() > 0) rounded(p, bottom, t / 2, active);
-        if (top.height() > 0) rounded(p, top, t / 2, inactive);
+        const qreal in = 2;
+        if (bottom.height() > 0) roundedCorners(p, bottom, in, in, t / 2, t / 2, active);
+        if (top.height() > 0) roundedCorners(p, top, t / 2, t / 2, in, in, inactive);
     }
     const qreal hw = (o->state & State_Sunken) ? slider_handle_w_pressed : slider_handle_w;
     QRectF hr = handle; if (horiz) hr = QRectF(handle.center().x() - hw / 2, handle.top(), hw, handle.height()); else hr = QRectF(handle.left(), handle.center().y() - hw / 2, handle.width(), hw);

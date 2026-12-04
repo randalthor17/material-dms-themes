@@ -68,6 +68,7 @@ switch slider {
 }
 switch:hover slider { background-color: var(--m3-on-surface-variant); }
 switch:checked slider { min-width: {{ m3e.switch.handle_on }}px; min-height: {{ m3e.switch.handle_on }}px; margin: {{ m3e.space.s50 }}px; background-color: var(--m3-on-primary); }
+switch:checked slider { background-image: -gtk-icontheme("object-select-symbolic"); background-size: 14px 14px; background-position: center; background-repeat: no-repeat; color: var(--m3-on-primary-container); }
 switch:active slider { min-width: {{ m3e.switch.handle_pressed }}px; min-height: {{ m3e.switch.handle_pressed }}px; margin: 0; }
 
 /* ---- checkbox / radio ---- */
@@ -79,7 +80,7 @@ check:disabled, radio:disabled { opacity: {{ m3e.state.disabled_content }}; }
 
 /* ---- sliders: 16 track, 4x44 handle ---- */
 scale trough { min-height: {{ m3e.slider.track }}px; min-width: {{ m3e.slider.track }}px; border-radius: {{ m3e.slider.track }}px; background-color: var(--m3-secondary-container); border: none; box-shadow: none; }
-scale highlight { border-radius: {{ m3e.slider.track }}px; background-color: var(--m3-primary); border: none; }
+scale highlight { border-radius: {{ m3e.slider.track }}px {{ m3e.shape.xs }}px {{ m3e.shape.xs }}px {{ m3e.slider.track }}px; background-color: var(--m3-primary); border: none; }
 scale slider { min-width: {{ m3e.slider.handle_w }}px; min-height: {{ m3e.slider.handle_h }}px; border-radius: {{ m3e.slider.handle_w }}px; background-color: var(--m3-primary); border: none; box-shadow: 0 0 0 {{ m3e.slider.gap }}px var(--m3-surface); }
 scale.vertical slider { min-width: {{ m3e.slider.handle_h }}px; min-height: {{ m3e.slider.handle_w }}px; }
 scale slider:active { min-width: {{ m3e.slider.handle_w_pressed }}px; }
