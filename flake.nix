@@ -26,6 +26,14 @@
           SH
           chmod +x $out/bin/m3e-palette
         '';
+        # Qt Widgets style plugin (+ gallery): tokens come from tokens/m3e.toml, colors from ~/.config/m3e/colors.conf
+        qt-style = pkgs.stdenv.mkDerivation {
+          pname = "m3e-qt-style"; version = "0.1";
+          src = pkgs.lib.fileset.toSource { root = ./.; fileset = pkgs.lib.fileset.unions [ ./qt-style ./tokens ]; };
+          sourceRoot = "source/qt-style";
+          nativeBuildInputs = [ pkgs.cmake pkgs.python3 pkgs.qt6.wrapQtAppsHook ];
+          buildInputs = [ pkgs.qt6.qtbase ];
+        };
         default = palette;
       });
 

@@ -25,4 +25,5 @@ for type in scheme-tonal-spot scheme-cmf; do
   check "$d/p" || { echo "check FAIL (pinned) $type"; exit 1; }
 done
 [ "$(jq -r .spec "$d/p/palette.json")" = 2026 ] || { echo "cmf did not use spec 2026"; exit 1; }
+nix build "$root#qt-style" --no-link >/dev/null 2>&1 || { echo "qt-style build FAIL"; exit 1; }
 echo ok

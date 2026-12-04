@@ -24,6 +24,7 @@ OUTPUTS = [
     ("gtk3/theme-dark.css", "@DATA@/themes/M3E/gtk-3.0/gtk-dark.css", False),
     ("gtk3/components.css", "@CONFIG@/gtk-3.0/m3e-components.css", False),
     ("gtk3/user.css", "@CONFIG@/gtk-3.0/gtk.css", False),
+    ("qt/colors.conf", "@CONFIG@/m3e/colors.conf", False),
     ("qtengine/config.json", "@CONFIG@/qtengine/config.json", False),
 ]
 tokens = tomllib.loads((ROOT / "tokens/m3e.toml").read_text())
@@ -53,8 +54,8 @@ def expand(text, mode):
     text = re.sub(r"\{\{ m3e\.([a-z0-9_.]+) \}\}", tok, text)
     def role(m):
         r, md, fmt = m.group(1), m.group(2), m.group(3)
-        if re.fullmatch(r"(on_)?(success|warning)(_container)?", r) and mode:
-            return status(r, mode, fmt)
+        if re.fullmatch(r"(on_)?(success|warning)(_container)?", r) and (mode or md != "default"):
+            return status(r, md if md != "default" else mode, fmt)
         if fmt == "csv":
             return "".join(["{{ colors.%s.%s.red }},{{ colors.%s.%s.green }},{{ colors.%s.%s.blue }}" % (r, md, r, md, r, md)])
         return m.group(0)

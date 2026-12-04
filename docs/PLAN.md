@@ -75,6 +75,7 @@ docs/
 2a. Done: KDE color scheme + qtengine config templates, contrast-checked (tools/check_kde.py). Not yet applied on a live desktop.
 2b. Done: both modes (M3E-light, M3E-dark); verified by rendering KCalc under Xvfb with plasma-integration + stock Breeze.
 3a. Done: GTK 4/libadwaita (colors + components, media-query dark) and GTK 3 (theme dir M3E + user-priority components). Verified by rendering galleries (tools/preview, docs/screenshots). Gaps: wavy progress, switch icons, slider gap are approximations; entry height is 40 not 56.
+4a. Done (v1): Qt Widgets QStyle plugin `m3e` (qt-style/, QProxyStyle over Fusion): tonal pill buttons with animated shape morph, outlined fields, checkbox/radio, M3E slider (gap + stop dot), thin progress, tabs, expressive menus, list selection, scrollbars. Colors from ~/.config/m3e/colors.conf (matugen template) or the palette. Verified by offscreen gallery (docs/screenshots/qt-widgets-*). TODO: toolbar/dock/header/statusbar polish, QML (Qt Quick) switch, real-app checks (Dolphin, Kate), Flatpak extension, hot reload of colors, spring animations beyond buttons.
 1. Foundation: tokens file, matugen config, scheme generation script, role-mapping table, test palette fixtures (3 seeds x light/dark).
 2. KDE color scheme + qtengine config (smallest end-to-end loop, visible in Plasma/Qt apps).
 3. GTK4/libadwaita then GTK3.

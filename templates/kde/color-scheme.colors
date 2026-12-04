@@ -62,18 +62,18 @@ ForegroundPositive={{ colors.success.default.csv }}
 ForegroundVisited={{ colors.tertiary.default.csv }}
 
 [Colors:Selection]
-BackgroundAlternate={{ colors.primary_container.default.csv }}
-BackgroundNormal={{ colors.primary.default.csv }}
-DecorationFocus={{ colors.on_primary.default.csv }}
-DecorationHover={{ colors.on_primary.default.csv }}
-ForegroundActive={{ colors.on_primary.default.csv }}
-ForegroundInactive={{ colors.on_primary_container.default.csv }}
-ForegroundLink={{ colors.on_primary.default.csv }}
-ForegroundNegative={{ colors.on_primary.default.csv }}
-ForegroundNeutral={{ colors.on_primary.default.csv }}
-ForegroundNormal={{ colors.on_primary.default.csv }}
-ForegroundPositive={{ colors.on_primary.default.csv }}
-ForegroundVisited={{ colors.on_primary.default.csv }}
+BackgroundAlternate={{ colors.secondary_container.default.csv }}
+BackgroundNormal={{ colors.secondary_container.default.csv }}
+DecorationFocus={{ colors.primary.default.csv }}
+DecorationHover={{ colors.primary.default.csv }}
+ForegroundActive={{ colors.on_secondary_container.default.csv }}
+ForegroundInactive={{ colors.on_secondary_container.default.csv }}
+ForegroundLink={{ colors.on_secondary_container.default.csv }}
+ForegroundNegative={{ colors.on_secondary_container.default.csv }}
+ForegroundNeutral={{ colors.on_secondary_container.default.csv }}
+ForegroundNormal={{ colors.on_secondary_container.default.csv }}
+ForegroundPositive={{ colors.on_secondary_container.default.csv }}
+ForegroundVisited={{ colors.on_secondary_container.default.csv }}
 
 [Colors:Tooltip]
 BackgroundAlternate={{ colors.inverse_surface.default.csv }}
