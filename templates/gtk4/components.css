@@ -131,6 +131,7 @@ window.dialog.message .response-area > button, dialog .response-area > button, .
 window.dialog.message .response-area > button:hover, dialog .response-area > button:hover { background-image: linear-gradient(alpha(currentColor, {{ m3e.state.hover }}), alpha(currentColor, {{ m3e.state.hover }})); box-shadow: none; }
 dialog .response-area > button.destructive-action, window.dialog.message .response-area > button.destructive-action { color: var(--m3-error); background-color: transparent; }
 dialog .response-area > button.suggested-action, window.dialog.message .response-area > button.suggested-action { color: var(--m3-primary); background-color: transparent; }
+tooltip label, tooltip * { color: var(--m3-inverse-on-surface); }
 tooltip, tooltip.background { border-radius: {{ m3e.shape.xs }}px; background-color: var(--m3-inverse-surface); color: var(--m3-inverse-on-surface); box-shadow: none; padding: {{ m3e.tooltip.pad_v }}px {{ m3e.tooltip.pad_h }}px; }
 
 /* ---- tabs ---- */

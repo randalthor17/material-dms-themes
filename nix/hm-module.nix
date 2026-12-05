@@ -68,5 +68,7 @@ in {
       ''));
 
     gtk.theme = lib.mkIf cfg.gtkTheme { name = lib.mkDefault "M3E"; package = lib.mkDefault null; };
+    # Flatpak sandboxes cannot read settings.ini (a store symlink) and take the theme name from dconf through the settings portal.
+    dconf.settings."org/gnome/desktop/interface".gtk-theme = lib.mkIf cfg.gtkTheme (lib.mkDefault "M3E");
   };
 }

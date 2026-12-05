@@ -18,7 +18,8 @@ hb.pack_start(Gtk.Button.new_from_icon_name("list-add-symbolic", Gtk.IconSize.BU
 mb = Gtk.MenuButton(); mb.add(Gtk.Image.new_from_icon_name("open-menu-symbolic", Gtk.IconSize.BUTTON))
 menu = Gtk.Menu(); [menu.append(Gtk.MenuItem(label=x)) for x in ("New window", "Preferences", "About", "Quit")]; menu.show_all(); mb.set_popup(menu); hb.pack_end(mb)
 page = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=14, margin=24)
-page.add(row("Buttons", btn("Default"), btn("Suggested", "suggested-action"), btn("Destructive", "destructive-action"), btn("Flat", "flat"), Gtk.Button.new_from_icon_name("emblem-favorite-symbolic", Gtk.IconSize.BUTTON)))
+dflt = btn("Default"); dflt.set_tooltip_text("A tooltip on hover")
+page.add(row("Buttons", dflt, btn("Suggested", "suggested-action"), btn("Destructive", "destructive-action"), btn("Flat", "flat"), Gtk.Button.new_from_icon_name("emblem-favorite-symbolic", Gtk.IconSize.BUTTON)))
 d = btn("Disabled"); d.set_sensitive(False); tg = Gtk.ToggleButton(label="Toggle", active=True)
 lk = Gtk.Box(); lk.get_style_context().add_class("linked"); [lk.add(Gtk.ToggleButton(label=x)) for x in ("Day", "Week", "Month")]
 page.add(row("States", d, tg, lk))

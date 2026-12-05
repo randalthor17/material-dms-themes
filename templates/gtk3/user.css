@@ -1,6 +1,5 @@
-/* M3E for GTK 3, user priority, self-sufficient: Adwaita base in the running mode, then colors, then components.
-   The M3E theme dir (themes/M3E) does the same for apps that select it; apps that cannot (Flatpak sandboxes cannot read settings.ini
-   and fall back to the stock theme) get a consistent look from this file alone. */
-<* if {{ is_dark_mode }} *>@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");<* else *>@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained.css");<* endif *>
+/* M3E for GTK 3, user priority. Components win over any base theme because user rules outrank theme rules; the base theme (Adwaita in
+   the running mode) comes from the M3E theme dir (themes/M3E), which apps select through gtk-theme (settings.ini on the host, dconf for
+   Flatpak sandboxes). The colors are imported here as well so an app that still ends up on another theme gets a consistent palette. */
 @import url("m3e-colors.css");
 @import url("m3e-components.css");

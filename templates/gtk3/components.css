@@ -117,6 +117,8 @@ popover modelbutton:checked, popover modelbutton:selected { background-color: @m
 headerbar { min-height: {{ m3e.button.md.height }}px; background-color: @m3_surface_container; box-shadow: none; border-bottom: none; color: @m3_on_surface; }
 messagedialog.background, window.dialog { border-radius: {{ m3e.shape.xl }}px; }
 window.dialog.message .response-area > button, dialog .response-area > button { min-height: {{ m3e.button.sm.height }}px; }
+/* Adwaita paints every tooltip child white (`tooltip * { color: white }`): the label would be white on our inverse surface */
+tooltip *, tooltip label { color: @m3_inverse_on_surface; background-color: transparent; text-shadow: none; }
 tooltip, tooltip.background { border-radius: {{ m3e.shape.xs }}px; background-color: @m3_inverse_surface; color: @m3_inverse_on_surface; box-shadow: none; padding: {{ m3e.tooltip.pad_v }}px {{ m3e.tooltip.pad_h }}px; }
 
 /* ---- tabs ---- */
