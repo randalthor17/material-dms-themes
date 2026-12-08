@@ -15,7 +15,7 @@ everything. Shapes, sizes, state layers and motion come from Google's own compon
 
 | Target | How |
 |---|---|
-| GTK 4 / libadwaita (and plain GTK 4 apps) | `~/.config/gtk-4.0/gtk.css`: libadwaita variables plus component CSS (tonal pill buttons with shape morph, outlined fields, 52x32 switch with check icon, expressive slider, menus, dialogs, lists, tabs). Dark mode through a `prefers-color-scheme` block |
+| GTK 4 / libadwaita (and plain GTK 4 apps) | `~/.config/gtk-4.0/gtk.css`: libadwaita variables plus component CSS (tonal pill buttons with shape morph, outlined fields, 52x32 switch with check icon, expressive slider, menus, dialogs, lists, tabs). The running mode is baked in at render time (Flatpak sandboxes always report a light color scheme) |
 | GTK 3 | A user stylesheet that imports the Adwaita base for the running mode, the colors and the components, plus a ready-made theme dir `M3E` |
 | Qt Widgets | A real QStyle plugin (`m3e`): animated pill/pressed/selected button shapes, outlined fields, check/radio with state layers, the M3E slider (gaps, stop dot), wavy busy progress, grouped menus, flat headers. Follows theme changes **live** |
 | Qt Quick | Kirigami / `org.kde.desktop` controls draw through the QStyle; Material-style apps get the palette through `qtquickcontrols2.conf` |

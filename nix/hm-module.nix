@@ -33,6 +33,10 @@ in {
       name = lib.mkOption { type = lib.types.str; default = "flats"; description = "User-installation remote name."; };
       url = lib.mkOption { type = lib.types.str; default = "https://randalthor17.github.io/flats/repo"; description = "OSTree repo URL (unsigned, served over HTTPS)."; };
     };
+    gtk3Apps = lib.mkOption {
+      type = lib.types.listOf lib.types.str; default = [ ]; example = [ "org.jp_minerals.VESTA" ];
+      description = "Flatpak app IDs that use GTK 3: they get a per-app override selecting the generated M3E theme (GTK_THEME=M3E).";
+    };
     extensions = lib.mkOption {
       type = lib.types.listOf lib.types.str; default = [ ]; example = [ "6.10" "6.11" ];
       description = ''
@@ -68,7 +72,10 @@ in {
       ''));
 
     gtk.theme = lib.mkIf cfg.gtkTheme { name = lib.mkDefault "M3E"; package = lib.mkDefault null; };
-    # Flatpak sandboxes cannot read settings.ini (a store symlink) and take the theme name from dconf through the settings portal.
-    dconf.settings."org/gnome/desktop/interface".gtk-theme = lib.mkIf cfg.gtkTheme (lib.mkDefault "M3E");
+    # Flatpak sandboxes cannot read settings.ini (a store symlink) and the settings portal does not carry gtk-theme, so GTK 3 apps in
+    # them fall back to Adwaita: select the generated theme per app. (Not global: libadwaita apps ignore it, plain GTK 4 apps do not need it.)
+    xdg.dataFile = lib.listToAttrs (map (id: lib.nameValuePair "flatpak/overrides/${id}" {
+      text = "[Environment]\nGTK_THEME=M3E\n";
+    }) cfg.flatpak.gtk3Apps);
   };
 }

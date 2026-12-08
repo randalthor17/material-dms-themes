@@ -18,11 +18,6 @@
       "kind": "modal"
     },
     {
-      "src": "gtk4/colors-dark-media.css",
-      "out": "@CONFIG@/gtk-4.0/m3e-colors-dark-media.css",
-      "kind": "plain"
-    },
-    {
       "src": "gtk4/components.css",
       "out": "@CONFIG@/gtk-4.0/m3e-components.css",
       "kind": "plain"

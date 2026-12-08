@@ -1,3 +1,4 @@
-@import url("m3e-colors-light.css");
-@import url("m3e-colors-dark-media.css");
+/* M3E for GTK 4. The mode is baked in when matugen renders this (DMS decides): Flatpak sandboxes report prefers-color-scheme as light
+   whatever the desktop uses, so a media query would give them the wrong palette. */
+<* if {{ is_dark_mode }} *>@import url("m3e-colors-dark.css");<* else *>@import url("m3e-colors-light.css");<* endif *>
 @import url("m3e-components.css");

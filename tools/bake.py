@@ -52,10 +52,6 @@ def expand(text, mode):
     text = re.sub(r"\{\{ colors\.([a-z_]+)\.(light|dark|default)\.(hex|csv) \}\}", role, text)
     return text
 
-def dark_vars():
-    text = render("gtk4/colors.css", "dark")
-    return text.split("/*@DEFINES@*/")[0]
-
 def render(src, mode):
     text = (ROOT / "templates" / src).read_text()
     if mode == "auto":   # keep `default` roles (DMS picks the mode); only the view surface and status colors vary by mode
@@ -63,7 +59,6 @@ def render(src, mode):
                       lambda m: "<* if {{ is_dark_mode }} *>{{ colors.%s.default.%s }}<* else *>{{ colors.%s.default.%s }}<* endif *>" % (VIEW["dark"], m.group(1), VIEW["light"], m.group(1)), text)
         text = text.replace("M3E-@MODE@", "M3E").replace("M3E @Mode@", "M3E").replace("@MODE@", "auto").replace("@Mode@", "Auto")
         return expand(text, mode)
-    if "@DARKVARS@" in text: text = text.replace("@DARKVARS@", dark_vars())
     if mode:
         text = text.replace(".default.", f".{mode}.").replace("@MODE@", mode).replace("@Mode@", mode.capitalize()).replace("@VIEW@", VIEW[mode])
     return expand(text, mode)
