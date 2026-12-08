@@ -35,6 +35,16 @@ has no branch option, and two branches of one ID are ambiguous. To support a new
 Home-manager exposes `programs.m3e-themes.flatpak.{filesystems,environment}` (xdg-config/m3e and M3E_COLORS, because the sandbox
 has its own XDG_CONFIG_HOME); merge them into the global override, as done in `home/theming.nix`.
 
+### GTK apps in Flatpak sandboxes
+Sandboxes differ from the host in two ways that matter here (checked with `gsettings` inside the Riff and VESTA sandboxes):
+- `org.gnome.desktop.interface color-scheme` is always `'default'`, so `prefers-color-scheme` reports light whatever the desktop uses.
+  The GTK 4 `gtk.css` therefore imports the dark or light colors chosen when matugen renders it, not a media query.
+- `gtk-theme` is `'Adwaita'`: settings.ini is a store symlink the sandbox cannot read, and the settings portal does not carry `gtk-theme`
+  (a dconf value does not reach the sandbox). GTK 3 apps fall back to Adwaita, and our user rules would sit on the wrong base. List the GTK 3
+  Flatpak IDs in `programs.m3e-themes.flatpak.gtk3Apps` (for example `org.jp_minerals.VESTA`): each gets an override `GTK_THEME=M3E`, which
+  loads the generated theme dir (exposed through `xdg-data/themes`). GTK 4 / libadwaita apps need nothing.
+Symptoms of getting this wrong: light rows with light text (GTK 4, media query), black bars and invisible text (GTK 3 on a mismatched base).
+
 ## QML apps (not DMS)
 - Kirigami / org.kde.desktop apps: shapes come from the m3e QStyle (QQC2 desktop controls draw through it; verified with Kirigami
   Gallery: pill buttons, outlined fields/combo boxes) and colors from the color scheme. No Kirigami patching.
